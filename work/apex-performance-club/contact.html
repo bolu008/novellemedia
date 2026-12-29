@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | APEX Performance Club</title>
+<meta name="description" content="Contact APEX Performance Club about membership, personal training, classes and programs.">
+<meta property="og:title" content="Contact | APEX Performance Club">
+<meta property="og:description" content="Contact APEX Performance Club about membership, personal training, classes and programs.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80">
+<meta name="theme-color" content="#0a0b09">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="APEX Performance Club home">APEX<span>PERFORMANCE CLUB</span></a>
+    <nav class="main-nav" aria-label="Primary"><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html">Membership</a><a href="tools.html">Tools</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="dashboard.html">Member dashboard</a>
+      <a class="btn btn-lime btn-sm" href="join.html">Join now</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile" hidden><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html">Membership</a><a href="tools.html">Tools</a><a href="contact.html" class="active" aria-current="page">Contact</a><a href="dashboard.html">Member dashboard</a><a href="join.html" class="drawer-join">Join now</a></nav>
+</header>
+<main id="main">
+<section class="page-hero" style="background-image:linear-gradient(90deg,rgba(10,11,9,.92) 20%,rgba(10,11,9,.45)),url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=80')" role="img" aria-label="Training partners exercising together">
+  <div class="wrap reveal"><p class="kicker">Contact</p><h1>Talk to the team</h1><p class="lede">Questions about membership, coaching or classes? Send an enquiry and we will reply within one business day.</p></div>
+</section>
+<section class="section"><div class="wrap split">
+  <div class="reveal">
+    <h2>Visit the club</h2>
+    <p><strong>APEX Performance Club</strong><br>128 Meridian Avenue<br>hello@apexperformance.club<br>+1 (555) 014-2200</p>
+    <h3>Opening hours</h3>
+    <ul class="hours"><li><span>Monday – Friday</span><span>5:30am – 10:00pm</span></li>
+    <li><span>Saturday</span><span>7:00am – 8:00pm</span></li>
+    <li><span>Sunday</span><span>8:00am – 6:00pm</span></li></ul>
+    <img class="side-img" src="https://images.unsplash.com/photo-1596357395217-80de13130e92?auto=format&fit=crop&w=1200&q=80" alt="Member training with dumbbells at APEX" loading="lazy">
+  </div>
+  <form class="tool-card reveal" id="contactForm" novalidate>
+    <h2>Send an enquiry</h2>
+    <label>Full name<input type="text" id="contactName" autocomplete="name" required></label>
+    <label>Email<input type="email" id="contactEmail" autocomplete="email" required></label>
+    <label>Topic<select id="contactTopic" required>
+      <option value="">Select a topic</option><option>Membership</option><option>Personal training</option>
+      <option>Classes &amp; schedule</option><option>Programs</option><option>Something else</option></select></label>
+    <label>Message<textarea id="contactMessage" rows="5" required placeholder="How can we help?"></textarea></label>
+    <p class="form-error" id="contactError" role="alert"></p>
+    <button class="btn btn-lime btn-block" type="submit">Send enquiry</button>
+    <p class="fine">Demo form — your enquiry is saved only in your browser and appears in the member dashboard.</p>
+    <p class="result" id="contactResult" aria-live="polite"></p>
+  </form>
+</div></section>
+<section class="section alt-sec"><div class="wrap narrow"><p class="kicker dark">Questions</p><h2>Frequently asked</h2><div class="faq">
+  <details><summary>Do I need experience to join?</summary><p>No. Strength Foundations and Mobility &amp; Recovery are built for beginners, and every program lists its level so you can start where you are.</p></details>
+  <details><summary>Can I freeze or cancel my membership?</summary><p>Monthly plans can be cancelled with 30 days' notice. Annual plans can be frozen for up to two months per year for travel or injury.</p></details>
+  <details><summary>How does class booking work?</summary><p>Reserve your spot on the schedule page. If a class fills up, join the waitlist from the same screen and we will hold your place in line.</p></details>
+  <details><summary>Is personal training included?</summary><p>Elite membership includes two personal training sessions per month. Starter and Pro members can add sessions at member rates.</p></details>
+</div></div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html">APEX<span>PERFORMANCE CLUB</span></a>
+      <p class="muted">Strength, conditioning and coaching under one roof. Train with intent, recover with purpose, progress on a plan.</p>
+    </div>
+    <nav aria-label="Explore"><h3>Explore</h3>
+      <a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Class schedule</a><a href="tools.html">Fitness tools</a>
+    </nav>
+    <nav aria-label="Membership"><h3>Membership</h3>
+      <a href="membership.html">Plans &amp; pricing</a><a href="join.html">Join APEX</a><a href="dashboard.html">Member dashboard</a><a href="contact.html">Contact us</a>
+    </nav>
+    <div><h3>Club hours</h3>
+      <p class="muted">Mon–Fri · 5:30am – 10:00pm<br>Sat · 7:00am – 8:00pm<br>Sun · 8:00am – 6:00pm</p>
+      <p class="muted">128 Meridian Avenue<br>hello@apexperformance.club</p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> APEX Performance Club.</p>
+    <p class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

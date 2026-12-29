@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | The Marlowe House</title>
+<meta name="description" content="Contact The Marlowe House in Seabrook Bay — enquiries, events, private dining and directions, plus frequently asked questions.">
+<meta property="og:title" content="Contact | The Marlowe House">
+<meta property="og:description" content="Contact The Marlowe House in Seabrook Bay — enquiries, events, private dining and directions, plus frequently asked questions.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__img" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1800&auto=format&fit=crop" alt="Grand hotel facade with palm trees at dusk">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</p>
+    <p class="eyebrow">We're listening</p>
+    <h1>Contact us</h1>
+    <p class="lead">Questions about a stay, an event, or the whole house for a weekend? Write to us — a human replies within one business day.</p>
+  </div>
+</section>
+<section class="section"><div class="wrap split" style="align-items:start">
+  <div class="reveal">
+    <p class="eyebrow">Find us</p><h2>1 Marlowe Promenade, Seabrook Bay</h2>
+    <p class="lead">Forty metres from the shoreline, ten minutes from Seabrook station, and 45 minutes from the airport by private transfer.</p>
+    <div class="stats" style="grid-template-columns:1fr 1fr">
+      <div class="stat"><b>Email</b><span><a class="link-arrow" href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></span></div>
+      <div class="stat"><b>Phone</b><span><a class="link-arrow" href="tel:+15550142000">+1 (555) 014-2000</a></span></div>
+      <div class="stat"><b>Front desk</b><span>24 hours, every day</span></div>
+      <div class="stat"><b>Check-in</b><span>From 3pm · Checkout 11am</span></div>
+    </div>
+    <img class="split__img split__img--wide" style="margin-top:36px" src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1200&auto=format&fit=crop" alt="Quiet beach with gentle waves near the hotel" loading="lazy">
+  </div>
+  <form class="form-card reveal" id="contactForm" novalidate>
+    <h2 style="font-size:1.8rem;margin-bottom:24px">Send an enquiry</h2>
+    <div class="form-grid">
+      <div class="field"><label for="cName">Your name *</label><input id="cName" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="cEmail">Email *</label><input id="cEmail" name="email" type="email" required autocomplete="email"></div>
+      <div class="field full"><label for="cSubject">Subject *</label>
+        <select id="cSubject" name="subject" required>
+          <option value="">Choose a subject</option>
+          <option>Booking question</option><option>Events &amp; weddings</option>
+          <option>Private dining</option><option>Spa &amp; experiences</option><option>Something else</option>
+        </select></div>
+      <div class="field full"><label for="cMessage">Message *</label>
+        <textarea id="cMessage" name="message" required placeholder="Tell us about your plans…"></textarea></div>
+    </div>
+    <p class="form-error" role="alert" style="margin:16px 0"></p>
+    <p class="form-success" hidden style="color:var(--success);font-weight:600;margin:16px 0">Enquiry received — find it anytime in your <a class="link-arrow" href="dashboard.html">guest dashboard</a>.</p>
+    <button class="btn btn--brass" type="submit">Send enquiry</button>
+  </form>
+</div></section>
+
+<section class="section section--sand" id="faq"><div class="wrap split" style="align-items:start">
+  <div class="reveal"><p class="eyebrow">FAQs</p><h2>Before you ask</h2>
+  <p class="lead">The questions our front desk hears most.</p></div>
+  <div class="reveal"><div class="faq"><details><summary>What time is check-in and checkout?</summary><p>Check-in is from 3pm and checkout is at 11am. Arriving earlier? Tell us in your booking notes and we will have your room ready as soon as we can; late checkout until 2pm can be added during booking.</p></details><details><summary>Is breakfast included?</summary><p>Breakfast is included with The Coastal Escape offer, and can be added to any stay for $38 per guest, per night — served in The Salt Room or in your room.</p></details><details><summary>Can I cancel or change my reservation?</summary><p>Yes. Reservations can be cancelled free of charge up to 7 days before arrival from your guest dashboard. Inside 7 days, the first night is charged.</p></details><details><summary>Do you welcome children and dogs?</summary><p>Children are genuinely welcome — the Family Coastal Suite was designed with them in mind. Well-behaved dogs can stay in Garden Terrace Rooms; just mention it when you book.</p></details><details><summary>Is parking available?</summary><p>Yes — complimentary valet parking for resident guests, with EV charging on request.</p></details><details><summary>Can we hire the whole house?</summary><p>Absolutely. Exclusive use for weddings and retreats is available for up to 48 guests; choose “Events & weddings” in the form above.</p></details></div></div>
+</div></section>
+<section class="section"><div class="wrap"><div class="cta reveal">
+  <p class="eyebrow">Reservations</p><h2>Your room by the sea is waiting</h2><p>Choose your dates, pick a room, and we will take care of the rest — breakfast on the terrace included in our favourite offers.</p>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+  <a class="btn btn--ghost" href="offers.html" style="margin-left:10px">View offers</a>
+</div></div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

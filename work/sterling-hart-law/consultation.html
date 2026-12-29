@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Consultation | Sterling Hart LLP</title><meta name="description" content="Book a consultation with Sterling Hart LLP through a guided multi-step demo flow.">
+<meta property="og:title" content="Book a Consultation | Sterling Hart LLP"><meta property="og:description" content="Book a consultation with Sterling Hart LLP through a guided multi-step demo flow."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="consultation"><a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span>London · Manchester · Edinburgh</span><span>Portfolio concept by Novelle Media — not a live law firm</span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Sterling Hart LLP home"><span class="logo-mark">SH</span><span><strong>Sterling Hart</strong><span>LLP · Solicitors</span></span></a>
+<nav class="main" aria-label="Main navigation"><a data-nav="index" href="index.html">Home</a><a data-nav="practice" href="practice-areas.html">Practice Areas</a><a data-nav="attorneys" href="attorneys.html">Attorneys</a><a data-nav="about" href="about.html">About</a><a data-nav="insights" href="insights.html">Insights</a><a data-nav="contact" href="contact.html">Contact</a><a class="btn small gold" href="consultation.html">Book consultation</a></nav>
+<button class="burger" aria-expanded="false" aria-label="Open menu">Menu</button></div>
+<div class="wrap drawer"><nav aria-label="Mobile navigation"><a data-nav="index" href="index.html">Home</a><a data-nav="practice" href="practice-areas.html">Practice Areas</a><a data-nav="attorneys" href="attorneys.html">Attorneys</a><a data-nav="about" href="about.html">About</a><a data-nav="insights" href="insights.html">Insights</a><a data-nav="contact" href="contact.html">Contact</a><a href="consultation.html">Book consultation</a><a href="dashboard.html">Client portal</a></nav></div>
+</header><main id="main"><section class="page-hero"><div class="wrap"><p class="crumbs">Consultation</p><h1>Book a consultation</h1><p>A guided five-step request: practice area, attorney preference, date and time, matter details, then review. Demo requests are saved only in your browser.</p></div></section>
+<section class="section"><div class="wrap">
+<div id="bookingMain" class="booking">
+<form id="bookingForm" class="panel" novalidate>
+<div class="progress" aria-hidden="true"><span class="on">1 · Practice</span><span>2 · Attorney</span><span>3 · Date &amp; time</span><span>4 · Details</span><span>5 · Review</span></div>
+<p class="error" id="bookingError" role="alert"></p>
+<div class="bstep" data-step="1"><h2>Which practice area?</h2><div class="option-grid" id="practiceOptions"></div>
+<div class="actions-row"><span></span><button type="button" class="btn gold" data-next>Continue</button></div></div>
+<div class="bstep" data-step="2" hidden><h2>Attorney preference</h2><p class="muted">Choose a specific attorney or let us match you.</p><div class="option-grid" id="attorneyOptions"></div>
+<div class="actions-row"><button type="button" class="btn ghost" data-back>Back</button><button type="button" class="btn gold" data-next>Continue</button></div></div>
+<div class="bstep" data-step="3" hidden><h2>Date &amp; time</h2>
+<div class="field" style="max-width:320px"><label for="bkDate">Preferred date (weekdays)</label><input id="bkDate" type="date"></div>
+<h3 style="margin-top:26px">Available times</h3><div class="slots" id="timeSlots"></div>
+<div class="actions-row"><button type="button" class="btn ghost" data-back>Back</button><button type="button" class="btn gold" data-next>Continue</button></div></div>
+<div class="bstep" data-step="4" hidden><h2>Your details</h2>
+<div class="notice"><strong>Confidentiality notice:</strong> Please do not include highly sensitive or privileged details in this demo form. A short outline is enough for an initial consultation request. Submitting this form does not create an attorney-client relationship.</div>
+<div class="form-grid">
+<div class="field"><label for="bkName">Full name *</label><input id="bkName" autocomplete="name" required></div>
+<div class="field"><label for="bkEmail">Email *</label><input id="bkEmail" type="email" autocomplete="email" required></div>
+<div class="field"><label for="bkPhone">Phone (optional)</label><input id="bkPhone" type="tel" autocomplete="tel"></div>
+<div class="field"><label for="bkUrgency">Urgency</label><select id="bkUrgency"><option>Standard</option><option>Time-sensitive</option><option>Urgent deadline</option></select></div>
+<div class="field full"><label for="bkMatter">Brief outline of your matter *</label><textarea id="bkMatter" placeholder="A short outline — dates, parties involved and what outcome you are hoping for."></textarea></div>
+<label class="check-item full" style="margin:0"><input type="checkbox" id="bkConsent"><span>I understand this is a portfolio demonstration, my request is saved only in this browser, and no attorney-client relationship is created.</span></label>
+</div>
+<div class="actions-row"><button type="button" class="btn ghost" data-back>Back</button><button type="button" class="btn gold" data-next>Review request</button></div></div>
+<div class="bstep" data-step="5" hidden><h2>Review your request</h2><div class="summary" style="position:static" id="reviewBox"></div>
+<div class="actions-row"><button type="button" class="btn ghost" data-back>Back</button><button type="submit" class="btn gold">Submit consultation request</button></div></div>
+</form>
+<aside class="panel summary"><h3>Your consultation</h3><dl>
+<dt>Practice</dt><dd id="sumPractice">Not selected</dd>
+<dt>Attorney</dt><dd id="sumAttorney">No preference</dd>
+<dt>When</dt><dd id="sumWhen">Not selected</dd>
+<dt>Name</dt><dd id="sumName">—</dd>
+<dt>Urgency</dt><dd id="sumUrgency">Standard</dd></dl>
+<div class="notice">Initial consultations are for understanding your matter and explaining options. Engagement terms are agreed in writing before substantive work begins.</div>
+</aside></div>
+<div id="bookingDone" class="panel" hidden><p class="eyebrow">Request saved</p><h2>Thank you — request recorded.</h2><p id="doneText"></p>
+<p><a class="btn gold" href="dashboard.html">View in client portal</a> <a class="btn ghost" href="insights.html">Read insights</a></p></div>
+</div></section></main><footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="logo-mark">SH</span><span><strong style="color:#fff">Sterling Hart</strong><span>LLP · Solicitors</span></span></a>
+<p>Considered legal counsel for businesses, families and individuals — presented as a premium portfolio concept website.</p></div>
+<div><h3>Practice</h3><a href="practice-areas.html">Practice areas</a><a href="attorneys.html">Attorneys</a><a href="consultation.html">Book consultation</a><a href="dashboard.html">Client portal</a></div>
+<div><h3>Firm</h3><a href="about.html">About the firm</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></div>
+<div><h3>Offices</h3><p>London — 12 Chancery Row<br>Manchester — 4 King Street<br>Edinburgh — 21 Charlotte Square</p><p>hello@sterlinghart.example<br>+44 20 7946 0000</p></div>
+</div><div class="disclaimer"><p>The content of this website is general information about legal topics, not legal advice for your specific situation. Contacting Sterling Hart LLP through this portfolio demonstration does not create an attorney-client relationship, and no attorney is instructed until engagement terms are agreed in writing with a real firm.</p><p>Concept website created by Novelle Media for portfolio demonstration.</p></div>
+</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Details"><div class="modal-box"><button class="close" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script></body></html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guest Dashboard | The Marlowe House</title>
+<meta name="description" content="Your Marlowe House reservations, enquiries and experience itinerary, saved locally in your browser.">
+<meta property="og:title" content="Guest Dashboard | The Marlowe House">
+<meta property="og:description" content="Your Marlowe House reservations, enquiries and experience itinerary, saved locally in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__img" src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=1800&auto=format&fit=crop" alt="Hotel bedroom with crisp white linen and sea light">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Guest dashboard</p>
+    <p class="eyebrow">Your stay</p>
+    <h1>Guest dashboard</h1>
+    <p class="lead">Everything you have saved on this device — reservations, enquiries and your experience itinerary. Demo data only; nothing leaves your browser.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:56px"><div class="wrap" id="dashboard">
+  <div class="dash-grid">
+    <div class="dash-stat"><b id="statReservations">0</b><span>Active reservations</span></div>
+    <div class="dash-stat"><b id="statEnquiries">0</b><span>Enquiries sent</span></div>
+    <div class="dash-stat"><b id="statItinerary">0</b><span>Itinerary experiences</span></div>
+  </div>
+
+  <div class="sec-head" style="margin-bottom:28px"><h2 style="margin:0">Reservations</h2>
+    <a class="btn btn--brass btn--small" href="book.html">Book another stay</a></div>
+  <div id="dashReservations" style="margin-bottom:56px"></div>
+
+  <div class="sec-head" style="margin-bottom:28px"><h2 style="margin:0">Enquiries</h2>
+    <a class="btn btn--ghost btn--small" href="contact.html">New enquiry</a></div>
+  <div id="dashEnquiries" style="margin-bottom:56px"></div>
+
+  <div class="sec-head" style="margin-bottom:28px"><h2 style="margin:0">Experience itinerary</h2>
+    <a class="btn btn--ghost btn--small" href="experiences.html">Add experiences</a></div>
+  <div id="dashItinerary" style="margin-bottom:56px"></div>
+
+  <div class="empty" style="text-align:left">
+    <h3>Demo data</h3>
+    <p>Reservations, enquiries and itinerary items are stored only in this browser's local storage — exactly how a portfolio demo should behave. Clear everything and start fresh whenever you like.</p>
+    <p style="margin-top:20px"><button class="btn btn--ghost" id="clearDemo">Clear all demo data</button></p>
+  </div>
+</div></section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

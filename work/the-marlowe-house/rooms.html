@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooms & Suites | The Marlowe House</title>
+<meta name="description" content="Explore six room types at The Marlowe House, from harbour-view doubles to the penthouse residence. Search, filter by party size and reserve direct.">
+<meta property="og:title" content="Rooms & Suites | The Marlowe House">
+<meta property="og:description" content="Explore six room types at The Marlowe House, from harbour-view doubles to the penthouse residence. Search, filter by party size and reserve direct.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="rooms.html" aria-current="page">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__img" src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1800&auto=format&fit=crop" alt="Serene luxury hotel bedroom with a king bed">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Rooms & suites</p>
+    <p class="eyebrow">Stay</p>
+    <h1>Rooms &amp; suites</h1>
+    <p class="lead">Six ways to sleep by the sea — from harbour-view doubles to the penthouse residence. Every rate includes Wi-Fi, pool and spa garden access.</p>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="toolbar" role="search">
+    <div class="field"><label for="roomSearch">Search rooms</label>
+      <input type="search" id="roomSearch" placeholder="Try “terrace”, “tub”, “sea view”…"></div>
+    <div class="field"><label for="roomCapacity">Guests</label>
+      <select id="roomCapacity"><option value="0">Any party size</option><option value="2">Sleeps 2+</option><option value="3">Sleeps 3+</option><option value="4">Sleeps 4</option></select></div>
+    <div class="field"><label for="roomSort">Sort by</label>
+      <select id="roomSort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="size">Largest first</option></select></div>
+  </div>
+  <p class="results-note" id="roomNote" aria-live="polite"></p>
+  <div class="grid grid--3" id="roomGrid"></div>
+  <div class="empty" id="roomEmpty" hidden><h3>No rooms match that search</h3>
+    <p>Try a different word, or clear the guest filter to see every room.</p></div>
+  <p style="margin-top:36px;color:var(--muted)">Rates are per night in USD, before 12% taxes and a $28 nightly resort fee — both shown clearly before you confirm. Free cancellation up to 7 days before arrival.</p>
+</div></section>
+<div class="overlay" id="roomModal" role="dialog" aria-modal="true" aria-labelledby="roomModalTitle">
+  <div class="modal">
+    <button class="modal__close" data-close aria-label="Close room details">✕</button>
+    <img class="modal__img" id="roomModalImg" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1400&auto=format&fit=crop" alt="Sea-view suite at The Marlowe House">
+    <div class="modal__body">
+      <h2 id="roomModalTitle" style="margin-bottom:10px"></h2>
+      <div class="meta" id="roomModalMeta" style="margin-bottom:16px"></div>
+      <p id="roomModalDesc" style="color:var(--muted);margin-bottom:20px"></p>
+      <ul class="amenities" id="roomModalAmenities" style="margin-bottom:28px"></ul>
+      <div class="card__foot"><span class="price" id="roomModalPrice"></span>
+      <a class="btn btn--brass" id="roomModalReserve" href="book.html">Reserve this room</a></div>
+    </div>
+  </div>
+</div>
+<section class="section"><div class="wrap"><div class="cta reveal">
+  <p class="eyebrow">Reservations</p><h2>Found your room?</h2><p>Reserve in under two minutes — dates, room, extras, done. Your confirmation and reference appear instantly.</p>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+  <a class="btn btn--ghost" href="offers.html" style="margin-left:10px">View offers</a>
+</div></div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

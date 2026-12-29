@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planning Tools — Everline Weddings</title><meta name="description" content="Interactive wedding budget builder: guest count, total budget and style, with category allocation and per-guest costs.">
+<meta property="og:title" content="Planning Tools — Everline Weddings"><meta property="og:description" content="Interactive wedding budget builder: guest count, total budget and style, with category allocation and per-guest costs.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<div id="veil" aria-hidden="true"><div class="vlogo">EVERLINE</div></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html">EVER<span>LINE</span><small>WEDDINGS</small></a>
+<nav class="links" aria-label="Main"><a href="index.html" class="">Home</a><a href="weddings.html" class="">Weddings</a><a href="venues.html" class="">Venues</a><a href="services.html" class="">Services</a><a href="tools.html" class="active">Planning Tools</a><a href="journal.html" class="">Journal</a><a href="contact.html" class="">Contact</a></nav>
+<a class="btn blush small magnetic" href="consultation.html">Book Consultation</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Mobile menu"><button class="x" id="drawerX" aria-label="Close menu">×</button><a href="index.html">Home</a><a href="weddings.html">Weddings</a><a href="venues.html">Venues</a><a href="services.html">Services</a><a href="tools.html">Planning Tools</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="consultation.html">Book Consultation</a><a href="dashboard.html">Dashboard</a></aside><main id="main"><div class="phero"><div class="ring" aria-hidden="true"></div><div class="wrap"><div class="eyebrow reveal">Planning Tools</div><h1 class="reveal">The budget builder</h1><p class="reveal">Move the sliders. Watch where the money goes — then save the plan to your dashboard.</p></div></div><section><div class="wrap toolgrid">
+ <div class="panel reveal left"><h2 style="font-size:2.2rem">Your numbers</h2>
+ <div class="field"><label for="bGuests">Guest count</label><div class="rangeval" id="bGuestsVal">120 guests</div>
+ <input type="range" id="bGuests" min="20" max="300" step="5" value="120"></div>
+ <div class="field"><label for="bTotal">Total budget</label><div class="rangeval" id="bTotalVal">$45,000</div>
+ <input type="range" id="bTotal" min="10000" max="150000" step="1000" value="45000"></div>
+ <div class="field"><label for="bStyle">Celebration style</label><select id="bStyle">
+ <option value="0.9">Relaxed &amp; intimate (×0.9)</option><option value="1" selected>Classic celebration (×1.0)</option>
+ <option value="1.18">Editorial &amp; styled (×1.18)</option><option value="1.4">Full production weekend (×1.4)</option></select></div>
+ <p style="color:var(--muted)">Style adjusts the working total for production level. Allocations follow the Everline guardrails explained in the journal.</p>
+ <p style="margin-top:1.4rem"><button class="btn blush magnetic" id="bSave">Save plan to dashboard</button></p></div>
+ <div class="panel reveal right"><div class="meta">Working total</div><div class="bigstat" id="bGrand">$45,000</div>
+ <div class="kpis"><div class="kpi"><b id="bPerGuest">$375</b><span>Per guest overall</span></div>
+ <div class="kpi"><b id="bCatering">—</b><span>Venue &amp; catering</span></div>
+ <div class="kpi"><b>5%</b><span>Contingency held</span></div></div>
+ <div id="allocRows"></div>
+ <p style="color:var(--muted);margin-top:1rem">Planning guidance only — real quotes depend on venue, season and supplier choices. We refine this together in consultation.</p></div>
+ </div></section><section style="padding-top:0"><div class="wrap"><div class="cta-band reveal zoom"><div class="ring" aria-hidden="true"></div>
+<div class="eyebrow" style="justify-content:center;color:#e8dcc3">Begin with a conversation</div>
+<h2>Your day, beautifully<br>held together.</h2>
+<p style="max-width:520px;margin:0 auto 2rem">Tell us the feeling you are dreaming of. We will bring the structure, the supplier team and the calm.</p>
+<a class="btn blush magnetic" href="consultation.html">Book a Consultation</a></div></div></section></main><footer class="site"><div class="wrap">
+<div class="cols">
+<div><a class="logo" href="index.html" style="color:#fff">EVER<span>LINE</span><small>WEDDINGS</small></a>
+<p style="margin-top:1.2rem;max-width:320px">A luxury wedding planning studio designing celebrations that feel like the couple — calm, considered and quietly spectacular.</p></div>
+<div><h4>Explore</h4><a href="weddings.html">Weddings</a><a href="venues.html">Venues</a><a href="services.html">Services &amp; Packages</a><a href="journal.html">Journal</a></div>
+<div><h4>Plan</h4><a href="tools.html">Budget Builder</a><a href="consultation.html">Book Consultation</a><a href="dashboard.html">Your Dashboard</a><a href="contact.html">Contact</a></div>
+<div><h4>Studio</h4><a href="contact.html">hello@everlineweddings.example</a><a href="contact.html">By appointment</a><a href="services.html">Planning packages</a></div>
+</div>
+<div class="base"><span>© 2026 Everline Weddings. Concept website created by Novelle Media for portfolio demonstration.</span><span>Demo data is saved only in your browser.</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script></body></html>

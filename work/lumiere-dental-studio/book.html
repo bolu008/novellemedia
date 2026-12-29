@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an Appointment | Lumière Dental Studio</title>
+<meta name="description" content="Book a Lumière Dental Studio appointment online — choose treatment, doctor, date and time in five steps.">
+<meta property="og:type" content="website"><meta property="og:title" content="Book an Appointment | Lumière Dental Studio">
+<meta property="og:description" content="Book a Lumière Dental Studio appointment online — choose treatment, doctor, date and time in five steps.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="index.html" aria-label="Lumière Dental Studio home"><span class="logo-mark" aria-hidden="true">L</span>
+<span class="logo-text"><strong>LUMIÈRE</strong><span>Dental Studio</span></span></a>
+<nav class="main-nav" aria-label="Primary"><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="smile-gallery.html">Smile Gallery</a><a href="doctors.html">Doctors</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
+<div class="header-cta"><a class="header-phone" href="tel:+15550142800">(555) 014-2800</a>
+<a class="btn btn--gold btn--sm" href="book.html">Book appointment</a>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button></div>
+</div><nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile"><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="smile-gallery.html">Smile Gallery</a><a href="doctors.html">Doctors</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a>
+<a class="btn btn--gold" href="book.html">Book appointment</a></nav></header>
+<main id="main">
+<section class="page-hero"><div class="container">
+<p class="breadcrumb"><a href="index.html">Home</a> / Book</p>
+<span class="eyebrow">Book online</span><h1>Book your appointment</h1><p class="lead">Five gentle steps: treatment, doctor, date & time, your details, then review. Your demo booking is saved in this browser.</p></div></section>
+<section class="section"><div class="container"><div class="booking-layout">
+<div id="bookingApp">
+<ol class="steps"><li class="active">1 · Treatment</li><li>2 · Doctor</li><li>3 · Date &amp; time</li><li>4 · Your details</li><li>5 · Review</li></ol>
+
+<div class="step-panel active" data-step="1"><h2>Choose a treatment</h2>
+<p class="lead">Not sure? Start with a New Patient Consultation and we will plan together.</p>
+<div class="option-grid" id="treatmentOptions"></div>
+<div class="step-actions"><span></span><button class="btn btn--gold" data-next>Continue →</button></div></div>
+
+<div class="step-panel" data-step="2"><h2>Choose your doctor</h2>
+<p class="lead">Every clinician works to the same calm Lumière standard.</p>
+<div class="option-grid" id="doctorOptions"></div>
+<div class="step-actions"><button class="btn btn--ghost" data-back>← Back</button>
+<button class="btn btn--gold" data-next>Continue →</button></div></div>
+
+<div class="step-panel" data-step="3"><h2>Pick a date &amp; time</h2>
+<div class="field" style="max-width:340px;margin-bottom:1.6rem"><label for="bookingDate">Appointment date <span class="req">*</span></label>
+<input type="date" id="bookingDate"></div>
+<p class="form-note">Struck-through times are already taken. The studio is closed on Sundays.</p>
+<div class="slot-grid" id="timeSlots"></div>
+<div class="step-actions"><button class="btn btn--ghost" data-back>← Back</button>
+<button class="btn btn--gold" data-next>Continue →</button></div></div>
+
+<div class="step-panel" data-step="4"><h2>Your details</h2>
+<div class="form-grid">
+<div class="field"><label for="patientName">Full name <span class="req">*</span></label>
+<input id="patientName" type="text" autocomplete="name" placeholder="e.g. Jordan Ellis">
+<span class="field-error">Please enter your full name.</span></div>
+<div class="field"><label for="patientEmail">Email <span class="req">*</span></label>
+<input id="patientEmail" type="email" autocomplete="email" placeholder="you@example.com">
+<span class="field-error">Please enter a valid email address.</span></div>
+<div class="field"><label for="patientPhone">Phone <span class="req">*</span></label>
+<input id="patientPhone" type="tel" autocomplete="tel" placeholder="+1 555 000 1234">
+<span class="field-error">Please enter a valid phone number.</span></div>
+<div class="field field--full"><label for="patientNotes">Anything we should know? (optional)</label>
+<textarea id="patientNotes" rows="3" placeholder="Nervous patient, sensitivity, accessibility needs…"></textarea></div>
+</div>
+<div class="step-actions"><button class="btn btn--ghost" data-back>← Back</button>
+<button class="btn btn--gold" data-next>Review booking →</button></div></div>
+
+<div class="step-panel" data-step="5"><h2>Review &amp; confirm</h2>
+<div class="review-list" id="reviewBox"></div>
+<p class="form-note" style="margin-top:1rem">Guide price only — your confirmed price is agreed in writing at your visit. Demo booking: stored only in this browser.</p>
+<div class="step-actions"><button class="btn btn--ghost" data-back>← Back</button>
+<button class="btn btn--gold" id="confirmBooking">Confirm appointment</button></div></div>
+
+<div class="step-panel" data-step="6"><div id="confirmationBox"></div></div>
+</div>
+<aside class="summary-card" id="bookingSummary" aria-live="polite"></aside>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><div class="footer-logo"><span class="logo-mark" aria-hidden="true">L</span>
+<span><strong>LUMIÈRE</strong><span>Dental Studio</span></span></div>
+<p>Calm, considered dentistry in a studio designed to feel more like a boutique hotel than a clinic.</p>
+<p>128 Meridian Avenue, Suite 4<br>Open Mon–Sat · Closed Sundays</p></div>
+<div><h3>Explore</h3><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="smile-gallery.html">Smile Gallery</a><a href="doctors.html">Doctors</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+<div><h3>Patients</h3><a href="book.html">Book an appointment</a><a href="dashboard.html">My dashboard</a>
+<a href="pricing.html">Pricing &amp; plans</a><a href="smile-gallery.html">Smile gallery</a></div>
+<div><h3>Contact</h3><a href="tel:+15550142800">(555) 014-2800</a>
+<a href="mailto:hello@lumieredental.example">hello@lumieredental.example</a>
+<a href="contact.html">Send an enquiry</a></div>
+</div>
+<div class="footer-bottom"><span>© <span id="year">2026</span> Lumière Dental Studio. All rights reserved.</span>
+<span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span></div>
+</div></footer>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalBox" role="dialog" aria-modal="true" aria-label="Details"></div></div>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>

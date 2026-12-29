@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product tour — Northloop</title>
+<meta name="description" content="Take the interactive Northloop product tour: analytics, projects, automations and reports.">
+<meta property="og:title" content="Product tour — Northloop">
+<meta property="og:description" content="Take the interactive Northloop product tour: analytics, projects, automations and reports.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="product">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<nav aria-label="Main"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a></nav>
+<div class="nav-cta"><a class="btn ghost small" href="dashboard.html">Live demo</a><a class="btn small" href="signup.html">Start free trial</a></div>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><div class="drawer"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a><a href="dashboard.html">Demo dashboard</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<span class="eyebrow">Product tour</span>
+<h1>See Northloop <span class="grad">in motion.</span></h1>
+<p class="lede">Four views of the same workspace. Switch tabs and try the mini-widgets — then open the full demo dashboard.</p>
+</div></section>
+<section style="padding-top:30px"><div class="wrap">
+<div class="tabs" role="tablist" aria-label="Product areas">
+<button class="tab" role="tab" data-tab="analytics" aria-selected="true">📊 Analytics</button>
+<button class="tab" role="tab" data-tab="projects" aria-selected="false">🗂️ Projects</button>
+<button class="tab" role="tab" data-tab="automations" aria-selected="false">⚡ Automations</button>
+<button class="tab" role="tab" data-tab="reports" aria-selected="false">📈 Reports</button>
+</div>
+
+<div class="tab-panel on" id="panel-analytics">
+<div><h2>Dashboards that stay current</h2>
+<p style="color:var(--muted);margin:14px 0 20px">Revenue, workload and delivery metrics update as work moves — no exports, no stale screenshots in slide decks. Filter by team or date range and drill into any number.</p>
+<a class="btn" href="dashboard.html">Try the demo dashboard</a></div>
+<div class="mini-widget"><h3 style="margin-bottom:10px">Tracked revenue — last 7 days (demo)</h3><div id="tourChart"></div></div>
+</div>
+
+<div class="tab-panel" id="panel-projects">
+<div><h2>Workload you can actually see</h2>
+<p style="color:var(--muted);margin:14px 0 20px">Capacity bars show who is stretched before deadlines slip. Reassign work in a click; timelines and dashboards update everywhere.</p>
+<a class="btn" href="features.html">Explore project features</a></div>
+<div class="mini-widget"><h3>Team capacity this week (demo)</h3><div id="tourBars"></div>
+<div class="bar-row"><span>Marketing</span><div class="bar"><i style="width:91%"></i></div><b>91%</b></div>
+<div class="bar-row"><span>Operations</span><div class="bar"><i style="width:82%"></i></div><b>82%</b></div>
+<div class="bar-row"><span>Product</span><div class="bar"><i style="width:64%"></i></div><b>64%</b></div>
+<div class="bar-row"><span>People</span><div class="bar"><i style="width:58%"></i></div><b>58%</b></div>
+</div></div>
+
+<div class="tab-panel" id="panel-automations">
+<div><h2>Automations that do the chasing</h2>
+<p style="color:var(--muted);margin:14px 0 20px">Handovers, reminders and approval nudges run themselves. Drag the slider for an illustrative estimate of time reclaimed.</p>
+<a class="btn" href="article.html?slug=automation-ideas">7 automations for week one</a></div>
+<div class="mini-widget"><label for="autoSlider" style="font-weight:700">Team size</label>
+<input id="autoSlider" type="range" min="3" max="200" value="25" style="margin:16px 0">
+<p id="autoOut" style="color:var(--muted)"></p></div>
+</div>
+
+<div class="tab-panel" id="panel-reports">
+<div><h2>Reports that write themselves</h2>
+<p style="color:var(--muted);margin:14px 0 20px">Weekly summaries for leadership, monthly packs for clients — scheduled once, delivered forever, always from live data.</p>
+<button class="btn" id="reportBtn">Generate a demo report</button></div>
+<div class="mini-widget"><h3 style="margin-bottom:12px">Weekly operations summary (demo)</h3>
+<div class="task-row">Tasks completed <span class="pill done">138</span></div>
+<div class="task-row">Approvals cleared <span class="pill done">24</span></div>
+<div class="task-row">At-risk deadlines <span class="pill late">3</span></div>
+<div class="task-row">Capacity flags <span class="pill">2 people</span></div>
+</div></div>
+</div></section>
+<section><div class="wrap"><div class="cta reveal">
+<h2>See your whole operation in one loop.</h2>
+<p>Start a demo workspace in minutes — explore the dashboard, automations and reports with sample data.</p>
+<a class="btn" href="signup.html">Start free trial</a> <a class="btn ghost" href="dashboard.html">Open the live demo</a>
+</div></div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<p style="margin-top:16px;max-width:320px">The operations platform for growing teams — projects, analytics and automations in one calm workspace.</p></div>
+<div><h4>Product</h4><a href="features.html">Features</a><a href="product.html">Product tour</a><a href="pricing.html">Pricing</a><a href="integrations.html">Integrations</a><a href="dashboard.html">Demo dashboard</a></div>
+<div><h4>Company</h4><a href="use-cases.html">Use cases</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div>
+<div><h4>Popular resources</h4><a href="article.html?slug=ops-dashboard-guide">Operations dashboard guide</a><a href="article.html?slug=automation-ideas">7 automations for week one</a><a href="article.html?slug=capacity-planning">Capacity planning</a><a href="article.html?slug=security-overview">Security overview</a></div>
+</div>
+<div class="foot-base"><span>© 2026 Northloop. Concept website created by Novelle Media for portfolio demonstration.</span>
+<span>Demo data is stored only in your browser.</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

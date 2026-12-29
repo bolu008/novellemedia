@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a consultation — FORMA Architecture</title>
+<meta name="description" content="Book a design consultation with FORMA Architecture.">
+<meta property="og:title" content="Book a consultation — FORMA Architecture">
+<meta property="og:description" content="Book a design consultation with FORMA Architecture.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,560;9..144,700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="consultation">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html" aria-label="FORMA Architecture home">FORMA<b>.</b><small>ARCHITECTURE</small></a>
+<nav class="links" aria-label="Primary"><a href="index.html" class="">Home</a><a href="projects.html" class="">Projects</a><a href="studio.html" class="">Studio</a><a href="services.html" class="">Services</a><a href="process.html" class="">Process</a><a href="journal.html" class="">Journal</a><a href="contact.html" class="">Contact</a><a class="nav-cta" href="consultation.html">Book consultation</a></nav>
+<button class="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</div></header>
+<div class="drawer" aria-label="Menu"><a href="index.html">Home<small>01</small></a><a href="projects.html">Projects<small>02</small></a><a href="studio.html">Studio<small>03</small></a><a href="services.html">Services<small>04</small></a><a href="process.html">Process<small>05</small></a><a href="journal.html">Journal<small>06</small></a><a href="contact.html">Contact<small>07</small></a><a href="consultation.html">Consultation<small>08</small></a></div>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="breadcrumb"><a href="index.html">Home</a> / Consultation</p>
+<p class="kicker">Book a consultation</p>
+<h1 class="h-big in"><span class="mask"><span>Start the</span></span><span class="mask d1"><span>conversation.</span></span></h1>
+<p class="lead rv" style="margin:20px 0 50px">Five short steps. Tell us about the project, pick a time, and we will come prepared with questions, options and honest first thoughts.</p>
+<div class="book-grid">
+<form id="consultForm" novalidate>
+<p class="count-line" id="stepLabel">Step 1 of 5</p>
+<div class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="step-panel"><h2 class="h-med" style="margin-bottom:24px">What are we designing?</h2>
+<div class="opt-grid" id="typeOpts"><button type="button" class="opt" data-value="Residential"><b>Residential</b><span>New house, extension or retrofit</span></button><button type="button" class="opt" data-value="Workplace"><b>Workplace</b><span>Office, studio or mixed use</span></button><button type="button" class="opt" data-value="Cultural"><b>Cultural</b><span>Gallery, pavilion or public building</span></button><button type="button" class="opt" data-value="Hospitality"><b>Hospitality</b><span>Hotel, restaurant or retreat</span></button><button type="button" class="opt" data-value="Education"><b>Education</b><span>School or campus building</span></button><button type="button" class="opt" data-value="Masterplan"><b>Masterplan</b><span>Site or quarter planning</span></button></div>
+<div class="book-actions"><span></span><button type="button" class="btn" data-next><span>Continue</span><span class="arrow">→</span></button></div></div>
+<div class="step-panel"><h2 class="h-med" style="margin-bottom:24px">Site &amp; budget</h2>
+<p class="kicker" style="margin-bottom:14px">Site status</p>
+<div class="opt-grid" id="siteOpts"><button type="button" class="opt" data-value="Site owned"><b>Site owned</b><span>You control the site</span></button><button type="button" class="opt" data-value="Site identified"><b>Site identified</b><span>Buying or in negotiation</span></button><button type="button" class="opt" data-value="Existing building"><b>Existing building</b><span>Reuse or extension</span></button><button type="button" class="opt" data-value="No site yet"><b>No site yet</b><span>Still searching</span></button></div>
+<p class="kicker" style="margin:30px 0 14px">Indicative budget</p>
+<div class="opt-grid" id="budgetOpts"><button type="button" class="opt" data-value="Under $250k"><b>Under $250k</b><span>Small works & studies</span></button><button type="button" class="opt" data-value="$250k – $750k"><b>$250k – $750k</b><span>House extension scale</span></button><button type="button" class="opt" data-value="$750k – $2m"><b>$750k – $2m</b><span>New house scale</span></button><button type="button" class="opt" data-value="$2m+"><b>$2m+</b><span>Larger buildings</span></button></div>
+<div class="book-actions"><button type="button" class="btn ghost" data-back><span>← Back</span></button><button type="button" class="btn" data-next><span>Continue</span><span class="arrow">→</span></button></div></div>
+<div class="step-panel"><h2 class="h-med" style="margin-bottom:24px">Pick a date &amp; time</h2>
+<div class="field" style="max-width:340px;margin-bottom:26px"><label for="bookDate">Consultation date</label><input type="date" id="bookDate"></div>
+<div class="slots" id="slots" aria-label="Available times"></div>
+<p class="muted" style="margin-top:16px">Consultations run 60 minutes, in studio or by video call. Sundays closed.</p>
+<div class="book-actions"><button type="button" class="btn ghost" data-back><span>← Back</span></button><button type="button" class="btn" data-next><span>Continue</span><span class="arrow">→</span></button></div></div>
+<div class="step-panel"><h2 class="h-med" style="margin-bottom:24px">Your details</h2>
+<div class="form-grid">
+<div class="field"><label for="cName">Full name *</label><input id="cName" required autocomplete="name" placeholder="Alex Morgan"><span class="err">Please add your name</span></div>
+<div class="field"><label for="cEmail">Email *</label><input id="cEmail" type="email" required autocomplete="email" placeholder="alex@example.com"><span class="err">Enter a valid email</span></div>
+<div class="field"><label for="cPhone">Phone (optional)</label><input id="cPhone" type="tel" autocomplete="tel" placeholder="+44 …"></div>
+<div class="field full"><label for="cNotes">Anything we should know?</label><textarea id="cNotes" rows="4" placeholder="Site location, planning history, hopes, worries…"></textarea></div>
+</div>
+<div class="book-actions"><button type="button" class="btn ghost" data-back><span>← Back</span></button><button type="button" class="btn" data-next><span>Review booking</span><span class="arrow">→</span></button></div></div>
+<div class="step-panel"><h2 class="h-med" style="margin-bottom:24px">Review &amp; confirm</h2>
+<div id="reviewBox"></div>
+<p class="muted" style="margin-top:18px">Demo booking for portfolio demonstration — saved in your browser only, no email is sent.</p>
+<div class="book-actions"><button type="button" class="btn ghost" data-back><span>← Back</span></button><button type="button" class="btn magnetic" id="confirmBtn"><span>Confirm consultation</span><span class="arrow">→</span></button></div></div>
+</form>
+<aside class="summary" aria-label="Booking summary"><h3>Your consultation</h3><dl id="bookSummary"></dl></aside>
+</div></div></section>
+</main>
+<section class="cta"><div class="ring" aria-hidden="true"></div><div class="wrap">
+<p class="kicker" style="color:#fff">Start a project</p>
+<h2 class="rv">Have a site<br>in mind?</h2>
+<p class="lead" style="color:#fff;max-width:52ch;margin:22px 0 34px">Book a consultation and bring the awkward questions — planning, budget, buildability. We will bring drawings, options and honest advice.</p>
+<a class="btn light magnetic" href="consultation.html"><span>Book a consultation</span><span class="arrow">→</span></a>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><div class="foot-logo">FORMA<span style="color:var(--accent2)">.</span></div>
+<p style="opacity:.8;max-width:42ch;margin-top:18px">An architecture studio designing houses, workplaces, cultural buildings and the spaces between them.</p>
+<p class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</p></div>
+<div><h4>Explore</h4><a href="projects.html">Projects</a><a href="studio.html">Studio</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="journal.html">Journal</a></div>
+<div><h4>Work with us</h4><a href="consultation.html">Book consultation</a><a href="contact.html">Contact</a><a href="dashboard.html">Client dashboard</a><a href="projects.html">Saved projects</a></div>
+<div><h4>Studio</h4><p style="opacity:.85">Unit 7, Foundry Yard<br>Architecture District<br><br>hello@forma-architecture.example<br>+44 20 7946 0000</p></div>
+</div>
+<div class="foot-bottom"><span>© <span data-year>2026</span> FORMA Architecture — concept portfolio project.</span><span>Concrete · Light · Landscape</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body></html>

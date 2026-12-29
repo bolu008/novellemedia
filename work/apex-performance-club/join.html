@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join APEX | APEX Performance Club</title>
+<meta name="description" content="Join APEX Performance Club with a simple four-step signup. Choose a plan, set your goals, and get your member reference.">
+<meta property="og:title" content="Join APEX | APEX Performance Club">
+<meta property="og:description" content="Join APEX Performance Club with a simple four-step signup. Choose a plan, set your goals, and get your member reference.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80">
+<meta name="theme-color" content="#0a0b09">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="APEX Performance Club home">APEX<span>PERFORMANCE CLUB</span></a>
+    <nav class="main-nav" aria-label="Primary"><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html">Membership</a><a href="tools.html">Tools</a><a href="contact.html">Contact</a></nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="dashboard.html">Member dashboard</a>
+      <a class="btn btn-lime btn-sm" href="join.html">Join now</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile" hidden><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html">Membership</a><a href="tools.html">Tools</a><a href="contact.html">Contact</a><a href="dashboard.html">Member dashboard</a><a href="join.html" class="drawer-join">Join now</a></nav>
+</header>
+<main id="main">
+<section class="page-hero" style="background-image:linear-gradient(90deg,rgba(10,11,9,.92) 20%,rgba(10,11,9,.45)),url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1200&q=80')" role="img" aria-label="Athlete preparing to lift a barbell">
+  <div class="wrap reveal"><p class="kicker">Join APEX</p><h1>Start your membership</h1><p class="lede">Four short steps: plan, details, goals, review. Demo checkout — no payment is taken on this concept site.</p></div>
+</section>
+<section class="section"><div class="wrap narrow">
+  <ol class="steps" id="joinSteps">
+    <li class="active">1 · Plan</li><li>2 · Your details</li><li>3 · Goals</li><li>4 · Review</li>
+  </ol>
+  <form id="joinForm" novalidate>
+    <fieldset class="join-panel" data-step="1">
+      <legend>Choose your plan</legend>
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <button class="chip active" data-join-billing="monthly" type="button">Monthly</button>
+        <button class="chip" data-join-billing="annual" type="button">Annual — 2 months free</button>
+      </div>
+      <div id="joinPlans" class="join-plans"></div>
+      <p class="form-error" data-error="1" role="alert"></p>
+      <div class="step-actions"><span></span><button class="btn btn-lime" type="button" data-next="2">Continue</button></div>
+    </fieldset>
+    <fieldset class="join-panel" data-step="2" hidden>
+      <legend>Your details</legend>
+      <label>Full name<input type="text" id="joinName" autocomplete="name" required></label>
+      <label>Email<input type="email" id="joinEmail" autocomplete="email" required></label>
+      <label>Phone<input type="tel" id="joinPhone" autocomplete="tel" placeholder="+1 555 000 1234" required></label>
+      <label>Preferred coach (optional)<select id="joinCoach"><option value="">No preference</option></select></label>
+      <p class="form-error" data-error="2" role="alert"></p>
+      <div class="step-actions"><button class="btn btn-outline-dark" type="button" data-back="1">Back</button><button class="btn btn-lime" type="button" data-next="3">Continue</button></div>
+    </fieldset>
+    <fieldset class="join-panel" data-step="3" hidden>
+      <legend>Your goals</legend>
+      <label>Main goal<select id="joinGoal" required>
+        <option value="">Select a goal</option><option>Build strength</option><option>Build muscle</option>
+        <option>Improve conditioning</option><option>Lose body fat</option><option>Train for an event</option><option>General health &amp; mobility</option></select></label>
+      <label>Experience level<select id="joinExperience" required>
+        <option value="">Select your level</option><option>Beginner (under 6 months)</option>
+        <option>Intermediate (6 months – 2 years)</option><option>Advanced (2+ years)</option></select></label>
+      <label>Sessions per week<select id="joinSessions" required>
+        <option value="">Select frequency</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+      <label>Start date<input type="date" id="joinStart" required></label>
+      <label>Anything we should know? (optional)<textarea id="joinNotes" rows="3" placeholder="Injuries, preferences, questions…"></textarea></label>
+      <p class="form-error" data-error="3" role="alert"></p>
+      <div class="step-actions"><button class="btn btn-outline-dark" type="button" data-back="2">Back</button><button class="btn btn-lime" type="button" data-next="4">Review membership</button></div>
+    </fieldset>
+    <fieldset class="join-panel" data-step="4" hidden>
+      <legend>Review &amp; confirm</legend>
+      <div id="joinReview" class="review-box"></div>
+      <label class="check"><input type="checkbox" id="joinAgree"> I understand this is a demo checkout and no payment will be taken.</label>
+      <p class="form-error" data-error="4" role="alert"></p>
+      <div class="step-actions"><button class="btn btn-outline-dark" type="button" data-back="3">Back</button><button class="btn btn-lime" type="submit">Confirm membership</button></div>
+    </fieldset>
+  </form>
+  <div id="joinSuccess" class="success-box" hidden>
+    <p class="kicker dark">Welcome to APEX</p><h2>Membership confirmed</h2>
+    <p id="joinSuccessText"></p>
+    <div class="modal-actions"><a class="btn btn-dark" href="dashboard.html">Open member dashboard</a><a class="btn btn-outline-dark" href="schedule.html">Book your first class</a></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html">APEX<span>PERFORMANCE CLUB</span></a>
+      <p class="muted">Strength, conditioning and coaching under one roof. Train with intent, recover with purpose, progress on a plan.</p>
+    </div>
+    <nav aria-label="Explore"><h3>Explore</h3>
+      <a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Class schedule</a><a href="tools.html">Fitness tools</a>
+    </nav>
+    <nav aria-label="Membership"><h3>Membership</h3>
+      <a href="membership.html">Plans &amp; pricing</a><a href="join.html">Join APEX</a><a href="dashboard.html">Member dashboard</a><a href="contact.html">Contact us</a>
+    </nav>
+    <div><h3>Club hours</h3>
+      <p class="muted">Mon–Fri · 5:30am – 10:00pm<br>Sat · 7:00am – 8:00pm<br>Sun · 8:00am – 6:00pm</p>
+      <p class="muted">128 Meridian Avenue<br>hello@apexperformance.club</p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> APEX Performance Club.</p>
+    <p class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

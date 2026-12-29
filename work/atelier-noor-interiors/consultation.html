@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Design Consultation — Atelier Noor Interiors</title><meta name="description" content="Multi-step interior design consultation booking with date, time and project details.">
+<meta property="og:title" content="Book a Design Consultation — Atelier Noor Interiors"><meta property="og:description" content="Multi-step interior design consultation booking with date, time and project details.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;550;650;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="consultation"><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html">Atelier <span>Noor</span><small>Interiors</small></a>
+<nav class="main" aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="shop.html">Shop</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav>
+<div class="nav-actions">
+<a class="btn sm clay" href="consultation.html">Book consultation</a>
+<button class="icon-btn" data-open-cart aria-label="Open cart">🛍<span class="count cart-count">0</span></button>
+<button class="icon-btn burger" data-open-drawer aria-label="Open menu">☰</button>
+</div></div></header>
+<div class="scrim" data-close-panels></div>
+<aside class="drawer" aria-label="Mobile navigation"><div class="drawer-head"><span class="logo">Atelier <span>Noor</span></span>
+<button class="icon-btn" data-close-panels aria-label="Close menu">✕</button></div><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="shop.html">Shop</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="consultation.html">Book consultation</a><a href="dashboard.html">Client dashboard</a><a href="checkout.html">Checkout</a></aside>
+<aside class="cart-drawer" aria-label="Shopping cart"><div class="drawer-head" style="padding:22px 24px 0"><h3 style="margin:0">Your cart</h3>
+<button class="icon-btn" data-close-panels aria-label="Close cart">✕</button></div>
+<div class="cart-items" id="cartItems"></div>
+<div class="cart-foot"><div class="sum-row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+<p class="hint" id="cartShipNote"></p><a class="btn clay" href="checkout.html" style="width:100%;justify-content:center">Go to checkout</a>
+<p class="hint" style="text-align:center">Demo checkout · promo code NOOR10 = 10% off</p></div></aside>
+<main id="main"><section class="page-hero"><div class="wrap"><p class="eyebrow">Consultation</p><h1>Book a design consultation</h1><p class="lead">Five short steps. Your booking is saved to your client dashboard on this device.</p></div></section>
+<section class="section" style="padding-top:20px"><div class="wrap" id="consultWrap">
+<div class="wizard"><div class="panel">
+<div class="progress" id="cProgress"><span></span><span></span><span></span><span></span><span></span></div>
+<p class="eyebrow" id="cStepLabel">Step 1 of 5</p>
+<div class="wizard-step" data-step="1"><h2>What are we designing?</h2><div class="radio-cards" style="margin-top:18px">
+<label class="radio-card"><input type="radio" name="ctype" value="Full home"><strong>Full home</strong><br><span class="muted small">Apartment or house, end to end</span></label>
+<label class="radio-card"><input type="radio" name="ctype" value="Single room"><strong>Single room</strong><br><span class="muted small">Living, bedroom or studio reset</span></label>
+<label class="radio-card"><input type="radio" name="ctype" value="Hospitality"><strong>Hospitality</strong><br><span class="muted small">Hotel, restaurant or rental</span></label>
+<label class="radio-card"><input type="radio" name="ctype" value="Workspace"><strong>Workspace</strong><br><span class="muted small">Office or creative studio</span></label></div></div>
+<div class="wizard-step" data-step="2"><h2>Rooms &amp; budget</h2><div class="grid g2" style="margin-top:18px">
+<div class="field"><label for="cRooms">Rooms in scope</label><select id="cRooms"><option value="">Choose…</option><option>1 room</option><option>2–3 rooms</option><option>4–6 rooms</option><option>Whole property</option></select></div>
+<div class="field"><label for="cBudget">Budget range (USD)</label><select id="cBudget"><option value="">Choose…</option><option>Under $10,000</option><option>$10,000 – $30,000</option><option>$30,000 – $75,000</option><option>$75,000+</option><option>Not sure yet</option></select></div></div>
+<p class="hint">Not sure? Try the <a href="services.html">budget estimator</a> first.</p></div>
+<div class="wizard-step" data-step="3"><h2>Pick a date &amp; time</h2><div class="grid g2" style="margin-top:18px">
+<div class="field"><label for="cDate">Date</label><input id="cDate" type="date"></div>
+<div class="field"><label>Format</label><div>
+<label style="font-weight:500;display:block;padding:6px 0"><input type="radio" name="cmode" value="Video call" style="width:auto"> Video call</label>
+<label style="font-weight:500;display:block;padding:6px 0"><input type="radio" name="cmode" value="At the studio" style="width:auto"> At the studio</label>
+<label style="font-weight:500;display:block;padding:6px 0"><input type="radio" name="cmode" value="At my property" style="width:auto"> At my property</label></div></div></div>
+<p><strong>Available times</strong></p><div class="slots" id="cSlots"></div></div>
+<div class="wizard-step" data-step="4"><h2>Your details</h2><div class="grid g2" style="margin-top:18px">
+<div class="field"><label for="cName">Full name *</label><input id="cName" autocomplete="name" placeholder="Your name"></div>
+<div class="field"><label for="cEmail">Email *</label><input id="cEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field"><label for="cPhone">Phone (optional)</label><input id="cPhone" type="tel" autocomplete="tel" placeholder="+1 …"></div>
+<div class="field"><label for="cNotes">Anything we should know?</label><input id="cNotes" placeholder="Timeline, must-keep pieces, inspiration…"></div></div></div>
+<div class="wizard-step" data-step="5"><h2>Review your consultation</h2><div id="cReview" style="margin-top:14px"></div></div>
+<p class="error" id="cError" role="alert"></p>
+<div class="row" style="margin-top:22px"><button type="button" class="btn ghost" id="cBack">Back</button>
+<button type="button" class="btn clay" id="cNext">Continue</button></div>
+</div>
+<aside class="panel summary"><h3>Booking summary</h3><div id="cSummary"></div></aside>
+</div></div></section></main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><a class="logo" href="index.html" style="color:#fff">Atelier <span>Noor</span></a>
+<p style="color:#cbbfa9;max-width:34ch">Warm minimalist interiors for homes, hotels and workspaces — designed slowly, finished properly.</p></div>
+<div><h3>Studio</h3><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="journal.html">Journal</a></div>
+<div><h3>Shop</h3><a href="shop.html">All pieces</a><a href="checkout.html">Checkout</a><a href="dashboard.html">Client dashboard</a></div>
+<div><h3>Contact</h3><a href="consultation.html">Book a consultation</a><a href="contact.html">Enquire</a><a href="mailto:studio@ateliernoor.example">studio@ateliernoor.example</a><span style="display:block;padding:5px 0">Tue–Sat · 9:00–18:00</span></div>
+</div><div class="foot-note">© <span id="year">2026</span> Atelier Noor Interiors. Concept website created by Novelle Media for portfolio demonstration. Imagery via Unsplash; demo data is stored only in your browser.</div>
+</div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+</body></html>

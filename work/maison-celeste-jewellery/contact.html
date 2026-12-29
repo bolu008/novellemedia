@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Viewing — Maison Céleste</title><meta name="description" content="Book a Maison Céleste boutique appointment or write to the maison.">
+<meta property="og:title" content="Book a Viewing — Maison Céleste"><meta property="og:description" content="Book a Maison Céleste boutique appointment or write to the maison.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><div id="cursorGlow" aria-hidden="true"></div><canvas id="sparkles" aria-hidden="true"></canvas>
+<header class=""><div class="nav"><a class="logo" href="index.html">Maison <em>Céleste</em></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="collections.html">Collections</a><a href="bespoke.html">Bespoke</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></nav>
+<button class="iconbtn" data-open-cart>Bag<span class="badge cart-count">0</span></button>
+<a class="iconbtn" href="dashboard.html">Account</a>
+<button class="burger" id="burger" aria-label="Open menu">☰</button></div></header>
+<div class="drawer" id="drawer"><button class="close" id="drawerClose" aria-label="Close menu">×</button><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="collections.html">Collections</a><a href="bespoke.html">Bespoke</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="checkout.html">Checkout</a><a href="dashboard.html">Dashboard</a>
+<button data-open-cart style="text-align:left;font-family:var(--serif);font-size:2rem;padding:8px 0">Bag (<span class="cart-count">0</span>)</button></div>
+<main id="main"><div class="page-hero"><div class="bg" data-parallax style="background-image:url('https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=1600&q=80&auto=format&fit=crop')"></div><div class="wrap">
+<div class="eyebrow fade-up">Boutique</div><h1 style="margin-top:16px"><span class="line-mask"><span>Book a Private Viewing</span></span></h1><p class="fade-up">Champagne, daylight lamps and the full collection — by appointment, Tuesday to Saturday.</p></div></div>
+<section><div class="wrap split" style="align-items:start">
+<form class="form-card reveal" id="apptForm" novalidate><h2 style="font-size:2.2rem">Appointment</h2>
+<label for="aType">Appointment type</label><select id="aType"><option>Bridal consultation</option><option>Bespoke design session</option><option>Collection viewing</option><option>Ring sizing & care</option></select>
+<label for="aDate">Date</label><input id="aDate" type="date">
+<label for="aTime">Time</label><select id="aTime"><option value="">Choose a time</option><option>10:00</option><option>11:30</option><option>13:00</option><option>14:30</option><option>16:00</option><option>17:30</option></select>
+<label for="aName">Full name</label><input id="aName" autocomplete="name">
+<label for="aEmail">Email</label><input id="aEmail" type="email" autocomplete="email">
+<button class="btn solid shine magnetic" style="margin-top:26px;width:100%">Request appointment</button>
+<p style="color:var(--muted);font-size:.88rem;margin-top:12px">Closed Sundays. Demo booking saved to your dashboard.</p></form>
+<div class="reveal"><div class="ph" style="overflow:hidden"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1200&q=80&auto=format&fit=crop" alt="Diamond earring detail" style="width:100%;aspect-ratio:4/3;object-fit:cover" loading="lazy"></div>
+<h2 style="font-size:2.2rem;margin:34px 0 12px">Write to the maison</h2>
+<form id="enquiryForm" novalidate><label for="eName">Name</label><input id="eName" autocomplete="name">
+<label for="eEmail">Email</label><input id="eEmail" type="email" autocomplete="email">
+<label for="eMsg">Message</label><textarea id="eMsg" rows="4"></textarea>
+<button class="btn dark magnetic" style="margin-top:20px">Send message</button></form>
+<div style="margin-top:38px">
+<div class="acc"><button aria-expanded="false">Where is the boutique? <span>+</span></button><div class="panel"><p>This is a concept boutique for portfolio demonstration. A live client version would list the real address, map and opening hours here.</p></div></div>
+<div class="acc"><button aria-expanded="false">Can I try pieces at home? <span>+</span></button><div class="panel"><p>Selected pieces can be viewed by appointment; bespoke commissions include a wax or CAD preview before making.</p></div></div>
+<div class="acc"><button aria-expanded="false">Do you resize rings? <span>+</span></button><div class="panel"><p>Complimentary first resizing within 60 days on Céleste rings, excluding eternity bands which are made to size.</p></div></div>
+</div></div></div></section></main>
+<footer><div class="foot"><div><div class="logo" style="color:#fff">Maison <em>Céleste</em></div>
+<p style="margin-top:16px;max-width:340px">Fine jewellery composed around light — solitaires, coloured stones and bespoke commissions, hand-finished in our atelier.</p></div>
+<div><h4>Shop</h4><a href="shop.html?cat=Rings">Rings</a><a href="shop.html?cat=Necklaces">Necklaces</a><a href="shop.html?cat=Earrings">Earrings</a><a href="shop.html?cat=Bracelets">Bracelets</a></div>
+<div><h4>Maison</h4><a href="collections.html">Collections</a><a href="bespoke.html">Bespoke</a><a href="journal.html">Journal</a><a href="contact.html">Book a viewing</a></div>
+<div><h4>Care</h4><a href="dashboard.html">Your dashboard</a><a href="checkout.html">Checkout</a><a href="article.html?slug=caring-for-jewellery">Jewellery care</a><a href="article.html?slug=ring-size-guide">Ring size guide</a></div></div>
+<div class="foot-base"><span>© 2026 Maison Céleste — concept brand.</span><span>Concept website created by Novelle Media for portfolio demonstration.</span></div></footer>
+<div class="veil2" id="veil2"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="cart-head"><h3 style="font-family:var(--serif);font-size:1.7rem">Your Bag</h3><button id="cartClose" aria-label="Close bag" style="font-size:1.5rem">×</button></div>
+<div class="cart-items" id="cartItems"></div><div class="cart-foot"><div style="display:flex;justify-content:space-between;margin-bottom:16px"><span>Subtotal</span><b id="cartSub">$0.00</b></div>
+<a class="btn solid shine" href="checkout.html" style="display:block;text-align:center">Checkout</a>
+<p style="color:var(--muted);font-size:.85rem;margin-top:12px;text-align:center">Insured complimentary shipping over $500 · Code CELESTE10 for 10% off</p></div></aside>
+<div class="modal" id="qvModal" role="dialog" aria-label="Quick view"><div class="veil"></div><div class="box" id="qvBox"></div></div>
+<div class="modal" id="ringModal" role="dialog" aria-label="Ring size guide"><div class="veil"></div><div class="box">
+<button class="x" data-close-ring aria-label="Close">×</button><div class="eyebrow" style="color:#9a7a34">Ring Size Guide</div>
+<h2 style="font-size:2.6rem;margin:12px 0 8px">Find your size</h2><p style="color:var(--muted);max-width:520px">Slide to your size and compare the circle with a ring you already wear — place it over the screen at 100% zoom. Measure in the evening for the truest fit.</p>
+<div class="ring-visual" style="margin:36px 0"><div class="ring-circle" id="ringCircle" style="width:106px;height:106px"></div>
+<div><div id="ringSizeLabel" style="font-family:var(--serif);font-size:2.2rem">Size L</div><div class="meta" id="ringMm">16.5 mm inner diameter</div></div></div>
+<input type="range" id="ringRange" min="0" max="9" step="1" value="4" aria-label="Ring size">
+<div style="display:flex;justify-content:space-between" class="meta"><span>H</span><span>Q</span></div></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script></body></html>

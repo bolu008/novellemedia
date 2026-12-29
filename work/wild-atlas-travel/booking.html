@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Journey — Wild Atlas</title><meta name="description" content="Multi-step Wild Atlas demo booking with live pricing.">
+<meta property="og:title" content="Book a Journey — Wild Atlas"><meta property="og:description" content="Multi-step Wild Atlas demo booking with live pricing."><meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head>
+<body data-page="booking"><a class="skip" href="#main">Skip to content</a>
+<header class=""><div class="wrap nav"><a class="logo" href="index.html" aria-label="Wild Atlas home"><i>✦</i>Wild Atlas</a>
+<nav class="links" aria-label="Primary"><a href="index.html" class="">Home</a><a href="destinations.html" class="">Destinations</a><a href="tours.html" class="">Tours</a><a href="experiences.html" class="">Experiences</a><a href="journal.html" class="">Journal</a><a href="contact.html" class="">Contact</a><a href="dashboard.html" class="">Dashboard</a></nav>
+<div class="nav-cta"><a class="btn small magnetic" href="booking.html">Plan a journey</a><button class="burger" aria-label="Open menu">☰</button></div></div></header>
+<div class="scrim"></div><aside class="drawer" aria-label="Mobile menu"><button class="close" aria-label="Close menu" style="position:static;align-self:flex-end">×</button><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="tours.html">Tours</a><a href="experiences.html">Experiences</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a><a class="btn light" href="booking.html" style="margin-top:20px;justify-content:center">Plan a journey</a></aside>
+<main id="main"><div class="page-hero"><div class="wrap"><p class="eyebrow">Booking</p><h1>Plan your<br>wild journey.</h1><p class="lead">Four steps, live pricing and a saved confirmation in your dashboard. Demo only — no payment is taken.</p></div></div>
+<section><div class="wrap"><form class="wizard" id="bookingForm" novalidate><div>
+<div class="steps"><span>1 · Journey</span><span>2 · Date & travellers</span><span>3 · Extras</span><span>4 · Details</span></div>
+<div class="panel">
+<div class="step on"><h2>Choose your journey</h2><div class="field"><label for="bkTour">Tour</label><select id="bkTour"></select></div><p class="muted">Prices are per person and include guiding, stays and activities in the itinerary.</p></div>
+<div class="step"><h2>When, and who’s coming?</h2><div class="form-grid">
+<div class="field"><label for="bkDate">Departure date</label><input id="bkDate" type="date" required></div>
+<div class="field"><label for="bkTravellers">Travellers</label><input id="bkTravellers" type="number" min="1" max="10" value="2" required></div></div></div>
+<div class="step"><h2>Enhance the journey</h2><div class="form-grid" id="extrasBox"></div></div>
+<div class="step"><h2>Your details</h2><div class="form-grid">
+<div class="field"><label for="bkName">Full name</label><input id="bkName" autocomplete="name" placeholder="Your name"></div>
+<div class="field"><label for="bkEmail">Email</label><input id="bkEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field full"><label for="bkNotes">Anything we should know?</label><textarea id="bkNotes" rows="4" placeholder="Interests, celebrations, accessibility needs…"></textarea></div>
+<label class="extra full"><input type="checkbox" id="bkConsent"><span>I understand this is a portfolio demo booking and no payment or real reservation will be made.</span></label></div></div>
+<p class="error" id="bkError" role="alert"></p>
+<div style="display:flex;justify-content:space-between;gap:14px;margin-top:10px"><button type="button" class="btn ghost" id="bkBack">← Back</button><button type="button" class="btn magnetic" id="bkNext">Continue →</button></div>
+</div></div>
+<aside class="sticky-card" id="bkSummary" aria-live="polite"></aside></form></div></section></main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html"><i>✦</i>Wild Atlas</a><p>Slow, cinematic journeys to wild places — designed around expert guides, small groups and time to truly arrive.</p></div>
+<div><h3>Explore</h3><a href="destinations.html">Destinations</a><a href="tours.html">Tours</a><a href="experiences.html">Experiences</a><a href="journal.html">Journal</a></div>
+<div><h3>Plan</h3><a href="booking.html">Book a journey</a><a href="dashboard.html">Your dashboard</a><a href="contact.html">Contact</a></div>
+<div><h3>Studio</h3><p>hello@wildatlas.example<br>By appointment<br>Worldwide departures</p></div></div>
+<div class="concept"><span>Concept website created by Novelle Media for portfolio demonstration.</span><span>Demo bookings save only in your browser.</span></div></div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script></body></html>

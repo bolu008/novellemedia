@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo workspace — Northloop</title>
+<meta name="description" content="Northloop demo dashboard: KPIs, charts, task management, team capacity, activity and settings.">
+<meta property="og:title" content="Demo workspace — Northloop">
+<meta property="og:description" content="Northloop demo dashboard: KPIs, charts, task management, team capacity, activity and settings.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="dashboard">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<nav aria-label="Main"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a></nav>
+<div class="nav-cta"><a class="btn ghost small" href="dashboard.html">Live demo</a><a class="btn small" href="signup.html">Start free trial</a></div>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><div class="drawer"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a><a href="dashboard.html">Demo dashboard</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<span class="eyebrow">Live demo</span>
+<h1 id="wsName">Demo workspace</h1>
+<p class="lede">A working sample workspace. Add and update tasks, switch chart ranges and change settings — everything persists in your browser.</p>
+<div class="demo-banner"><b>Demo data:</b> projects, people and metrics below are sample data for demonstration. Use “Reset demo data” in Settings to start over.</div>
+</div></section>
+<section style="padding-top:10px"><div class="wrap">
+<div class="dash-layout">
+<aside class="side" aria-label="Dashboard views">
+<button data-view="overview" class="on">📊 Overview</button>
+<button data-view="tasks">🗂️ Tasks</button>
+<button data-view="team">👥 Team &amp; activity</button>
+<button data-view="settings">⚙️ Settings</button>
+</aside>
+<div>
+<div class="dview on" id="view-overview">
+<div class="dgrid">
+<div class="dcard"><small>Tracked revenue (demo)</small><b id="kpiRevenue">—</b></div>
+<div class="dcard"><small>Total tasks</small><b id="kpiTasks">—</b></div>
+<div class="dcard"><small>Completed</small><b id="kpiDone">—</b> <span class="up" id="kpiProgress"></span></div>
+<div class="dcard"><small>Connected integrations</small><b id="kpiInts">—</b></div>
+</div>
+<div class="panel">
+<div class="panel-head"><h3>Revenue &amp; completed tasks</h3>
+<div class="legend"><span><i style="background:#6d4aff"></i>Revenue ($k)</span><span><i style="background:#19c2d8"></i>Tasks</span></div>
+<div class="chips" id="rangeChips">
+<button class="chip" data-range="7d" aria-pressed="false">7 days</button>
+<button class="chip" data-range="30d" aria-pressed="true">30 days</button>
+<button class="chip" data-range="90d" aria-pressed="false">90 days</button>
+</div></div>
+<div id="dashChart"></div>
+</div>
+</div>
+
+<div class="dview" id="view-tasks">
+<div class="panel">
+<div class="panel-head"><h3>Add a task</h3></div>
+<form id="addTaskForm">
+<div class="grid2">
+<div class="field"><label for="ntTitle">Task title *</label><input id="ntTitle" placeholder="e.g. Prepare launch checklist"></div>
+<div class="field"><label for="ntProject">Project</label>
+<select id="ntProject"><option>Product Launch</option><option>Growth</option><option>Website Refresh</option><option>Operations</option><option>Hiring</option></select></div>
+<div class="field"><label for="ntOwner">Owner</label>
+<select id="ntOwner"><option>Amara O.</option><option>Daniel K.</option><option>Priya S.</option><option>Tom H.</option><option>Lena M.</option></select></div>
+<div class="field"><label for="ntPriority">Priority</label>
+<select id="ntPriority"><option>High</option><option selected>Medium</option><option>Low</option></select></div>
+<div class="field"><label for="ntDue">Due date</label><input id="ntDue" type="date"></div>
+<div class="field" style="align-self:end"><button class="btn" type="submit" style="width:100%">Add task</button></div>
+</div></form>
+</div>
+<div class="panel">
+<div class="panel-head"><h3>Tasks</h3>
+<div class="search" style="max-width:280px"><input id="taskSearch" type="search" placeholder="Search tasks…" aria-label="Search tasks"></div>
+<div class="chips" id="taskChips">
+<button class="chip" data-filter="All" aria-pressed="true">All</button>
+<button class="chip" data-filter="To do" aria-pressed="false">To do</button>
+<button class="chip" data-filter="In progress" aria-pressed="false">In progress</button>
+<button class="chip" data-filter="Done" aria-pressed="false">Done</button>
+</div></div>
+<div id="taskList"></div>
+</div>
+</div>
+
+<div class="dview" id="view-team">
+<div class="panel"><div class="panel-head"><h3>Team capacity (demo)</h3></div><div id="teamList"></div></div>
+<div class="panel"><div class="panel-head"><h3>Activity</h3></div><ul class="feed" id="feed"></ul></div>
+</div>
+
+<div class="dview" id="view-settings">
+<div class="panel"><div class="panel-head"><h3>Workspace settings</h3></div>
+<div class="setting-row"><div><b>Weekly digest</b><p>One Monday summary instead of daily noise.</p></div>
+<label class="switch"><input type="checkbox" data-setting="digest" data-label="Weekly digest" aria-label="Weekly digest"><span></span></label></div>
+<div class="setting-row"><div><b>Deadline reminders</b><p>Nudge owners two days before work is due.</p></div>
+<label class="switch"><input type="checkbox" data-setting="reminders" data-label="Deadline reminders" aria-label="Deadline reminders"><span></span></label></div>
+<div class="setting-row"><div><b>Approval escalation</b><p>Flag approvals waiting longer than 48 hours.</p></div>
+<label class="switch"><input type="checkbox" data-setting="approvals" data-label="Approval escalation" aria-label="Approval escalation"><span></span></label></div>
+</div>
+<div class="panel"><div class="panel-head"><h3>Demo data</h3></div>
+<p style="color:var(--muted);margin-bottom:16px">Clear tasks, activity, settings, integrations and enquiries stored in this browser, and reseed the sample workspace.</p>
+<button class="btn danger" id="resetDemo">Reset demo data</button></div>
+</div>
+</div>
+</div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<p style="margin-top:16px;max-width:320px">The operations platform for growing teams — projects, analytics and automations in one calm workspace.</p></div>
+<div><h4>Product</h4><a href="features.html">Features</a><a href="product.html">Product tour</a><a href="pricing.html">Pricing</a><a href="integrations.html">Integrations</a><a href="dashboard.html">Demo dashboard</a></div>
+<div><h4>Company</h4><a href="use-cases.html">Use cases</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div>
+<div><h4>Popular resources</h4><a href="article.html?slug=ops-dashboard-guide">Operations dashboard guide</a><a href="article.html?slug=automation-ideas">7 automations for week one</a><a href="article.html?slug=capacity-planning">Capacity planning</a><a href="article.html?slug=security-overview">Security overview</a></div>
+</div>
+<div class="foot-base"><span>© 2026 Northloop. Concept website created by Novelle Media for portfolio demonstration.</span>
+<span>Demo data is stored only in your browser.</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

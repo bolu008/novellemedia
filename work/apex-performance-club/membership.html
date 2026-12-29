@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Membership Plans | APEX Performance Club</title>
+<meta name="description" content="Compare APEX Performance Club membership plans from $39/month with monthly and annual billing options.">
+<meta property="og:title" content="Membership Plans | APEX Performance Club">
+<meta property="og:description" content="Compare APEX Performance Club membership plans from $39/month with monthly and annual billing options.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80">
+<meta name="theme-color" content="#0a0b09">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="APEX Performance Club home">APEX<span>PERFORMANCE CLUB</span></a>
+    <nav class="main-nav" aria-label="Primary"><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html" class="active" aria-current="page">Membership</a><a href="tools.html">Tools</a><a href="contact.html">Contact</a></nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="dashboard.html">Member dashboard</a>
+      <a class="btn btn-lime btn-sm" href="join.html">Join now</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile" hidden><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html" class="active" aria-current="page">Membership</a><a href="tools.html">Tools</a><a href="contact.html">Contact</a><a href="dashboard.html">Member dashboard</a><a href="join.html" class="drawer-join">Join now</a></nav>
+</header>
+<main id="main">
+<section class="page-hero" style="background-image:linear-gradient(90deg,rgba(10,11,9,.92) 20%,rgba(10,11,9,.45)),url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1400&q=80')" role="img" aria-label="Athlete training in a dark gym">
+  <div class="wrap reveal"><p class="kicker">Membership</p><h1>Plans that fit your training</h1><p class="lede">Three straightforward plans. Switch between monthly and annual billing — annual saves you two months.</p></div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="billing-toggle" role="group" aria-label="Billing period">
+    <button class="chip active" data-billing="monthly" type="button">Monthly</button>
+    <button class="chip" data-billing="annual" type="button">Annual <span class="save">2 months free</span></button>
+  </div>
+  <div class="grid grid-3" id="planGrid"></div>
+  <h2 class="subhead">Compare plans</h2>
+  <div class="table-wrap"><table class="compare">
+    <thead><tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col">Pro</th><th scope="col">Elite</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Open gym access</th><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th scope="row">Classes</th><td>2 / week</td><td>Unlimited</td><td>Unlimited</td></tr>
+      <tr><th scope="row">Progress check-ins</th><td>—</td><td>Monthly</td><td>Monthly</td></tr>
+      <tr><th scope="row">Personal training</th><td>Member rate</td><td>Member rate</td><td>2 sessions / month</td></tr>
+      <tr><th scope="row">Nutrition guidance</th><td>—</td><td>—</td><td>✓</td></tr>
+      <tr><th scope="row">Guest passes</th><td>—</td><td>1 / month</td><td>2 / month</td></tr>
+      <tr><th scope="row">Priority booking</th><td>—</td><td>—</td><td>✓</td></tr>
+      <tr><th scope="row">Freeze option</th><td>—</td><td>1 month / year</td><td>2 months / year</td></tr>
+    </tbody></table></div>
+  <div class="note-box"><h3>How joining works</h3>
+  <p>Choose a plan, complete the short signup, and receive your member reference instantly. This concept site runs a demo checkout — no payment is collected and no card details are requested.</p></div>
+</div></section>
+<section class="cta-band"><div class="wrap cta-in reveal">
+  <div><p class="kicker dark">Start this week</p><h2>Your first session is on the plan, not on impulse.</h2>
+  <p>Pick a membership, book a class, and meet your coach. No joining fee during the concept launch period.</p></div>
+  <div class="cta-actions"><a class="btn btn-dark" href="join.html">Join APEX</a><a class="btn btn-outline-dark" href="schedule.html">Book a class</a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html">APEX<span>PERFORMANCE CLUB</span></a>
+      <p class="muted">Strength, conditioning and coaching under one roof. Train with intent, recover with purpose, progress on a plan.</p>
+    </div>
+    <nav aria-label="Explore"><h3>Explore</h3>
+      <a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Class schedule</a><a href="tools.html">Fitness tools</a>
+    </nav>
+    <nav aria-label="Membership"><h3>Membership</h3>
+      <a href="membership.html">Plans &amp; pricing</a><a href="join.html">Join APEX</a><a href="dashboard.html">Member dashboard</a><a href="contact.html">Contact us</a>
+    </nav>
+    <div><h3>Club hours</h3>
+      <p class="muted">Mon–Fri · 5:30am – 10:00pm<br>Sat · 7:00am – 8:00pm<br>Sun · 8:00am – 6:00pm</p>
+      <p class="muted">128 Meridian Avenue<br>hello@apexperformance.club</p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> APEX Performance Club.</p>
+    <p class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

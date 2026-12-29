@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing — Northloop</title>
+<meta name="description" content="Northloop pricing: simple per-seat plans, free guests, annual savings and a seat calculator.">
+<meta property="og:title" content="Pricing — Northloop">
+<meta property="og:description" content="Northloop pricing: simple per-seat plans, free guests, annual savings and a seat calculator.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="pricing">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<nav aria-label="Main"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a></nav>
+<div class="nav-cta"><a class="btn ghost small" href="dashboard.html">Live demo</a><a class="btn small" href="signup.html">Start free trial</a></div>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><div class="drawer"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a><a href="dashboard.html">Demo dashboard</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap" style="text-align:center">
+<span class="eyebrow">Pricing</span>
+<h1>Simple pricing that <span class="grad">scales with your team.</span></h1>
+<p class="lede" style="margin-left:auto;margin-right:auto">Per-seat plans, free guests, no platform fees. Annual billing saves two months.</p>
+<div class="toggle" role="group" aria-label="Billing period">
+<button data-billing="monthly" aria-pressed="true">Monthly</button>
+<button data-billing="annual" aria-pressed="false">Annual · save 17%</button>
+</div>
+</div></section>
+<section style="padding-top:36px"><div class="wrap">
+<div class="plans" id="plans"></div>
+</div></section>
+<section class="white"><div class="wrap">
+<div class="calc reveal">
+<div><h2 style="color:#fff">Calculate your price</h2>
+<p style="margin:12px 0 24px">Drag the seat count and pick a plan — the estimate updates with your billing choice above.</p>
+<label for="seats">Seats: <span id="seatsOut">10 seats</span></label>
+<input id="seats" type="range" min="1" max="200" value="10">
+<label for="calcPlan" style="margin-top:20px">Plan</label>
+<select id="calcPlan"><option value="starter">Starter</option><option value="growth" selected>Growth</option><option value="scale">Scale</option></select>
+</div>
+<div class="calc-out"><small style="color:#b9bde0;font-weight:700">ESTIMATED TOTAL</small>
+<div><b id="calcOut">$2,880</b></div>
+<p id="calcNote" style="margin:8px 0 20px"></p>
+<a class="btn" id="calcCta" href="signup.html?plan=growth&amp;billing=monthly&amp;seats=10">Start free trial with this setup</a>
+</div></div>
+</div></section>
+<section><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Compare plans</span><h2>Every plan, side by side</h2></div>
+<div class="table-wrap reveal"><table>
+<thead><tr><th>Feature</th><th>Starter</th><th>Growth</th><th>Scale</th></tr></thead>
+<tbody>
+<tr><td>Projects &amp; tasks</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+<tr><td>Core analytics dashboards</td><td class="check">✓</td><td class="check">✓</td><td class="check">✓</td></tr>
+<tr><td>Automations &amp; approvals</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+<tr><td>Custom reports &amp; exports</td><td class="dash">—</td><td class="check">✓</td><td class="check">✓</td></tr>
+<tr><td>Activity history</td><td>7 days</td><td>Unlimited</td><td>Unlimited</td></tr>
+<tr><td>SSO / SAML &amp; audit log</td><td class="dash">—</td><td class="dash">—</td><td class="check">✓</td></tr>
+<tr><td>Support</td><td>Email</td><td>Priority</td><td>Dedicated manager</td></tr>
+<tr><td>Uptime SLA</td><td class="dash">—</td><td class="dash">—</td><td>99.9%</td></tr>
+</tbody></table></div>
+</div></section>
+<section class="white"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">FAQ</span><h2>Pricing questions</h2></div>
+<div class="faq">
+<details><summary>How does the free trial work?</summary><p>Pick a plan, set up your workspace and explore with sample data. No card is required for the demo, and you can reset the demo data at any time from the dashboard.</p></details>
+<details><summary>Can I change plans later?</summary><p>Yes. Upgrade, downgrade or change seat counts at any time; changes are prorated and your data, dashboards and automations carry over.</p></details>
+<details><summary>Do guests cost a seat?</summary><p>No. Read-only guests and commenters are free on every plan, so stakeholders can follow progress without a full seat.</p></details>
+<details><summary>Is my data exportable?</summary><p>Everything — projects, tasks, reports and the audit log — can be exported as CSV or via the API. Your data is never held hostage.</p></details>
+</div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<p style="margin-top:16px;max-width:320px">The operations platform for growing teams — projects, analytics and automations in one calm workspace.</p></div>
+<div><h4>Product</h4><a href="features.html">Features</a><a href="product.html">Product tour</a><a href="pricing.html">Pricing</a><a href="integrations.html">Integrations</a><a href="dashboard.html">Demo dashboard</a></div>
+<div><h4>Company</h4><a href="use-cases.html">Use cases</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div>
+<div><h4>Popular resources</h4><a href="article.html?slug=ops-dashboard-guide">Operations dashboard guide</a><a href="article.html?slug=automation-ideas">7 automations for week one</a><a href="article.html?slug=capacity-planning">Capacity planning</a><a href="article.html?slug=security-overview">Security overview</a></div>
+</div>
+<div class="foot-base"><span>© 2026 Northloop. Concept website created by Novelle Media for portfolio demonstration.</span>
+<span>Demo data is stored only in your browser.</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

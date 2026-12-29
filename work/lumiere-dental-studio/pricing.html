@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing & Membership | Lumière Dental Studio</title>
+<meta name="description" content="Transparent USD dental pricing, membership plans and an interactive cost estimator at Lumière Dental Studio.">
+<meta property="og:type" content="website"><meta property="og:title" content="Pricing & Membership | Lumière Dental Studio">
+<meta property="og:description" content="Transparent USD dental pricing, membership plans and an interactive cost estimator at Lumière Dental Studio.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="logo" href="index.html" aria-label="Lumière Dental Studio home"><span class="logo-mark" aria-hidden="true">L</span>
+<span class="logo-text"><strong>LUMIÈRE</strong><span>Dental Studio</span></span></a>
+<nav class="main-nav" aria-label="Primary"><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="smile-gallery.html">Smile Gallery</a><a href="doctors.html">Doctors</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
+<div class="header-cta"><a class="header-phone" href="tel:+15550142800">(555) 014-2800</a>
+<a class="btn btn--gold btn--sm" href="book.html">Book appointment</a>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button></div>
+</div><nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile"><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="smile-gallery.html">Smile Gallery</a><a href="doctors.html">Doctors</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a>
+<a class="btn btn--gold" href="book.html">Book appointment</a></nav></header>
+<main id="main">
+<section class="page-hero"><div class="container">
+<p class="breadcrumb"><a href="index.html">Home</a> / Pricing</p>
+<span class="eyebrow">Pricing</span><h1>Honest pricing, in writing</h1><p class="lead">Every price below is agreed with you before treatment begins. Membership plans spread routine care into one calm monthly payment.</p></div></section>
+<section class="section"><div class="container">
+<div class="center reveal"><span class="eyebrow">Treatment prices</span><h2>The full price list</h2></div>
+<div style="overflow-x:auto;margin-top:2.4rem"><table class="price-table">
+<thead><tr><th scope="col">Treatment</th><th scope="col">Basis</th><th scope="col">Price (USD)</th></tr></thead>
+<tbody id="priceTableBody"></tbody></table></div>
+</div></section>
+<section class="section section--sand"><div class="container">
+<div class="center reveal"><span class="eyebrow">Membership plans</span><h2>Care that pays for itself</h2></div>
+<div class="grid grid--3" id="planGrid" style="margin-top:2.6rem"></div>
+</div></section>
+<section class="section"><div class="container split" style="align-items:start">
+<div class="reveal"><span class="eyebrow">Cost estimator</span><h2>Estimate your treatment</h2>
+<p class="lead">Choose a treatment and quantity — for example, veneers per tooth — and see the guide total instantly, including member savings.</p></div>
+<div class="estimator reveal"><div class="form-grid">
+<div class="field field--full"><label for="estimatorTreatment">Treatment</label><select id="estimatorTreatment"></select></div>
+<div class="field"><label for="estimatorQty">Quantity</label><input id="estimatorQty" type="number" min="1" max="12" value="1"></div>
+<div class="field"><label for="estimatorMember">Signature Smile member?</label>
+<select id="estimatorMember"><option value="">No</option><option value="yes">Yes — apply 15% saving</option></select></div>
+</div>
+<p style="margin-top:1.4rem">Estimated total<br><span class="estimator-total" id="estimatorTotal">$0</span></p>
+<p class="form-note" id="estimatorNote"></p>
+<a class="btn btn--gold" href="book.html">Book a consultation</a></div>
+</div></section>
+<section class="section section--tight"><div class="container"><div class="cta-band reveal">
+<div><h2>Your calmest dental visit starts here.</h2>
+<p>Book online in under two minutes, or send us a message and we will reply within one business day.</p></div>
+<div class="cta-actions"><a class="btn btn--gold" href="book.html">Book appointment</a>
+<a class="btn btn--ghost-light" href="contact.html">Contact us</a></div></div></div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><div class="footer-logo"><span class="logo-mark" aria-hidden="true">L</span>
+<span><strong>LUMIÈRE</strong><span>Dental Studio</span></span></div>
+<p>Calm, considered dentistry in a studio designed to feel more like a boutique hotel than a clinic.</p>
+<p>128 Meridian Avenue, Suite 4<br>Open Mon–Sat · Closed Sundays</p></div>
+<div><h3>Explore</h3><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="smile-gallery.html">Smile Gallery</a><a href="doctors.html">Doctors</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></div>
+<div><h3>Patients</h3><a href="book.html">Book an appointment</a><a href="dashboard.html">My dashboard</a>
+<a href="pricing.html">Pricing &amp; plans</a><a href="smile-gallery.html">Smile gallery</a></div>
+<div><h3>Contact</h3><a href="tel:+15550142800">(555) 014-2800</a>
+<a href="mailto:hello@lumieredental.example">hello@lumieredental.example</a>
+<a href="contact.html">Send an enquiry</a></div>
+</div>
+<div class="footer-bottom"><span>© <span id="year">2026</span> Lumière Dental Studio. All rights reserved.</span>
+<span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span></div>
+</div></footer>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modalBox" role="dialog" aria-modal="true" aria-label="Details"></div></div>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>

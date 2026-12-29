@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness Tools | APEX Performance Club</title>
+<meta name="description" content="Free APEX fitness tools: BMI calculator, calorie and TDEE estimator, and one-rep-max calculator with training percentages.">
+<meta property="og:title" content="Fitness Tools | APEX Performance Club">
+<meta property="og:description" content="Free APEX fitness tools: BMI calculator, calorie and TDEE estimator, and one-rep-max calculator with training percentages.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=80">
+<meta name="theme-color" content="#0a0b09">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html" aria-label="APEX Performance Club home">APEX<span>PERFORMANCE CLUB</span></a>
+    <nav class="main-nav" aria-label="Primary"><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html">Membership</a><a href="tools.html" class="active" aria-current="page">Tools</a><a href="contact.html">Contact</a></nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost btn-sm" href="dashboard.html">Member dashboard</a>
+      <a class="btn btn-lime btn-sm" href="join.html">Join now</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile" hidden><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Schedule</a><a href="membership.html">Membership</a><a href="tools.html" class="active" aria-current="page">Tools</a><a href="contact.html">Contact</a><a href="dashboard.html">Member dashboard</a><a href="join.html" class="drawer-join">Join now</a></nav>
+</header>
+<main id="main">
+<section class="page-hero" style="background-image:linear-gradient(90deg,rgba(10,11,9,.92) 20%,rgba(10,11,9,.45)),url('https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=1200&q=80')" role="img" aria-label="Kettlebell training session">
+  <div class="wrap reveal"><p class="kicker">Fitness tools</p><h1>Know your numbers</h1><p class="lede">BMI, calorie and TDEE estimates, and one-rep-max percentages — practical tools to plan your training and nutrition.</p></div>
+</section>
+<section class="section"><div class="wrap grid grid-3 tools-grid">
+  <form class="tool-card" id="bmiForm" novalidate>
+    <h2>BMI calculator</h2>
+    <label>Units<select id="bmiUnits"><option value="metric">Metric (cm / kg)</option><option value="imperial">Imperial (in / lb)</option></select></label>
+    <label><span id="bmiHeightLabel">Height (cm)</span><input type="number" id="bmiHeight" step="0.1" required></label>
+    <label><span id="bmiWeightLabel">Weight (kg)</span><input type="number" id="bmiWeight" step="0.1" required></label>
+    <button class="btn btn-dark btn-block" type="submit">Calculate BMI</button>
+    <p class="result" id="bmiResult" aria-live="polite"></p>
+  </form>
+  <form class="tool-card" id="tdeeForm" novalidate>
+    <h2>Calorie / TDEE estimator</h2>
+    <label>Sex<select id="tdeeSex"><option value="female">Female</option><option value="male">Male</option></select></label>
+    <label>Age (years)<input type="number" id="tdeeAge" min="14" max="100" required></label>
+    <label>Height (cm)<input type="number" id="tdeeHeight" min="100" max="250" required></label>
+    <label>Weight (kg)<input type="number" id="tdeeWeight" min="30" max="300" required></label>
+    <label>Activity level<select id="tdeeActivity">
+      <option value="1.2">Sedentary (desk job, little exercise)</option>
+      <option value="1.375">Light (1–3 sessions / week)</option>
+      <option value="1.55" selected>Moderate (3–5 sessions / week)</option>
+      <option value="1.725">Active (6–7 sessions / week)</option>
+      <option value="1.9">Athlete (twice-daily training)</option></select></label>
+    <button class="btn btn-dark btn-block" type="submit">Estimate calories</button>
+    <p class="result" id="tdeeResult" aria-live="polite"></p>
+  </form>
+  <form class="tool-card" id="ormForm" novalidate>
+    <h2>One-rep-max calculator</h2>
+    <label>Weight lifted (kg)<input type="number" id="ormWeight" min="1" max="500" step="0.5" required></label>
+    <label>Reps completed<input type="number" id="ormReps" min="1" max="20" required></label>
+    <button class="btn btn-dark btn-block" type="submit">Calculate 1RM</button>
+    <div class="result" id="ormResult" aria-live="polite"></div>
+  </form>
+</div>
+<div class="wrap"><p class="note-box">These tools provide general fitness estimates only and are not medical advice. BMI does not distinguish muscle from body fat, and calorie estimates vary between individuals. Speak to a qualified health professional before making significant changes to your training or diet.</p></div>
+</section>
+<section class="cta-band"><div class="wrap cta-in reveal">
+  <div><p class="kicker dark">Start this week</p><h2>Your first session is on the plan, not on impulse.</h2>
+  <p>Pick a membership, book a class, and meet your coach. No joining fee during the concept launch period.</p></div>
+  <div class="cta-actions"><a class="btn btn-dark" href="join.html">Join APEX</a><a class="btn btn-outline-dark" href="schedule.html">Book a class</a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="index.html">APEX<span>PERFORMANCE CLUB</span></a>
+      <p class="muted">Strength, conditioning and coaching under one roof. Train with intent, recover with purpose, progress on a plan.</p>
+    </div>
+    <nav aria-label="Explore"><h3>Explore</h3>
+      <a href="programs.html">Programs</a><a href="coaches.html">Coaches</a><a href="schedule.html">Class schedule</a><a href="tools.html">Fitness tools</a>
+    </nav>
+    <nav aria-label="Membership"><h3>Membership</h3>
+      <a href="membership.html">Plans &amp; pricing</a><a href="join.html">Join APEX</a><a href="dashboard.html">Member dashboard</a><a href="contact.html">Contact us</a>
+    </nav>
+    <div><h3>Club hours</h3>
+      <p class="muted">Mon–Fri · 5:30am – 10:00pm<br>Sat · 7:00am – 8:00pm<br>Sun · 8:00am – 6:00pm</p>
+      <p class="muted">128 Meridian Avenue<br>hello@apexperformance.club</p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> APEX Performance Club.</p>
+    <p class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

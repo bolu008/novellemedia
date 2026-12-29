@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique Coastal Luxury Hotel | The Marlowe House</title>
+<meta name="description" content="The Marlowe House is a boutique coastal luxury hotel in Seabrook Bay — sea-facing rooms, garden spa, The Salt Room restaurant and direct-booking offers.">
+<meta property="og:title" content="Boutique Coastal Luxury Hotel | The Marlowe House">
+<meta property="og:description" content="The Marlowe House is a boutique coastal luxury hotel in Seabrook Bay — sea-facing rooms, garden spa, The Salt Room restaurant and direct-booking offers.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+
+<section class="hero">
+  <img class="hero__img" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2000&auto=format&fit=crop" alt="Infinity pool and palm terraces of a coastal luxury hotel at golden hour">
+  <div class="hero__in">
+    <p class="eyebrow">Seabrook Bay · Est. for slow mornings</p>
+    <h1>Where the coast<br>slows you down.</h1>
+    <p class="lead">A boutique hotel of sea-facing rooms, garden spa rituals and long lunches by the water. Book direct for our best rates and a welcome drink on arrival.</p>
+    <form class="booking-bar" id="bookingBar" aria-label="Check availability">
+      <div class="field"><label for="barCheckin">Check-in</label><input type="date" id="barCheckin" required></div>
+      <div class="field"><label for="barCheckout">Checkout</label><input type="date" id="barCheckout" required></div>
+      <div class="field"><label for="barGuests">Guests</label>
+        <select id="barGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+      <div class="field"><label for="barRooms">Rooms</label>
+        <select id="barRooms"><option selected>1</option><option>2</option><option>3</option></select></div>
+      <button class="btn btn--brass" type="submit">Check availability</button>
+      <p class="form-error" id="barError" role="alert" style="grid-column:1/-1"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section"><div class="wrap split">
+  <img class="split__img reveal" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1200&auto=format&fit=crop" alt="Resort pool lined with loungers looking out to the ocean" loading="lazy">
+  <div class="reveal">
+    <p class="eyebrow">Welcome to Marlowe</p>
+    <h2>Quiet luxury, right on the water</h2>
+    <p class="lead">Tucked above Seabrook Bay, The Marlowe House pairs the polish of a grand hotel with the ease of a private house — linen, brass, warm sand tones and the sea in almost every window.</p>
+    <div class="stats">
+      <div class="stat"><b>24</b><span>Rooms &amp; suites</span></div>
+      <div class="stat"><b>2</b><span>Restaurants &amp; bars</span></div>
+      <div class="stat"><b>40m</b><span>To the shoreline</span></div>
+      <div class="stat"><b>7 days</b><span>Free cancellation</span></div>
+    </div>
+    <p style="margin-top:34px"><a class="link-arrow" href="gallery.html">See the house in pictures →</a></p>
+  </div>
+</div></section>
+
+<section class="section section--sand"><div class="wrap">
+  <div class="sec-head"><div><p class="eyebrow">Stay</p><h2>Rooms &amp; suites</h2>
+  <p class="lead">Six room types, each dressed in sand, ink and brass — all with rain showers, fast Wi-Fi and proper blackout blinds.</p></div>
+  <a class="btn btn--ghost" href="rooms.html">View all rooms</a></div>
+  <div class="grid grid--3"><article class="card reveal">
+      <img class="card__img" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1000&auto=format&fit=crop" alt="Luxury sea-view suite with floor-to-ceiling windows over the water" loading="lazy">
+      <div class="card__body"><span class="tag">Panoramic sea view</span><h3>Sea View King</h3><p>Floor-to-ceiling glass and a deep window seat above the bay.</p>
+      <div class="card__foot"><span class="price">$420 <small>/ night</small></span>
+      <a class="btn btn--ghost btn--small" href="book.html?room=sea-view-king">Reserve</a></div></div>
+    </article><article class="card reveal">
+      <img class="card__img" src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=1000&auto=format&fit=crop" alt="Elegant suite bedroom with warm lighting and a sitting area" loading="lazy">
+      <div class="card__body"><span class="tag">Sea view balcony</span><h3>The Marlowe Suite</h3><p>A separate sitting room, marble bathroom and balcony for golden hour.</p>
+      <div class="card__foot"><span class="price">$640 <small>/ night</small></span>
+      <a class="btn btn--ghost btn--small" href="book.html?room=marlowe-suite">Reserve</a></div></div>
+    </article><article class="card reveal">
+      <img class="card__img" src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=1000&auto=format&fit=crop" alt="Bright hotel room opening onto a private terrace" loading="lazy">
+      <div class="card__body"><span class="tag">Private terrace</span><h3>Garden Terrace Room</h3><p>Your own terrace wrapped in jasmine, with breakfast served outside.</p>
+      <div class="card__foot"><span class="price">$340 <small>/ night</small></span>
+      <a class="btn btn--ghost btn--small" href="book.html?room=garden-terrace">Reserve</a></div></div>
+    </article></div>
+</div></section>
+
+<section class="section"><div class="wrap split">
+  <div class="reveal">
+    <p class="eyebrow">Dining</p><h2>The Salt Room</h2>
+    <p class="lead">Our coastal restaurant builds its menu around the morning catch and the kitchen garden — grilled octopus, brown-butter sole, and a raw bar at golden hour.</p>
+    <p style="margin:26px 0"><a class="btn" href="dining.html">Explore dining</a></p>
+    <div class="meta"><span>Breakfast 7–11am</span><span>Lunch 12–3pm</span><span>Dinner 6–10:30pm</span></div>
+  </div>
+  <img class="split__img reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop" alt="Elegant restaurant table set for dinner with warm candlelight" loading="lazy">
+</div></section>
+
+<section class="section section--ink"><div class="wrap">
+  <div class="sec-head"><div><p class="eyebrow">Experiences</p><h2>Days shaped by the tide</h2>
+  <p class="lead">Sail at sunrise, learn to shuck oysters, or do gloriously little by the infinity pool. Build your itinerary before you arrive.</p></div>
+  <a class="btn btn--ghost" href="experiences.html">All experiences</a></div>
+  <div class="grid grid--3">
+    <article class="card reveal"><img class="card__img" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1000&auto=format&fit=crop" alt="Snorkeller swimming over a clear reef" loading="lazy">
+      <div class="card__body"><span class="tag">On the water</span><h3>Reef snorkel safari</h3><p>Guided morning snorkel over the house reef, with wetsuits, hot towels and coffee on the boat.</p>
+      <div class="card__foot"><span class="price">$85 <small>/ guest</small></span><a class="link-arrow" href="experiences.html">Details →</a></div></div></article>
+    <article class="card reveal"><img class="card__img" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1000&auto=format&fit=crop" alt="Spa treatment with warm towels and orchids" loading="lazy">
+      <div class="card__body"><span class="tag">Wellness</span><h3>Garden spa rituals</h3><p>Sea-salt scrubs, warm-stone massage and a eucalyptus steam room hidden in the gardens.</p>
+      <div class="card__foot"><span class="price">$120 <small>/ guest</small></span><a class="link-arrow" href="experiences.html">Details →</a></div></div></article>
+    <article class="card reveal"><img class="card__img" src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1000&auto=format&fit=crop" alt="Bartender pouring a golden cocktail at the bar" loading="lazy">
+      <div class="card__body"><span class="tag">Food &amp; drink</span><h3>Golden-hour tastings</h3><p>Local wines and small plates on the terrace as the light goes down over the bay.</p>
+      <div class="card__foot"><span class="price">$65 <small>/ guest</small></span><a class="link-arrow" href="experiences.html">Details →</a></div></div></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div><p class="eyebrow">Gallery</p><h2>Postcards from the house</h2></div>
+  <a class="btn btn--ghost" href="gallery.html">Open gallery</a></div>
+  <div class="gallery-grid">
+    <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1000&auto=format&fit=crop" alt="Hotel pool terrace with umbrellas above the sea" loading="lazy"><figcaption>The pool terrace</figcaption></figure>
+    <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop" alt="White sand beach with turquoise water" loading="lazy"><figcaption>Seabrook beach</figcaption></figure>
+    <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop" alt="Bright restaurant interior with set tables" loading="lazy"><figcaption>The Salt Room</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="section section--sand"><div class="wrap">
+  <div class="sec-head"><div><p class="eyebrow">Offers</p><h2>Stay a little longer</h2>
+  <p class="lead">Direct-booking offers, applied in one tap during checkout.</p></div>
+  <a class="btn btn--ghost" href="offers.html">All offers</a></div>
+  <div class="grid grid--3">
+    <article class="card reveal"><div class="card__body"><span class="tag">4+ nights</span><h3>Stay Longer</h3>
+      <p>15% off the room rate when you stay four nights or more. The coast rewards those who linger.</p>
+      <div class="card__foot"><span class="price">−15%</span><button class="btn btn--brass btn--small" data-apply-offer="LONGER">Apply offer</button></div></div></article>
+    <article class="card reveal"><div class="card__body"><span class="tag">2+ nights</span><h3>The Coastal Escape</h3>
+      <p>10% off plus daily breakfast for every guest, in The Salt Room or in bed.</p>
+      <div class="card__foot"><span class="price">−10%</span><button class="btn btn--brass btn--small" data-apply-offer="COASTAL">Apply offer</button></div></div></article>
+    <article class="card reveal"><div class="card__body"><span class="tag">Sun–Thu</span><h3>Midweek Retreat</h3>
+      <p>20% off Sunday-to-Thursday stays. Quieter beaches, same golden light.</p>
+      <div class="card__foot"><span class="price">−20%</span><button class="btn btn--brass btn--small" data-apply-offer="MIDWEEK">Apply offer</button></div></div></article>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap split" style="align-items:start">
+  <div class="reveal"><p class="eyebrow">Good to know</p><h2>Questions, answered</h2>
+  <p class="lead">Anything else on your mind? Our front desk replies within one business day.</p>
+  <p style="margin-top:26px"><a class="btn btn--ghost" href="contact.html">Contact us</a></p></div>
+  <div class="reveal"><div class="faq"><details><summary>What time is check-in and checkout?</summary><p>Check-in is from 3pm and checkout is at 11am. Arriving earlier? Tell us in your booking notes and we will have your room ready as soon as we can; late checkout until 2pm can be added during booking.</p></details><details><summary>Is breakfast included?</summary><p>Breakfast is included with The Coastal Escape offer, and can be added to any stay for $38 per guest, per night — served in The Salt Room or in your room.</p></details><details><summary>Can I cancel or change my reservation?</summary><p>Yes. Reservations can be cancelled free of charge up to 7 days before arrival from your guest dashboard. Inside 7 days, the first night is charged.</p></details><details><summary>Do you welcome children and dogs?</summary><p>Children are genuinely welcome — the Family Coastal Suite was designed with them in mind. Well-behaved dogs can stay in Garden Terrace Rooms; just mention it when you book.</p></details></div></div>
+</div></section>
+<section class="section"><div class="wrap"><div class="cta reveal">
+  <p class="eyebrow">Reservations</p><h2>Your room by the sea is waiting</h2><p>Choose your dates, pick a room, and we will take care of the rest — breakfast on the terrace included in our favourite offers.</p>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+  <a class="btn btn--ghost" href="offers.html" style="margin-left:10px">View offers</a>
+</div></div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

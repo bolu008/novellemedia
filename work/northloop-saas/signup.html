@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start your Northloop workspace</title>
+<meta name="description" content="Create a Northloop demo workspace: choose a plan, seats and workspace details.">
+<meta property="og:title" content="Start your Northloop workspace">
+<meta property="og:description" content="Create a Northloop demo workspace: choose a plan, seats and workspace details.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="signup">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<nav aria-label="Main"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a></nav>
+<div class="nav-cta"><a class="btn ghost small" href="dashboard.html">Live demo</a><a class="btn small" href="signup.html">Start free trial</a></div>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><div class="drawer"><a data-nav="features" href="features.html">Features</a><a data-nav="product" href="product.html">Product</a><a data-nav="pricing" href="pricing.html">Pricing</a><a data-nav="integrations" href="integrations.html">Integrations</a><a data-nav="use-cases" href="use-cases.html">Use cases</a><a data-nav="resources" href="resources.html">Resources</a><a href="dashboard.html">Demo dashboard</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap" style="max-width:860px">
+<span class="eyebrow">Start free trial</span>
+<h1>Create your <span class="grad">demo workspace.</span></h1>
+<p class="lede">Four quick steps. This is a portfolio demonstration — no account is created, no password is collected and nothing leaves your browser.</p>
+</div></section>
+<section style="padding-top:26px"><div class="wrap" style="max-width:860px">
+<div class="form-card" id="wizardBox">
+<div class="wizard-steps" aria-hidden="true">
+<div class="wstep" data-step="1">1 · Plan</div><div class="wstep" data-step="2">2 · Account</div>
+<div class="wstep" data-step="3">3 · Workspace</div><div class="wstep" data-step="4">4 · Review</div>
+</div>
+<form id="signupForm" novalidate>
+<div class="wpanel" data-step="1">
+<h2 style="font-size:1.5rem;margin-bottom:18px">Choose your plan</h2>
+<div class="radio-cards">
+<label class="radio-card"><input type="radio" name="plan" value="starter"><b>Starter</b><br><span style="color:var(--muted)">$12 / seat / mo<br>Small teams getting organised</span></label>
+<label class="radio-card"><input type="radio" name="plan" value="growth" checked><b>Growth</b> <span class="tag">Popular</span><br><span style="color:var(--muted)">$24 / seat / mo<br>Automations &amp; deeper insight</span></label>
+<label class="radio-card"><input type="radio" name="plan" value="scale"><b>Scale</b><br><span style="color:var(--muted)">$49 / seat / mo<br>Advanced controls &amp; SSO</span></label>
+</div>
+<div class="grid2" style="margin-top:20px">
+<div class="field"><label for="billing">Billing</label>
+<select id="billing"><option value="monthly">Monthly</option><option value="annual">Annual — two months free</option></select></div>
+<div class="field"><label for="suSeats">Seats</label>
+<input id="suSeats" type="number" min="1" max="500" value="10" required data-min="1">
+<p class="error">Enter at least 1 seat.</p></div>
+</div>
+<div class="summary-box"><dl>
+<dt>Plan</dt><dd id="sumPlan">Growth</dd><dt>Billing</dt><dd id="sumBilling">Monthly</dd>
+<dt>Seats</dt><dd id="sumSeats">10</dd><dt>Per seat</dt><dd id="sumPerSeat">$24 / seat / mo</dd>
+<dt>Estimated total</dt><dd id="sumTotal">$2,880 / year</dd></dl></div>
+</div>
+
+<div class="wpanel" data-step="2">
+<h2 style="font-size:1.5rem;margin-bottom:18px">Your details</h2>
+<div class="field"><label for="suName">Full name *</label><input id="suName" required autocomplete="name" placeholder="e.g. Amara Okafor"><p class="error">Please enter your name.</p></div>
+<div class="field"><label for="suEmail">Work email *</label><input id="suEmail" type="email" required autocomplete="email" placeholder="you@company.com"><p class="error">Enter a valid email address.</p>
+<p class="hint">Demo only — this email is stored in your browser, never sent.</p></div>
+<div class="field"><label for="suCompany">Company *</label><input id="suCompany" required autocomplete="organization" placeholder="e.g. Brightpath Studio"><p class="error">Please enter your company.</p></div>
+</div>
+
+<div class="wpanel" data-step="3">
+<h2 style="font-size:1.5rem;margin-bottom:18px">Set up your workspace</h2>
+<div class="field"><label for="suWorkspace">Workspace name *</label><input id="suWorkspace" required placeholder="e.g. brightpath">
+<p class="hint">Your workspace address will be <b>name.northloop.app</b></p><p class="error">Please choose a workspace name.</p></div>
+<div class="grid2">
+<div class="field"><label for="suTeamSize">Team size</label>
+<select id="suTeamSize"><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></div>
+<div class="field"><label for="suGoal">Main goal</label>
+<select id="suGoal"><option>See operations in one dashboard</option><option>Automate handovers &amp; reminders</option>
+<option>Plan capacity better</option><option>Replace spreadsheets</option><option>Report to leadership/clients</option></select></div>
+</div>
+</div>
+
+<div class="wpanel" data-step="4">
+<h2 style="font-size:1.5rem;margin-bottom:18px">Review &amp; create</h2>
+<div class="summary-box" id="reviewBox"></div>
+<p style="color:var(--muted);margin-top:16px;font-size:.94rem">By continuing you create a <b>demo</b> workspace stored in this browser. No payment is taken and no real account is created.</p>
+</div>
+
+<div style="display:flex;justify-content:space-between;gap:12px;margin-top:28px">
+<button type="button" class="btn ghost" id="backBtn">Back</button>
+<button type="button" class="btn" id="nextBtn">Continue</button>
+</div>
+</form>
+</div>
+<div class="form-card success" id="signupDone" style="display:none">
+<div class="big">✓</div><h2>Workspace ready</h2>
+<p id="doneText" style="color:var(--muted);margin-top:12px"></p>
+<div><span class="ref" id="doneRef"></span></div>
+<p style="margin-top:18px"><a class="btn" href="dashboard.html">Open your demo dashboard</a>
+<a class="btn ghost" href="integrations.html">Connect integrations</a></p>
+</div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark" aria-hidden="true">N</span>Northloop</a>
+<p style="margin-top:16px;max-width:320px">The operations platform for growing teams — projects, analytics and automations in one calm workspace.</p></div>
+<div><h4>Product</h4><a href="features.html">Features</a><a href="product.html">Product tour</a><a href="pricing.html">Pricing</a><a href="integrations.html">Integrations</a><a href="dashboard.html">Demo dashboard</a></div>
+<div><h4>Company</h4><a href="use-cases.html">Use cases</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a><a href="signup.html">Start free trial</a></div>
+<div><h4>Popular resources</h4><a href="article.html?slug=ops-dashboard-guide">Operations dashboard guide</a><a href="article.html?slug=automation-ideas">7 automations for week one</a><a href="article.html?slug=capacity-planning">Capacity planning</a><a href="article.html?slug=security-overview">Security overview</a></div>
+</div>
+<div class="foot-base"><span>© 2026 Northloop. Concept website created by Novelle Media for portfolio demonstration.</span>
+<span>Demo data is stored only in your browser.</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

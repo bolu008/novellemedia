@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Car — VELOCITY Motors</title><meta name="description" content="Book your VELOCITY Motors rental — dates, car, extras and transparent pricing in four steps.">
+<meta property="og:title" content="Book a Car — VELOCITY Motors"><meta property="og:description" content="Book your VELOCITY Motors rental — dates, car, extras and transparent pricing in four steps."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=2000&q=80"><link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"><noscript><style>#transition{display:none}.reveal,.stagger>*,.fade-up{opacity:1!important;transform:none!important;clip-path:none!important}.line-mask>span{transform:none!important}</style></noscript></head><body><div id="transition" aria-hidden="true"><div class="t-logo">VELOCITY</div></div><div id="glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="logo" href="index.html" aria-label="VELOCITY Motors home">VELO<span>CITY</span><small>MOTORS</small></a>
+<nav class="nav-links" aria-label="Main"><a href="fleet.html" class="">Fleet</a><a href="experiences.html" class="">Experiences</a><a href="pricing.html" class="">Pricing</a><a href="locations.html" class="">Locations</a><a href="journal.html" class="">Journal</a><a href="contact.html" class="">Contact</a><a href="dashboard.html" class="">Dashboard</a><a class="btn small magnetic" href="booking.html">Book Now</a></nav>
+<button class="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button></div></header>
+<div class="drawer" aria-label="Mobile menu"><nav><a href="index.html">Home</a><a href="fleet.html">Fleet</a><a href="experiences.html">Experiences</a><a href="pricing.html">Pricing</a><a href="locations.html">Locations</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a><a href="booking.html">Book Now</a></nav></div><main id="main">
+<div class="page-hero"><div class="bg"><img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1400&q=80" alt=""></div><div class="wrap">
+<p class="eyebrow fade-up">Reservations</p><h1 class="fade-up d1">Book your <em>drive.</em></h1><p class="lede fade-up d2">Four steps, full price before you confirm, and a booking reference the moment you finish.</p></div></div>
+<section style="padding-top:10px"><div class="wrap">
+<div class="panel reveal" id="bookSuccess" style="display:none;text-align:center;padding:60px 30px">
+<p class="eyebrow">Reservation confirmed</p><h2 style="font-size:2.4rem;text-transform:uppercase;margin:14px 0">See you at pickup.</h2>
+<p class="lede" id="successText" style="margin:0 auto 28px"></p>
+<a class="btn magnetic" href="dashboard.html">View in dashboard</a> <a class="btn ghost magnetic" href="fleet.html">Browse more cars</a></div>
+<form id="bookingForm" novalidate><div class="book-layout"><div>
+<div class="steps"><div class="step on" data-step="1">1 · Dates &amp; places</div><div class="step" data-step="2">2 · Choose car</div><div class="step" data-step="3">3 · Extras</div><div class="step" data-step="4">4 · Driver</div></div>
+<div class="error" id="bookError" role="alert"></div>
+<p class="panel" id="expNote" style="display:none;margin-bottom:18px;color:var(--gold2)"></p>
+<div class="bpanel on" data-panel="1"><div class="panel"><h2 style="text-transform:uppercase;margin-bottom:22px">When &amp; where</h2><div class="form-grid">
+<div class="field"><label for="pickupLoc">Pickup location</label><select id="pickupLoc"></select></div>
+<div class="field"><label for="dropoffLoc">Return location</label><select id="dropoffLoc"></select></div>
+<div class="field"><label for="pickupAt">Pickup date &amp; time</label><input id="pickupAt" type="datetime-local" required></div>
+<div class="field"><label for="dropoffAt">Return date &amp; time</label><input id="dropoffAt" type="datetime-local" required></div>
+</div><p style="color:var(--muted);margin-top:16px">Rental days are calculated in 24-hour periods, rounded up. Weekly and monthly discounts apply automatically.</p></div></div>
+<div class="bpanel" data-panel="2"><h2 style="text-transform:uppercase;margin-bottom:20px">Choose your car</h2><div class="car-pick" id="carOptions"></div></div>
+<div class="bpanel" data-panel="3"><div class="panel"><h2 style="text-transform:uppercase;margin-bottom:22px">Make it yours</h2><div style="display:grid;gap:12px"><label class="check"><input type="checkbox" class="book-extra" value="chauffeur"><span><b>Professional chauffeur</b><span>Licensed driver for the full rental.</span></span><span class="amt">$180/day</span></label><label class="check"><input type="checkbox" class="book-extra" value="insurance"><span><b>Premium cover</b><span>Reduced excess, tyre & glass protection.</span></span><span class="amt">$65/day</span></label><label class="check"><input type="checkbox" class="book-extra" value="extra-driver"><span><b>Additional driver</b><span>Share the wheel with a second named driver.</span></span><span class="amt">$25/day</span></label><label class="check"><input type="checkbox" class="book-extra" value="child-seat"><span><b>Child seat</b><span>Fitted before collection.</span></span><span class="amt">$15/day</span></label><label class="check"><input type="checkbox" class="book-extra" value="delivery"><span><b>Delivery & collection</b><span>We bring the car to you.</span></span><span class="amt">$95 flat</span></label></div></div></div>
+<div class="bpanel" data-panel="4"><div class="panel"><h2 style="text-transform:uppercase;margin-bottom:22px">Driver details</h2><div class="form-grid">
+<div class="field"><label for="dName">Full name</label><input id="dName" autocomplete="name" placeholder="Alex Morgan"></div>
+<div class="field"><label for="dEmail">Email</label><input id="dEmail" type="email" autocomplete="email" placeholder="alex@example.com"></div>
+<div class="field"><label for="dPhone">Phone</label><input id="dPhone" type="tel" autocomplete="tel" placeholder="+1 555 010 2030"></div>
+<div class="field"><label for="dAge">Driver age</label><input id="dAge" type="number" min="18" max="99" placeholder="32"></div>
+<label class="check full" style="grid-column:1/-1"><input type="checkbox" id="dLicence"><span><b>Licence confirmation</b><span>I confirm the driver is 25+ and holds a valid licence held for at least two years.</span></span></label>
+</div></div></div>
+<div style="display:flex;justify-content:space-between;gap:14px;margin-top:26px"><button type="button" class="btn ghost" id="prevBtn">← Back</button><button type="button" class="btn magnetic" id="nextBtn">Continue</button></div>
+</div>
+<aside class="panel summary"><h3 style="text-transform:uppercase;margin-bottom:10px">Booking summary</h3>
+<div class="sum-row"><span>Car</span><b id="sumCar">—</b></div>
+<div class="sum-row"><span>Route</span><b id="sumRoute">—</b></div>
+<div class="sum-row"><span>Duration</span><b id="sumDays">—</b></div>
+<div class="sum-row"><span>Rental</span><b id="sumBase">$0</b></div>
+<div class="sum-row"><span>Duration discount</span><b id="sumDiscount">$0</b></div>
+<div class="sum-row"><span>Extras</span><b id="sumExtras">$0</b></div>
+<div class="sum-row"><span>Tax (8%)</span><b id="sumTax">$0</b></div>
+<div class="sum-row"><span>Deposit hold (refundable)</span><b id="sumDeposit">$0</b></div>
+<div class="sum-total"><span>Total due</span><span id="sumTotal">$0</span></div>
+<p style="color:var(--muted);font-size:.85rem;margin-top:14px">Free cancellation up to 48 hours before pickup. Demo booking — saved in your browser only.</p></aside>
+</div></form></div></section></main><footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html">VELO<span>CITY</span><small>MOTORS</small></a>
+<p style="color:var(--muted);margin-top:18px;max-width:38ch">Luxury and performance car rental, chauffeur experiences and coastal grand tours — presented as a Novelle Media portfolio concept.</p></div>
+<div><h4>Explore</h4><ul><li><a href="fleet.html">The Fleet</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="journal.html">Journal</a></li></ul></div>
+<div><h4>Rent</h4><ul><li><a href="booking.html">Book a car</a></li><li><a href="locations.html">Locations</a></li><li><a href="dashboard.html">My dashboard</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Flagship</h4><ul><li>1 Meridian Avenue</li><li>Downtown District</li><li>Open daily 07:00–23:00</li><li><a href="mailto:hello@velocitymotors.example">hello@velocitymotors.example</a></li></ul></div></div>
+<div class="foot-base"><span>Concept website created by Novelle Media for portfolio demonstration.</span><span>Demo prices in USD. Bookings are saved only in your browser.</span></div>
+</div></footer><div id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="carModal" role="dialog" aria-modal="true" aria-label="Car details"><div class="scrim"></div><div class="box"><button class="x" data-close-modal aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script></body></html>

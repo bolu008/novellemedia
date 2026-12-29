@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Your Stay | The Marlowe House</title>
+<meta name="description" content="Reserve a room at The Marlowe House in four steps — dates, room, extras and guest details, with live pricing, taxes and fees.">
+<meta property="og:title" content="Book Your Stay | The Marlowe House">
+<meta property="og:description" content="Reserve a room at The Marlowe House in four steps — dates, room, extras and guest details, with live pricing, taxes and fees.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__img" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1800&auto=format&fit=crop" alt="Resort pool and palm trees under a blue sky">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Book your stay</p>
+    <p class="eyebrow">Reservations</p>
+    <h1>Book your stay</h1>
+    <p class="lead">Four short steps: dates, room, extras, your details. Prices update live, with taxes and fees shown before you confirm.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:56px"><div class="wrap">
+<div class="booking-layout">
+  <div id="bookingWizard">
+    <ol class="steps" aria-label="Booking progress">
+      <li class="active"><b>1</b> Dates &amp; guests</li>
+      <li><b>2</b> Choose room</li>
+      <li><b>3</b> Extras</li>
+      <li><b>4</b> Your details</li>
+    </ol>
+
+    <div data-step-panel="1" class="form-card">
+      <h2 style="font-size:1.8rem">When are you coming?</h2>
+      <div class="form-grid" style="margin-top:24px">
+        <div class="field"><label for="bkCheckin">Check-in date *</label><input type="date" id="bkCheckin" required></div>
+        <div class="field"><label for="bkCheckout">Checkout date *</label><input type="date" id="bkCheckout" required></div>
+        <div class="field"><label for="bkGuests">Guests</label>
+          <select id="bkGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+        <div class="field"><label for="bkRooms">Rooms</label>
+          <select id="bkRooms"><option selected>1</option><option>2</option><option>3</option></select></div>
+        <div class="field full"><label for="bkOffer">Offer</label><select id="bkOffer"></select>
+          <span class="hint">Offers apply automatically when their minimum stay is met. <a class="link-arrow" href="offers.html">Compare offers</a></span></div>
+      </div>
+    </div>
+
+    <div data-step-panel="2" hidden>
+      <h2 style="font-size:1.8rem;margin-bottom:8px">Choose your room</h2>
+      <p style="color:var(--muted);margin-bottom:26px">Prices shown for your full stay, before taxes and fees.</p>
+      <div id="bkRoomList" role="radiogroup" aria-label="Room options"></div>
+    </div>
+
+    <div data-step-panel="3" hidden>
+      <h2 style="font-size:1.8rem;margin-bottom:8px">Make it yours</h2>
+      <p style="color:var(--muted);margin-bottom:26px">Optional extras, added to your total transparently. Skip anything you don't need.</p>
+      <div id="bkExtras"></div>
+    </div>
+
+    <div data-step-panel="4" class="form-card" hidden>
+      <h2 style="font-size:1.8rem">Your details</h2>
+      <div class="form-grid" style="margin-top:24px">
+        <div class="field"><label for="guestName">Full name *</label><input id="guestName" autocomplete="name" required></div>
+        <div class="field"><label for="guestEmail">Email *</label><input id="guestEmail" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="guestPhone">Phone (optional)</label><input id="guestPhone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="guestArrival">Estimated arrival</label>
+          <select id="guestArrival"><option>3pm – 5pm</option><option>5pm – 8pm</option><option>After 8pm</option><option>Before 3pm (early check-in request)</option></select></div>
+        <div class="field full"><label for="guestRequests">Special requests</label>
+          <textarea id="guestRequests" placeholder="High floor, quiet room, anniversary flowers…"></textarea></div>
+      </div>
+      <p style="color:var(--muted);font-size:.9rem;margin-top:18px">No payment is taken on this concept site. In a live system, card details would be collected securely at this step.</p>
+    </div>
+
+    <div data-step-panel="5" class="form-card" hidden>
+      <div class="confirm-badge" aria-hidden="true">✓</div>
+      <p class="eyebrow">Reservation confirmed</p>
+      <h2 style="font-size:2rem">We can't wait to welcome you</h2>
+      <p style="margin:18px 0 6px">Your reservation reference is</p>
+      <p class="ref" id="confirmRef">MH-000000</p>
+      <p id="confirmDetail" style="color:var(--muted);margin:18px 0 28px"></p>
+      <a class="btn btn--brass" href="dashboard.html">View in guest dashboard</a>
+      <a class="btn btn--ghost" href="experiences.html" style="margin-left:10px">Plan experiences</a>
+    </div>
+
+    <p class="form-error" id="bkError" role="alert" style="margin-top:20px"></p>
+    <div class="wizard-nav" id="bkNav">
+      <button class="btn btn--ghost" id="bkBack" hidden>← Back</button>
+      <span style="flex:1"></span>
+      <button class="btn btn--brass" id="bkNext">Continue →</button>
+      <button class="btn btn--brass" id="bkConfirm" hidden>Confirm reservation</button>
+    </div>
+  </div>
+
+  <aside class="summary" aria-label="Booking summary">
+    <img id="sumImg" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=900&auto=format&fit=crop" alt="Sea-view suite at The Marlowe House">
+    <h3 id="sumRoom">Your room</h3>
+    <dl>
+      <div><dt>Dates</dt><dd id="sumDates">—</dd></div>
+      <div><dt>Party</dt><dd id="sumGuests">—</dd></div>
+      <div><dt>Length</dt><dd id="sumNights">—</dd></div>
+      <div><dt>Room</dt><dd id="sumRoomCost">$0.00</dd></div>
+      <div id="sumDiscountRow" hidden><dt>Offer discount</dt><dd id="sumDiscount">−$0.00</dd></div>
+      <div id="sumExtrasRow" hidden><dt>Extras</dt><dd id="sumExtras">$0.00</dd></div>
+      <div><dt>Resort fee ($28/night)</dt><dd id="sumFees">$0.00</dd></div>
+      <div><dt>Taxes (12%)</dt><dd id="sumTax">$0.00</dd></div>
+      <div class="total"><dt>Total</dt><dd id="sumTotal">$0.00</dd></div>
+    </dl>
+    <p class="note" id="sumOfferNote"></p>
+    <p class="note">Free cancellation up to 7 days before arrival. No payment taken today on this concept site.</p>
+  </aside>
+</div>
+</div></section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

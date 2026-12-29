@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luxury Wedding Planning — Everline Weddings</title><meta name="description" content="Everline Weddings is a luxury wedding planning studio concept by Novelle Media: multi-page site with weddings, venues, budget builder, consultation booking and dashboard.">
+<meta property="og:title" content="Luxury Wedding Planning — Everline Weddings"><meta property="og:description" content="Everline Weddings is a luxury wedding planning studio concept by Novelle Media: multi-page site with weddings, venues, budget builder, consultation booking and dashboard.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<div id="veil" aria-hidden="true"><div class="vlogo">EVERLINE</div></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html">EVER<span>LINE</span><small>WEDDINGS</small></a>
+<nav class="links" aria-label="Main"><a href="index.html" class="active">Home</a><a href="weddings.html" class="">Weddings</a><a href="venues.html" class="">Venues</a><a href="services.html" class="">Services</a><a href="tools.html" class="">Planning Tools</a><a href="journal.html" class="">Journal</a><a href="contact.html" class="">Contact</a></nav>
+<a class="btn blush small magnetic" href="consultation.html">Book Consultation</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Mobile menu"><button class="x" id="drawerX" aria-label="Close menu">×</button><a href="index.html">Home</a><a href="weddings.html">Weddings</a><a href="venues.html">Venues</a><a href="services.html">Services</a><a href="tools.html">Planning Tools</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="consultation.html">Book Consultation</a><a href="dashboard.html">Dashboard</a></aside><main id="main">
+<div class="hero"><div class="bg" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80')"></div><div class="shade"></div><canvas id="petals" aria-hidden="true"></canvas>
+<div class="wrap"><div class="inner">
+<div class="eyebrow">Luxury Wedding Planning Studio</div>
+<h1><span class="mask"><span>Love, planned</span></span><span class="mask"><span><em style="color:var(--blush2)">beautifully.</em></span></span></h1>
+<p class="lede">Everline designs and produces weddings that feel effortless — editorial styling, honest budgets and a timeline that lets you actually be present for your own day.</p>
+<div class="cta"><a class="btn blush magnetic" href="consultation.html">Book a Consultation</a><a class="btn ghost magnetic" href="weddings.html">View Weddings</a></div>
+<div class="stats">
+<div><b data-count="8">0</b><span>Concept celebrations</span></div>
+<div><b data-count="8">0</b><span>Venue partners</span></div>
+<div><b data-count="12">0</b><span>Planning tools &amp; guides</span></div>
+</div></div></div><div class="scrollcue">Scroll</div></div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Romantic Gardens</span><i>✦</i><span>Manor Houses</span><i>✦</i><span>Coastal Vows</span><i>✦</i><span>City Celebrations</span><i>✦</i><span>Vineyard Weekends</span><i>✦</i><span>Intimate Elopements</span><i>✦</i><span>Romantic Gardens</span><i>✦</i><span>Manor Houses</span><i>✦</i><span>Coastal Vows</span><i>✦</i><span>City Celebrations</span><i>✦</i><span>Vineyard Weekends</span><i>✦</i><span>Intimate Elopements</span><i>✦</i></div></div>
+<section><div class="wrap split">
+<div class="imgs reveal left"><img class="main" data-parallax="18" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1400&q=80" alt="Bride in soft light"><img class="small" data-parallax="-14" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1400&q=80" alt="Couple holding hands with bouquet">
+<div class="badge-float"><b>Calm, by design</b>One planner, start to finish</div></div>
+<div class="reveal right"><div class="eyebrow">The Everline Way</div><h2>Editorial beauty,<br>logistics you never see.</h2>
+<p style="color:var(--muted)">Great weddings look spontaneous because someone planned the spontaneity. We hold the budget, the suppliers and the timeline so the day can feel like a celebration — not a production meeting.</p>
+<ul class="checks"><li>Design concept built around your story, not a template</li><li>Transparent budget tracking from the first estimate</li><li>Guest logistics, transport and RSVPs handled for you</li><li>A named lead planner on the day, with a full team behind them</li></ul>
+<a class="btn ghost magnetic" href="services.html">Explore Services</a></div>
+</div></section>
+<section style="background:var(--cream)"><div class="wrap">
+<div class="sec-head center reveal"><div class="eyebrow">Selected Weddings</div><h2>Celebrations we have imagined</h2><p>Concept celebrations showing the range of styles, venues and guest experiences Everline designs.</p></div>
+<div class="carousel reveal zoom"><div class="car-track" id="carTrack"></div>
+<button class="car-btn prev" id="carPrev" aria-label="Previous wedding">←</button><button class="car-btn next" id="carNext" aria-label="Next wedding">→</button></div>
+<div class="dots" id="carDots"></div>
+<div class="grid g3" id="homeWeddings" style="margin-top:3.5rem"></div>
+<div style="text-align:center;margin-top:2.6rem"><a class="btn magnetic" href="weddings.html">All Weddings</a></div>
+</div></section>
+<section><div class="wrap">
+<div class="sec-head center reveal"><div class="eyebrow">How It Unfolds</div><h2>From first call to final dance</h2></div>
+<div class="timeline"><div class="draw"></div>
+<div class="tl-item reveal"><div class="when">Step One</div><h3>Consultation &amp; Vision</h3><p>We talk feeling first: the atmosphere, the non-negotiables and the budget shape. You leave with honest guidance, whether you book us or not.</p></div>
+<div class="tl-item reveal"><div class="when">Step Two</div><h3>Venue &amp; Design Concept</h3><p>Venue shortlist, palette, floral direction and a budget allocation you can actually read. Every decision is priced before it is promised.</p></div>
+<div class="tl-item reveal"><div class="when">Step Three</div><h3>Suppliers &amp; Guest Care</h3><p>We source and manage the team, track RSVPs, plan transport and keep every contract in one calm place.</p></div>
+<div class="tl-item reveal"><div class="when">Step Four</div><h3>The Day Itself</h3><p>Our team runs the timeline behind the scenes. You get married, eat the food, hear the speeches and dance.</p></div>
+</div></div></section>
+<section style="background:var(--cream)"><div class="wrap">
+<div class="sec-head reveal"><div class="eyebrow">The Journal</div><h2>Planning wisdom, plainly told</h2></div>
+<div class="grid g3" id="homeArticles"></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta-band reveal zoom"><div class="ring" aria-hidden="true"></div>
+<div class="eyebrow" style="justify-content:center;color:#e8dcc3">Begin with a conversation</div>
+<h2>Your day, beautifully<br>held together.</h2>
+<p style="max-width:520px;margin:0 auto 2rem">Tell us the feeling you are dreaming of. We will bring the structure, the supplier team and the calm.</p>
+<a class="btn blush magnetic" href="consultation.html">Book a Consultation</a></div></div></section></main><footer class="site"><div class="wrap">
+<div class="cols">
+<div><a class="logo" href="index.html" style="color:#fff">EVER<span>LINE</span><small>WEDDINGS</small></a>
+<p style="margin-top:1.2rem;max-width:320px">A luxury wedding planning studio designing celebrations that feel like the couple — calm, considered and quietly spectacular.</p></div>
+<div><h4>Explore</h4><a href="weddings.html">Weddings</a><a href="venues.html">Venues</a><a href="services.html">Services &amp; Packages</a><a href="journal.html">Journal</a></div>
+<div><h4>Plan</h4><a href="tools.html">Budget Builder</a><a href="consultation.html">Book Consultation</a><a href="dashboard.html">Your Dashboard</a><a href="contact.html">Contact</a></div>
+<div><h4>Studio</h4><a href="contact.html">hello@everlineweddings.example</a><a href="contact.html">By appointment</a><a href="services.html">Planning packages</a></div>
+</div>
+<div class="base"><span>© 2026 Everline Weddings. Concept website created by Novelle Media for portfolio demonstration.</span><span>Demo data is saved only in your browser.</span></div>
+</div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/app.js"></script></body></html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiences | The Marlowe House</title>
+<meta name="description" content="Sailing, spa rituals, cooking classes and coastal culture at The Marlowe House. Filter experiences and build your itinerary.">
+<meta property="og:title" content="Experiences | The Marlowe House">
+<meta property="og:description" content="Sailing, spa rituals, cooking classes and coastal culture at The Marlowe House. Filter experiences and build your itinerary.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html" aria-current="page">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__img" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1800&auto=format&fit=crop" alt="Snorkeller swimming over a clear reef">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Experiences</p>
+    <p class="eyebrow">Days at Marlowe</p>
+    <h1>Experiences</h1>
+    <p class="lead">Filter by mood, add favourites to your itinerary, and find them waiting in your guest dashboard when you book.</p>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="chips" role="group" aria-label="Filter experiences">
+    <button class="chip" data-exp-filter="all" aria-pressed="true">All experiences</button>
+    <button class="chip" data-exp-filter="sea" aria-pressed="false">On the water</button>
+    <button class="chip" data-exp-filter="wellness" aria-pressed="false">Wellness</button>
+    <button class="chip" data-exp-filter="culture" aria-pressed="false">Culture</button>
+    <button class="chip" data-exp-filter="food" aria-pressed="false">Food &amp; drink</button>
+  </div>
+  <p class="results-note"><span id="expNote" aria-live="polite">Showing 8 experiences</span> · <span id="itinCount">0 experiences saved</span> · <a class="link-arrow" href="dashboard.html">View itinerary</a></p>
+  <div class="grid grid--4" id="expGrid"><article class="card reveal" data-exp-cat="sea">
+  <img class="card__img" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1000&auto=format&fit=crop" alt="Snorkeller swimming over a clear reef" loading="lazy">
+  <div class="card__body"><span class="tag">On the water</span>
+  <h3>Reef snorkel safari</h3><p>Guided morning snorkel over the house reef with wetsuits, hot towels and coffee on the boat.</p>
+  <div class="card__foot"><span class="meta">2.5 hours · $85 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Reef snorkel safari" data-exp-detail="2.5 hours · $85 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="sea">
+  <img class="card__img" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1000&auto=format&fit=crop" alt="Small boat on calm water at sunrise" loading="lazy">
+  <div class="card__body"><span class="tag">On the water</span>
+  <h3>Sunrise sail</h3><p>Coffee and pastries aboard our wooden sloop as the bay wakes up. Swim stop included.</p>
+  <div class="card__foot"><span class="meta">3 hours · $110 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Sunrise sail" data-exp-detail="3 hours · $110 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="wellness">
+  <img class="card__img" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1000&auto=format&fit=crop" alt="Spa treatment with warm towels and orchids" loading="lazy">
+  <div class="card__body"><span class="tag">Wellness</span>
+  <h3>Garden spa ritual</h3><p>Sea-salt scrub, warm-stone massage and eucalyptus steam in the garden pavilion.</p>
+  <div class="card__foot"><span class="meta">90 minutes · $120 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Garden spa ritual" data-exp-detail="90 minutes · $120 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="wellness">
+  <img class="card__img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop" alt="White sand beach with turquoise water at dawn" loading="lazy">
+  <div class="card__body"><span class="tag">Wellness</span>
+  <h3>Sunrise beach yoga</h3><p>Gentle vinyasa on the sand as the sun comes up. Mats and towels provided.</p>
+  <div class="card__foot"><span class="meta">1 hour · $25 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Sunrise beach yoga" data-exp-detail="1 hour · $25 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="culture">
+  <img class="card__img" src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=1000&auto=format&fit=crop" alt="Historic coastal town street with colourful buildings" loading="lazy">
+  <div class="card__body"><span class="tag">Culture</span>
+  <h3>Old town walking tour</h3><p>A local historian leads you through Seabrook's harbour, lighthouse and hidden courtyards.</p>
+  <div class="card__foot"><span class="meta">2 hours · $40 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Old town walking tour" data-exp-detail="2 hours · $40 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="culture">
+  <img class="card__img" src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=1000&auto=format&fit=crop" alt="Hands shaping clay on a pottery wheel" loading="lazy">
+  <div class="card__body"><span class="tag">Culture</span>
+  <h3>Pottery in the studio</h3><p>Throw, glaze and fire a piece with resident ceramicist Ana Ruiz; we ship it home for you.</p>
+  <div class="card__foot"><span class="meta">2 hours · $75 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Pottery in the studio" data-exp-detail="2 hours · $75 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="food">
+  <img class="card__img" src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?q=80&w=1000&auto=format&fit=crop" alt="Fresh oysters on ice with lemon" loading="lazy">
+  <div class="card__body"><span class="tag">Food & drink</span>
+  <h3>Oyster & wine masterclass</h3><p>Shuck like a pro, then taste four coastal wines with our sommelier on the terrace.</p>
+  <div class="card__foot"><span class="meta">90 minutes · $65 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Oyster & wine masterclass" data-exp-detail="90 minutes · $65 / guest">Add to itinerary</button></div></div>
+</article><article class="card reveal" data-exp-cat="food">
+  <img class="card__img" src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1000&auto=format&fit=crop" alt="Cooking class with fresh market ingredients" loading="lazy">
+  <div class="card__body"><span class="tag">Food & drink</span>
+  <h3>Market-to-table cooking</h3><p>Shop the morning market with Chef Mara, then cook lunch together in the house kitchen.</p>
+  <div class="card__foot"><span class="meta">4 hours · $140 / guest</span>
+  <button class="btn btn--ghost btn--small" data-add-itinerary="Market-to-table cooking" data-exp-detail="4 hours · $140 / guest">Add to itinerary</button></div></div>
+</article></div>
+  <div class="empty" id="expEmpty" hidden><h3>Nothing in this category yet</h3><p>Try another filter — the coast is full of options.</p></div>
+</div></section>
+<section class="section"><div class="wrap"><div class="cta reveal">
+  <p class="eyebrow">Reservations</p><h2>Build the stay around the days</h2><p>Book the room first; experiences can be confirmed with our concierge after arrival.</p>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+  <a class="btn btn--ghost" href="offers.html" style="margin-left:10px">View offers</a>
+</div></div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

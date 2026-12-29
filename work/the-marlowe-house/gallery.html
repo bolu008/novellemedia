@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | The Marlowe House</title>
+<meta name="description" content="Photographs of The Marlowe House — rooms and suites, The Salt Room restaurant, garden spa, infinity pool and Seabrook beach.">
+<meta property="og:title" content="Gallery | The Marlowe House">
+<meta property="og:description" content="Photographs of The Marlowe House — rooms and suites, The Salt Room restaurant, garden spa, infinity pool and Seabrook beach.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="The Marlowe House — home"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html" aria-current="page">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></nav>
+    <div class="header__cta">
+      <a class="btn btn--brass btn--small" href="book.html">Book your stay</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile" aria-hidden="true"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a>
+  <a href="dashboard.html">Guest dashboard</a>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <img class="page-hero__img" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1800&auto=format&fit=crop" alt="Pool terrace with umbrellas above the sea">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Gallery</p>
+    <p class="eyebrow">In pictures</p>
+    <h1>Gallery</h1>
+    <p class="lead">Rooms, dining, spa and shoreline — filter the collection or tap any photograph to view it full-screen.</p>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="chips" role="group" aria-label="Filter gallery">
+    <button class="chip" data-gallery-filter="all" aria-pressed="true">All photographs</button>
+    <button class="chip" data-gallery-filter="rooms" aria-pressed="false">Rooms</button>
+    <button class="chip" data-gallery-filter="dining" aria-pressed="false">Dining</button>
+    <button class="chip" data-gallery-filter="coast" aria-pressed="false">Pool &amp; coast</button>
+    <button class="chip" data-gallery-filter="spa" aria-pressed="false">Spa</button>
+  </div>
+  <p class="results-note" id="galleryNote" aria-live="polite">Showing 12 photographs</p>
+  <div class="gallery-grid" id="galleryGrid"><button class="gallery-item reveal" data-gallery-cat="coast" aria-label="Enlarge photo: The infinity pool">
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop" alt="Infinity pool and palm terraces at golden hour" loading="lazy"><figcaption>The infinity pool</figcaption></button><button class="gallery-item reveal" data-gallery-cat="rooms" aria-label="Enlarge photo: Sea View King">
+  <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1600&auto=format&fit=crop" alt="Sea-view suite with floor-to-ceiling windows" loading="lazy"><figcaption>Sea View King</figcaption></button><button class="gallery-item reveal" data-gallery-cat="dining" aria-label="Enlarge photo: The Salt Room at night">
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop" alt="Candlelit restaurant table set for dinner" loading="lazy"><figcaption>The Salt Room at night</figcaption></button><button class="gallery-item reveal" data-gallery-cat="coast" aria-label="Enlarge photo: Seabrook beach">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop" alt="White sand beach with turquoise water" loading="lazy"><figcaption>Seabrook beach</figcaption></button><button class="gallery-item reveal" data-gallery-cat="rooms" aria-label="Enlarge photo: The Marlowe Suite">
+  <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=1600&auto=format&fit=crop" alt="Elegant suite bedroom with warm lighting" loading="lazy"><figcaption>The Marlowe Suite</figcaption></button><button class="gallery-item reveal" data-gallery-cat="spa" aria-label="Enlarge photo: Garden spa">
+  <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1600&auto=format&fit=crop" alt="Spa treatment with warm towels and orchids" loading="lazy"><figcaption>Garden spa</figcaption></button><button class="gallery-item reveal" data-gallery-cat="dining" aria-label="Enlarge photo: Breakfast service">
+  <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop" alt="Bright restaurant interior with set tables" loading="lazy"><figcaption>Breakfast service</figcaption></button><button class="gallery-item reveal" data-gallery-cat="coast" aria-label="Enlarge photo: Pool terrace">
+  <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop" alt="Pool terrace with umbrellas above the sea" loading="lazy"><figcaption>Pool terrace</figcaption></button><button class="gallery-item reveal" data-gallery-cat="rooms" aria-label="Enlarge photo: Penthouse Residence">
+  <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=1600&auto=format&fit=crop" alt="Penthouse bedroom with designer furniture" loading="lazy"><figcaption>Penthouse Residence</figcaption></button><button class="gallery-item reveal" data-gallery-cat="spa" aria-label="Enlarge photo: Treatment room">
+  <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=1600&auto=format&fit=crop" alt="Massage treatment in a calm spa room" loading="lazy"><figcaption>Treatment room</figcaption></button><button class="gallery-item reveal" data-gallery-cat="dining" aria-label="Enlarge photo: The Marlowe bar">
+  <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1600&auto=format&fit=crop" alt="Bartender pouring a golden cocktail" loading="lazy"><figcaption>The Marlowe bar</figcaption></button><button class="gallery-item reveal" data-gallery-cat="coast" aria-label="Enlarge photo: Morning shoreline">
+  <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=900&auto=format&fit=crop" data-full="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1600&auto=format&fit=crop" alt="Quiet beach with gentle waves and footprints" loading="lazy"><figcaption>Morning shoreline</figcaption></button></div>
+</div></section>
+<div class="overlay lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <figure>
+    <button class="lightbox__close" data-close aria-label="Close photo viewer">✕</button>
+    <img id="lightboxImg" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop" alt="Infinity pool at The Marlowe House">
+    <figcaption id="lightboxCaption"></figcaption>
+    <div class="lightbox__nav">
+      <button id="lbPrev" aria-label="Previous photo">←</button>
+      <button id="lbNext" aria-label="Next photo">→</button>
+    </div>
+  </figure>
+</div>
+<section class="section"><div class="wrap"><div class="cta reveal">
+  <p class="eyebrow">Reservations</p><h2>Your room by the sea is waiting</h2><p>Choose your dates, pick a room, and we will take care of the rest — breakfast on the terrace included in our favourite offers.</p>
+  <a class="btn btn--brass" href="book.html">Book your stay</a>
+  <a class="btn btn--ghost" href="offers.html" style="margin-left:10px">View offers</a>
+</div></div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html"><b>The Marlowe House</b><span>Coastal Hotel</span></a>
+        <p>A boutique coastal hotel of quiet luxury — sea-facing rooms, a garden spa, and dining built around the day's catch.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="rooms.html">Rooms &amp; suites</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul></div>
+      <div><h4>Your stay</h4><ul>
+        <li><a href="book.html">Book a stay</a></li>
+        <li><a href="dashboard.html">Guest dashboard</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="contact.html#faq">FAQs</a></li>
+      </ul></div>
+      <div><h4>Find us</h4><ul>
+        <li>1 Marlowe Promenade<br>Seabrook Bay</li>
+        <li><a href="mailto:stay@themarlowehouse.example">stay@themarlowehouse.example</a></li>
+        <li><a href="tel:+15550142000">+1 (555) 014-2000</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> The Marlowe House. All rights reserved.</span>
+      <span class="concept-note">Concept website created by Novelle Media for portfolio demonstration.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
