@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop Devices — Halo Home | Novelle Media Portfolio Concept</title><meta name="description" content="Browse Halo Home concept devices with search, category filters and sorting. Demo prices.">
+<meta property="og:title" content="Shop Devices — Halo Home (Portfolio Concept)"><meta property="og:description" content="Browse Halo Home concept devices with search, category filters and sorting. Demo prices."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="demo-bar">Novelle Media portfolio concept — Halo Home is a demonstration brand. Demo prices, demo checkout and demo estimates only; data is stored in your browser (localStorage).</div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><i aria-hidden="true"></i>HALO<span>HOME</span></a>
+<button class="iconbtn burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">Menu</button>
+<nav class="links" id="navLinks" aria-label="Main">
+<a href="index.html">Home</a><a href="shop.html">Shop</a><a href="demo.html">Live Demo</a><a href="bundle.html">Bundle Builder</a><a href="journal.html">Journal</a><a href="support.html">Support</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a>
+<button class="iconbtn" id="cartBtn" aria-label="Open cart">Cart (<span class="cart-count">0</span>)</button></nav></div></header>
+<main id="main">
+<section><div class="wrap"><p class="eyebrow">Shop</p><h1>Devices, <span class="grad">beautifully simple.</span></h1>
+<p class="lead">Nine concept devices across lighting, climate, security, audio and control. All prices are demo prices for this Novelle Media portfolio concept.</p>
+<div class="toolbar"><div><label for="search">Search devices</label><input id="search" type="search" placeholder="e.g. camera, light, dial…"></div>
+<div><label for="sort">Sort by</label><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></div>
+<div><label>Category</label><div class="chips">
+<button class="chip" data-cat="All" aria-pressed="true">All</button><button class="chip" data-cat="Lighting" aria-pressed="false">Lighting</button>
+<button class="chip" data-cat="Climate" aria-pressed="false">Climate</button><button class="chip" data-cat="Security" aria-pressed="false">Security</button>
+<button class="chip" data-cat="Audio" aria-pressed="false">Audio</button><button class="chip" data-cat="Control" aria-pressed="false">Control</button></div></div></div>
+<p class="muted" id="shopCount" aria-live="polite"></p><div class="grid3" id="shopGrid"></div></div></section></main>
+<footer><div class="wrap foot"><div><a class="logo" href="index.html"><i aria-hidden="true"></i>HALO<span>HOME</span></a>
+<p class="muted small">Premium smart-home concept by Novelle Media. This is a portfolio demonstration — not a real store. Demo prices, demo checkout, demo energy estimates. Data persists only in your browser via localStorage; a production build would connect a real backend, payment provider and device cloud.</p></div>
+<div><h3>Explore</h3><a href="shop.html">Shop devices</a><a href="demo.html">Live demo room</a><a href="bundle.html">Bundle builder</a><a href="journal.html">Journal</a></div>
+<div><h3>Help</h3><a href="support.html">Support &amp; guides</a><a href="contact.html">Contact</a><a href="dashboard.html">Your dashboard</a><a href="checkout.html">Demo checkout</a></div>
+<div><h3>Concept note</h3><p class="muted small">Stock imagery via Unsplash; licence replacements for commercial use. No testimonials, ratings, awards or certifications are claimed for this concept.</p></div></div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:1.6rem">Your cart</h2><button class="iconbtn" id="closeCart">Close</button></div>
+<p class="small muted">Demo cart — saved in this browser only (localStorage).</p><div id="cartItems"></div>
+<p style="display:flex;justify-content:space-between"><span>Subtotal (demo)</span><strong id="cartSubtotal">$0.00</strong></p>
+<a class="btn" href="checkout.html" style="width:100%">Go to demo checkout</a></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

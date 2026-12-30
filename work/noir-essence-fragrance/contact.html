@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Noir Essence | Novelle Media Portfolio Concept</title>
+<meta name="description" content="Contact the fictional Noir Essence house — validated demo form, enquiries saved to your dashboard.">
+<meta property="og:title" content="Contact — Noir Essence (Portfolio Concept)"><meta property="og:description" content="Contact the fictional Noir Essence house — validated demo form, enquiries saved to your dashboard."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Novelle Media portfolio concept · Demo prices &amp; demo checkout · Data stays in your browser</div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Noir Essence home"><b>NOIR</b><span>Essence · Paris</span></a>
+<nav aria-label="Primary"><ul class="links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="collections.html">Collections</a></li><li><a href="scent-finder.html">Scent Finder</a></li><li><a href="journal.html">Journal</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><a href="dashboard.html">Dashboard</a></li></ul></nav>
+<div class="nav-actions">
+<a class="icon-btn" href="dashboard.html" aria-label="Your dashboard">♡</a>
+<button class="icon-btn" data-open-cart aria-label="Open shopping bag">👜<span class="cart-count">0</span></button>
+<button class="icon-btn burger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+</div></div></header>
+<main id="main"><div class="page-hero"><div class="wrap"><p class="eyebrow">Write to the house</p><h1><em>Contact</em></h1><p>Questions about a composition, gifting, or the atelier? Send a demo enquiry — it is saved in this browser and shown on your dashboard.</p></div><div class="ghost-word" aria-hidden="true">atelier</div></div>
+<section><div class="wrap"><div class="split" style="align-items:start">
+<div class="reveal"><div class="sec-num">01 · The atelier</div><h2 style="margin:1.4rem 0">By appointment,<br><em>in imagination</em></h2>
+<p class="lead">Noir Essence is a fictional house created for a Novelle Media portfolio concept, so there is no real atelier, phone line or inbox. The form beside this text is a working demonstration of validated enquiry handling.</p>
+<p style="color:var(--muted)">In a production build this form would connect to a CRM or email service; here, enquiries persist only in your browser via localStorage.</p>
+<img src="https://images.unsplash.com/photo-1557170334-a9632e77c6e4?q=80&w=1100&auto=format&fit=crop" alt="Fragrance bottles and raw materials on an atelier table" style="height:340px;width:100%;object-fit:cover;margin-top:1.6rem"></div>
+<form class="form-card reveal" id="contact-form" novalidate><h2 style="font-size:2.2rem;margin-bottom:1.6rem">Send an enquiry</h2>
+<div class="field"><label for="c-name">Your name</label><input id="c-name" required autocomplete="name"><div class="error" id="err-c-name" aria-live="polite"></div></div>
+<div class="field"><label for="c-email">Email address</label><input id="c-email" type="email" required autocomplete="email" placeholder="you@example.com"><div class="error" id="err-c-email" aria-live="polite"></div></div>
+<div class="field"><label for="c-topic">Topic</label><select id="c-topic"><option>Fragrance advice</option><option>Gifting</option><option>Demo order question</option><option>Press &amp; partnerships</option><option>Something else</option></select></div>
+<div class="field"><label for="c-message">Message</label><textarea id="c-message" rows="5" required placeholder="Tell us what you're looking for…"></textarea><div class="error" id="err-c-message" aria-live="polite"></div></div>
+<button class="btn" type="submit">Send demo enquiry</button>
+<p id="contact-success" hidden style="color:var(--gold);margin-top:1.2rem">✓ Enquiry saved (demo). Find it on your <a href="dashboard.html">dashboard</a>.</p>
+</form></div></div></section></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:var(--ivory)"><b>NOIR</b><span>Essence · Paris</span></a>
+<p style="max-width:34ch;margin-top:1.2rem">A luxury fragrance house composed in three movements — top, heart, base. Worn after dark.</p></div>
+<div><h3>Shop</h3><a href="shop.html">All fragrances</a><a href="collections.html">Collections</a><a href="scent-finder.html">Scent finder quiz</a><a href="checkout.html">Checkout (demo)</a></div>
+<div><h3>The House</h3><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h3>Good to know</h3><p>Demo prices throughout. Bag, orders, enquiries, favourites and quiz results persist only in this browser via localStorage — nothing is sent to a server.</p></div>
+</div>
+<div class="concept-badge"><strong>Portfolio concept:</strong> Noir Essence is a fictional brand created by <strong>Novelle Media</strong> to demonstrate premium website design &amp; development. It is not a real business; no real orders, payments or deliveries take place.</div>
+<div class="foot-base"><span>© <span id="year">2026</span> Noir Essence — a Novelle Media portfolio concept.</span><span>Stock imagery via Unsplash; licensed replacements required for commercial use.</span></div>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Shopping bag">
+<div class="drawer-head"><h2>Your Bag</h2><button class="icon-btn" id="close-drawer" aria-label="Close shopping bag">✕</button></div>
+<div class="drawer-items" id="drawer-items"></div>
+<div class="drawer-foot"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><span>Subtotal (demo)</span><strong id="drawer-subtotal">£0.00</strong></div>
+<a class="btn" href="checkout.html" style="width:100%;justify-content:center">Proceed to demo checkout</a>
+<p style="color:var(--muted);font-size:.82rem;text-align:center">Stored only in this browser (localStorage).</p></div></aside>
+<script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body></html>

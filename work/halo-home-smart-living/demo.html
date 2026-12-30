@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Demo Room — Halo Home | Novelle Media Portfolio Concept</title><meta name="description" content="Interactive Halo Home demo room: lights, brightness, temperature, security, scenes and demo energy estimate.">
+<meta property="og:title" content="Live Demo Room — Halo Home (Portfolio Concept)"><meta property="og:description" content="Interactive Halo Home demo room: lights, brightness, temperature, security, scenes and demo energy estimate."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="demo-bar">Novelle Media portfolio concept — Halo Home is a demonstration brand. Demo prices, demo checkout and demo estimates only; data is stored in your browser (localStorage).</div>
+<header><div class="wrap nav"><a class="logo" href="index.html"><i aria-hidden="true"></i>HALO<span>HOME</span></a>
+<button class="iconbtn burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">Menu</button>
+<nav class="links" id="navLinks" aria-label="Main">
+<a href="index.html">Home</a><a href="shop.html">Shop</a><a href="demo.html">Live Demo</a><a href="bundle.html">Bundle Builder</a><a href="journal.html">Journal</a><a href="support.html">Support</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a>
+<button class="iconbtn" id="cartBtn" aria-label="Open cart">Cart (<span class="cart-count">0</span>)</button></nav></div></header>
+<main id="main">
+<section><div class="wrap"><p class="eyebrow">Live demo</p><h1>One room. <span class="grad">Every control works.</span></h1>
+<p class="lead">Toggle the lights and watch the glow change. Drag brightness, set the temperature, arm security, or jump between Morning, Movie, Night and Away scenes. State is saved in your browser and reflected on the dashboard.</p>
+
+<div class="grid2">
+<div class="room" id="roomScene">
+<img class="bg" id="roomBg" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80" alt="Living room used in the interactive Halo Home demo scene">
+<div class="shade" id="roomShade"></div><div class="glow" id="roomGlow"></div>
+<div class="hud"><span class="pill">Scene <b id="hudScene">Morning</b></span><span class="pill">Lights <b id="hudLights">75%</b></span><span class="pill">Temp <b id="hudTemp">21.0°C</b></span><span class="pill">Security <b id="hudSec">Disarmed</b></span></div>
+</div>
+<div class="glass">
+<h3>Control the room</h3>
+<div class="chips" role="group" aria-label="Scene presets">
+<button class="chip" data-scene="Morning" aria-pressed="true">☀ Morning</button>
+<button class="chip" data-scene="Movie" aria-pressed="false">🎬 Movie</button>
+<button class="chip" data-scene="Night" aria-pressed="false">🌙 Night</button>
+<button class="chip" data-scene="Away" aria-pressed="false">Away</button></div>
+<div class="ctl"><div><strong>Lights</strong><div class="small muted" id="lightState">On</div></div>
+<button class="switch" id="lightSwitch" role="switch" aria-checked="true" aria-label="Toggle lights"></button></div>
+<label for="brightRange">Brightness — <span id="brightVal">75%</span></label>
+<input type="range" id="brightRange" min="0" max="100" value="75">
+<label for="tempRange">Target temperature — <span id="tempVal">21.0°C</span></label>
+<input type="range" id="tempRange" min="14" max="28" step="0.5" value="21">
+<div class="ctl"><div><strong>Security</strong><div class="small muted" id="secState">Disarmed</div></div>
+<button class="switch" id="secSwitch" role="switch" aria-checked="false" aria-label="Arm or disarm security"></button></div>
+<div class="glass" style="margin-top:1rem;background:rgba(34,211,238,.08)">
+<div class="small muted">Estimated energy draw (demo estimate)</div>
+<div class="kpi" id="energyOut">— W</div><div class="small muted" id="energyCost"></div>
+<p class="small muted">Illustrative demo estimate from your scene settings — not a meter reading.</p></div>
+</div></div>
+<div class="grid3" style="margin-top:2rem">
+<div class="glass reveal"><h3>How to play</h3><p class="muted">Start with Movie — brightness drops and the glow warms. Then Night: near-dark, cooler, security armed.</p></div>
+<div class="glass reveal"><h3>Energy estimate</h3><p class="muted">The readout is an illustrative demo estimate derived from your settings, labelled as such — not a real meter.</p></div>
+<div class="glass reveal"><h3>Make it real (concept)</h3><p class="muted">Like the room? Recreate it with the bundle builder, then check out in the demo store.</p><p><a class="btn small" href="bundle.html">Build this room</a></p></div>
+</div></div></section></main>
+<footer><div class="wrap foot"><div><a class="logo" href="index.html"><i aria-hidden="true"></i>HALO<span>HOME</span></a>
+<p class="muted small">Premium smart-home concept by Novelle Media. This is a portfolio demonstration — not a real store. Demo prices, demo checkout, demo energy estimates. Data persists only in your browser via localStorage; a production build would connect a real backend, payment provider and device cloud.</p></div>
+<div><h3>Explore</h3><a href="shop.html">Shop devices</a><a href="demo.html">Live demo room</a><a href="bundle.html">Bundle builder</a><a href="journal.html">Journal</a></div>
+<div><h3>Help</h3><a href="support.html">Support &amp; guides</a><a href="contact.html">Contact</a><a href="dashboard.html">Your dashboard</a><a href="checkout.html">Demo checkout</a></div>
+<div><h3>Concept note</h3><p class="muted small">Stock imagery via Unsplash; licence replacements for commercial use. No testimonials, ratings, awards or certifications are claimed for this concept.</p></div></div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:1.6rem">Your cart</h2><button class="iconbtn" id="closeCart">Close</button></div>
+<p class="small muted">Demo cart — saved in this browser only (localStorage).</p><div id="cartItems"></div>
+<p style="display:flex;justify-content:space-between"><span>Subtotal (demo)</span><strong id="cartSubtotal">$0.00</strong></p>
+<a class="btn" href="checkout.html" style="width:100%">Go to demo checkout</a></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

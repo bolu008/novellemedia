@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — KOFFA RESERVE</title><meta name="description" content="Validated concept contact form.">
+<meta property="og:title" content="Contact — KOFFA RESERVE"><meta property="og:description" content="Validated concept contact form."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">☕ Novelle Media portfolio concept — demo brand, demo prices &amp; demo checkout. Data saves only in your browser (localStorage).</div>
+<header class="site"><div class="nav"><a class="logo" href="index.html"><span class="bean" aria-hidden="true">◐</span><span>KOFFA<small>RESERVE</small></span></a>
+<button class="iconbtn burger" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+<nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="origins.html">Origins</a><a href="subscription.html">Subscribe</a><a href="brew-guide.html">Brew Guide</a><a href="journal.html">Journal</a><a href="contact.html" aria-current="page">Contact</a><a href="dashboard.html">Dashboard</a></nav>
+<button class="iconbtn" data-open-cart aria-label="Open cart">Cart<span class="count cart-count">0</span></button></div></header>
+<main id="main">
+<div class="pagehead"><p class="eyebrow">Say hello</p><h1>Contact</h1><p class="muted">Concept form — enquiries save to your browser only, no email is sent.</p></div>
+<section class="wrap"><div class="split"><form class="card" id="contactForm" novalidate>
+<label for="cName">Name</label><input id="cName" autocomplete="name">
+<label for="cEmail">Email</label><input id="cEmail" type="email" autocomplete="email">
+<label for="cTopic">Topic</label><select id="cTopic"><option>Wholesale enquiry</option><option>Subscription help</option><option>Brew advice</option><option>Something else</option></select>
+<label for="cMsg">Message</label><textarea id="cMsg" rows="5"></textarea>
+<p class="error" id="contactError" role="alert"></p><button class="btn copper" type="submit">Save enquiry (demo)</button></form>
+<aside class="card reveal"><div class="stamp">Roastery<br>concept<br>☕</div><h3>Visit the concept</h3><p class="muted">A production brand would list its roastery address, hours and wholesale contact here. This portfolio concept deliberately invents none of those details.</p><p><a class="btn alt" href="dashboard.html">View saved enquiries</a></p></aside></div></section></main>
+<footer class="site"><div class="wrap"><div><h3 class="serif">KOFFA RESERVE</h3><p>A premium specialty-coffee brand concept created for the Novelle Media portfolio. Not a real shop: no orders are fulfilled and no payments are taken. Origin stories are brand fiction for demonstration.</p></div>
+<div><h3>Explore</h3><p><a href="shop.html">Shop beans</a><br><a href="subscription.html">Subscription builder</a><br><a href="brew-guide.html">Brew calculator</a><br><a href="journal.html">Journal</a></p></div>
+<div><h3>Concept notes</h3><p>Demo prices &amp; checkout.<br>localStorage only — a production build would use real payments, fulfilment and accounts.<br>Stock photography via Unsplash.</p></div></div></footer>
+<div class="drawer-wrap" aria-hidden="false"><div class="scrim" data-close-cart></div><aside class="drawer" tabindex="-1" aria-label="Shopping cart">
+<button class="iconbtn" data-close-cart style="float:right">✕ Close</button><h2>Your cart</h2><p class="muted small">Demo cart — stored only in this browser.</p>
+<div id="cartItems"></div><p style="font-size:1.15rem">Subtotal <strong id="cartSubtotal">$0.00</strong> <span class="muted small">(demo)</span></p>
+<a class="btn copper" href="checkout.html" style="width:100%;justify-content:center">Go to demo checkout →</a>
+<p class="small muted">Try promo <strong>KOFFA10</strong> at checkout for 10% off (demo).</p></aside></div>
+<script src="assets/app.js"></script></body></html>

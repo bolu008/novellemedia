@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Checkout — Noir Essence | Novelle Media Portfolio Concept</title>
+<meta name="description" content="Validated multi-step demo checkout with live summary, promo code NOIR10 and order confirmation. No real payment.">
+<meta property="og:title" content="Demo Checkout — Noir Essence (Portfolio Concept)"><meta property="og:description" content="Validated multi-step demo checkout with live summary, promo code NOIR10 and order confirmation. No real payment."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Novelle Media portfolio concept · Demo prices &amp; demo checkout · Data stays in your browser</div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Noir Essence home"><b>NOIR</b><span>Essence · Paris</span></a>
+<nav aria-label="Primary"><ul class="links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="shop.html" aria-current="page">Shop</a></li><li><a href="collections.html">Collections</a></li><li><a href="scent-finder.html">Scent Finder</a></li><li><a href="journal.html">Journal</a></li><li><a href="contact.html">Contact</a></li><li><a href="dashboard.html">Dashboard</a></li></ul></nav>
+<div class="nav-actions">
+<a class="icon-btn" href="dashboard.html" aria-label="Your dashboard">♡</a>
+<button class="icon-btn" data-open-cart aria-label="Open shopping bag">👜<span class="cart-count">0</span></button>
+<button class="icon-btn burger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+</div></div></header>
+<main id="main"><div class="page-hero"><div class="wrap"><p class="eyebrow">Demo checkout</p><h1>Complete your <em>order</em></h1><p>A fully working demonstration: validated steps, live totals, promo code <strong>NOIR10</strong> for 10% off. No real payment is taken and no order leaves this browser.</p></div><div class="ghost-word" aria-hidden="true">checkout</div></div>
+<section><div class="wrap" id="checkout">
+<div class="empty" id="checkout-empty" hidden><h3>Your bag is empty</h3><p>Add a fragrance before checking out.</p><a class="btn" href="shop.html">Shop fragrances</a></div>
+<div id="checkout-main"><div class="steps" aria-label="Checkout progress">
+<div class="step" data-step="1">1 · Your details</div><div class="step" data-step="2">2 · Delivery</div><div class="step" data-step="3">3 · Payment (demo)</div></div>
+<div class="checkout-grid"><div>
+<form class="form-card checkout-step" data-step="1" novalidate><h2 style="font-size:2.2rem;margin-bottom:1.6rem">Your details</h2><div class="form-grid">
+<div class="field "><label for="fname">First name</label><input id="fname" name="fname" type="text" required autocomplete='given-name'><div class="error" id="err-fname" aria-live="polite"></div></div><div class="field "><label for="lname">Last name</label><input id="lname" name="lname" type="text" required autocomplete='family-name'><div class="error" id="err-lname" aria-live="polite"></div></div><div class="field full"><label for="email">Email address</label><input id="email" name="email" type="email" required autocomplete='email' placeholder='you@example.com'><div class="error" id="err-email" aria-live="polite"></div></div><div class="field full"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete='tel'><div class="error" id="err-phone" aria-live="polite"></div></div>
+</div><button class="btn" type="button" data-next>Continue to delivery →</button></form>
+<form class="form-card checkout-step" data-step="2" novalidate hidden><h2 style="font-size:2.2rem;margin-bottom:1.6rem">Delivery</h2><div class="form-grid">
+<div class="field full"><label for="address">Street address</label><input id="address" name="address" type="text" required autocomplete='street-address'><div class="error" id="err-address" aria-live="polite"></div></div><div class="field "><label for="city">City</label><input id="city" name="city" type="text" required autocomplete='address-level2'><div class="error" id="err-city" aria-live="polite"></div></div><div class="field "><label for="postcode">Postcode</label><input id="postcode" name="postcode" type="text" required autocomplete='postal-code'><div class="error" id="err-postcode" aria-live="polite"></div></div>
+</div><fieldset style="border:0;padding:0;margin:1rem 0"><legend style="font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500;margin-bottom:.8rem">Delivery method (demo rates)</legend>
+<label class="radio-card"><input type="radio" name="delivery" value="standard" checked><span><strong>Standard</strong> — £6.95, free over £150 · 3–5 working days</span></label>
+<label class="radio-card"><input type="radio" name="delivery" value="express"><span><strong>Express</strong> — £14.95 · next working day</span></label>
+<label class="radio-card"><input type="radio" name="delivery" value="collect"><span><strong>Atelier collection</strong> — free · ready in 24 hours (fictional atelier)</span></label></fieldset>
+<p style="display:flex;gap:.8rem;flex-wrap:wrap"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn" type="button" data-next>Continue to payment →</button></p></form>
+<form class="form-card checkout-step" data-step="3" novalidate hidden><h2 style="font-size:2.2rem;margin-bottom:.6rem">Payment <em>(demo)</em></h2>
+<p style="color:var(--muted)">This is a demonstration only — <strong>do not enter real card details</strong>. Any 12+ digit number works.</p><div class="form-grid">
+<div class="field full"><label for="card">Demo card number</label><input id="card" name="card" type="text" required inputmode='numeric' placeholder='4242 4242 4242 4242'><div class="error" id="err-card" aria-live="polite"></div></div><div class="field "><label for="expiry">Expiry (MM/YY)</label><input id="expiry" name="expiry" type="text" required placeholder='12/28'><div class="error" id="err-expiry" aria-live="polite"></div></div><div class="field "><label for="cvc">CVC</label><input id="cvc" name="cvc" type="text" required inputmode='numeric' placeholder='123'><div class="error" id="err-cvc" aria-live="polite"></div></div>
+</div><p style="display:flex;gap:.8rem;flex-wrap:wrap"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn" type="button" id="place-order">Place demo order</button></p></form>
+</div>
+<aside class="summary" aria-label="Order summary"><h3>Order summary</h3><div id="summary-items"></div>
+<div class="row"><span>Subtotal</span><span id="sum-sub">£0.00</span></div>
+<div class="row"><span>Promo discount</span><span id="sum-disc">−£0.00</span></div>
+<div class="row"><span>Delivery</span><span id="sum-del">£0.00</span></div>
+<div class="row"><span>VAT included (est.)</span><span id="sum-vat">£0.00</span></div>
+<div class="row total"><span>Total (demo)</span><span id="sum-total">£0.00</span></div>
+<div class="field" style="margin-top:1.4rem"><label for="promo" style="color:var(--gold2)">Promo code — try NOIR10</label>
+<div style="display:flex;gap:.6rem"><input id="promo" placeholder="NOIR10" style="flex:1"><button class="btn light small" type="button" id="apply-promo">Apply</button></div></div>
+<p style="color:rgba(245,239,227,.6);font-size:.85rem">Demo checkout for a portfolio concept. Orders are saved only in this browser (localStorage) and appear on your dashboard.</p></aside>
+</div></div>
+<div class="form-card" id="confirmation" hidden style="text-align:center"><p class="eyebrow">Demo order confirmed</p>
+<h2 style="margin:1rem 0">Merci. <em>Your scent is (pretend) on its way.</em></h2>
+<p>Confirmation reference: <strong id="conf-ref" style="letter-spacing:.14em"></strong><br>Demo total: <strong id="conf-total"></strong></p>
+<p style="color:var(--muted)">No payment was taken and nothing will be delivered — this is a Novelle Media portfolio concept. Your demo order is saved in this browser.</p>
+<p style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap"><a class="btn" href="dashboard.html">View on dashboard</a><a class="btn ghost" href="shop.html">Continue shopping</a></p></div>
+</div></section></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:var(--ivory)"><b>NOIR</b><span>Essence · Paris</span></a>
+<p style="max-width:34ch;margin-top:1.2rem">A luxury fragrance house composed in three movements — top, heart, base. Worn after dark.</p></div>
+<div><h3>Shop</h3><a href="shop.html">All fragrances</a><a href="collections.html">Collections</a><a href="scent-finder.html">Scent finder quiz</a><a href="checkout.html">Checkout (demo)</a></div>
+<div><h3>The House</h3><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h3>Good to know</h3><p>Demo prices throughout. Bag, orders, enquiries, favourites and quiz results persist only in this browser via localStorage — nothing is sent to a server.</p></div>
+</div>
+<div class="concept-badge"><strong>Portfolio concept:</strong> Noir Essence is a fictional brand created by <strong>Novelle Media</strong> to demonstrate premium website design &amp; development. It is not a real business; no real orders, payments or deliveries take place.</div>
+<div class="foot-base"><span>© <span id="year">2026</span> Noir Essence — a Novelle Media portfolio concept.</span><span>Stock imagery via Unsplash; licensed replacements required for commercial use.</span></div>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Shopping bag">
+<div class="drawer-head"><h2>Your Bag</h2><button class="icon-btn" id="close-drawer" aria-label="Close shopping bag">✕</button></div>
+<div class="drawer-items" id="drawer-items"></div>
+<div class="drawer-foot"><div style="display:flex;justify-content:space-between;margin-bottom:1rem"><span>Subtotal (demo)</span><strong id="drawer-subtotal">£0.00</strong></div>
+<a class="btn" href="checkout.html" style="width:100%;justify-content:center">Proceed to demo checkout</a>
+<p style="color:var(--muted);font-size:.82rem;text-align:center">Stored only in this browser (localStorage).</p></div></aside>
+<script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body></html>

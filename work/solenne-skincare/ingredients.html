@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingredient Explorer — SOLENNE (Portfolio Concept)</title>
+<meta name="description" content="Explore SOLENNE's key cosmetic ingredients in plain language: what they do, how they feel, and which products include them.">
+<meta property="og:title" content="Ingredient Explorer — SOLENNE (Portfolio Concept)">
+<meta property="og:description" content="Explore SOLENNE's key cosmetic ingredients in plain language: what they do, how they feel, and which products include them.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=1200&q=80&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 C70 35 82 52 82 68 a32 32 0 1 1 -64 0 C18 52 30 35 50 5Z' fill='%237d8f74'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="ingredients">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="ribbon"><strong>Novelle Media portfolio concept</strong> — SOLENNE is a demonstration brand. Demo prices &amp; checkout; your data stays in your browser (localStorage).</div>
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="SOLENNE home">SOLENNE<span>.</span></a>
+      <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="ingredients.html" aria-current="page">Ingredients</a></li>
+          <li><a href="routine.html">Routine Builder</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="icon-btn" href="dashboard.html" aria-label="Your dashboard" style="text-decoration:none">♡</a>
+        <button type="button" class="icon-btn" id="cart-btn" aria-label="Open ritual bag" aria-expanded="false" aria-haspopup="dialog">👜<span class="cart-count" id="cart-count" style="display:none">0</span></button>
+        <button type="button" class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="ingredients.html">Ingredients</a>
+        <a href="routine.html">Routine Builder</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <p class="eyebrow reveal">Ingredient explorer</p>
+  <h1 class="reveal d1">What's in the jar, in plain language</h1>
+  <p class="lede reveal d2">Tap an ingredient to see what it does, how it feels on skin, and which Solenne steps include it. Cosmetic language only — no clinical claims, no percentages, no promises we can't keep.</p>
+</div></section>
+<section class="section" style="padding-top:2.6rem"><div class="wrap">
+  <div class="ing-layout">
+    <div class="ing-list" id="ing-list" role="group" aria-label="Choose an ingredient"></div>
+    <div class="ing-panel" id="ing-panel" aria-live="polite"></div>
+  </div>
+  <noscript><div class="empty-state" style="margin-top:2rem"><h3>JavaScript needed</h3><p class="muted">The ingredient explorer runs in your browser for this demo.</p></div></noscript>
+  <div class="feature-split" style="margin-top:4.5rem">
+    <div class="reveal"><p class="eyebrow">Layering, simply</p><h2>Watery first, cushiony last</h2>
+    <p class="lede">Mist and watery serums go on first, while skin is damp. Creams seal them in. Oils and balms, if you use them, are the final evening layer. Give each step a breath before the next — that's the whole secret to layers that sit beautifully.</p>
+    <a class="btn ghost" href="article.html?slug=layering-without-pilling">Read the layering guide</a></div>
+    <div class="arch reveal d1" style="aspect-ratio:4/3.6"><img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=1000&q=80&auto=format&fit=crop" alt="Single green leaf with soft backlight" data-parallax="0.05" loading="lazy"></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo">SOLENNE.</p>
+        <p>Botanical skincare rituals for skin that feels hydrated, comfortable and fresh-looking. A calm, considered routine — morning and evening.</p>
+        <p class="small">Portfolio concept by <strong>Novelle Media</strong>. Not a real store: demo prices, demo checkout, no payment taken, nothing shipped. Data is stored only in your browser (localStorage).</p>
+      </div>
+      <div><h3>Shop</h3><ul>
+        <li><a href="shop.html">All products</a></li>
+        <li><a href="shop.html?step=Cleanse">Cleanse</a></li>
+        <li><a href="shop.html?step=Serums">Serums</a></li>
+        <li><a href="shop.html?step=Moisturise">Moisturise</a></li>
+        <li><a href="shop.html?concern=dry">For dry-feeling skin</a></li>
+      </ul></div>
+      <div><h3>Learn</h3><ul>
+        <li><a href="ingredients.html">Ingredient explorer</a></li>
+        <li><a href="routine.html">Routine builder quiz</a></li>
+        <li><a href="journal.html">The Journal</a></li>
+        <li><a href="article.html?slug=layering-without-pilling">Layering guide</a></li>
+      </ul></div>
+      <div><h3>Your ritual</h3><ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="checkout.html">Demo checkout</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© SOLENNE — a Novelle Media portfolio concept. Cosmetic language only; not medical advice.</span>
+      <span>Photography: Unsplash (stock — replace with licensed imagery for commercial use).</span>
+    </div>
+  </div>
+</footer>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+  <div class="drawer-head"><h2 id="drawer-title">Your ritual bag</h2>
+  <button type="button" class="icon-btn" id="drawer-close" aria-label="Close ritual bag">✕</button></div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="page-veil" aria-hidden="true"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>

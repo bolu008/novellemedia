@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product — VANTA | Novelle Media Portfolio Concept</title>
+<meta name="description" content="VANTA product detail: size selection with validation, quantity, size guide and demo add-to-cart.">
+<meta property="og:title" content="Product — VANTA (Novelle Media portfolio concept)">
+<meta property="og:description" content="VANTA product detail: size selection with validation, quantity, size guide and demo add-to-cart.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0a'/%3E%3Ctext x='50' y='72' font-size='68' font-family='Arial Black' fill='%23c8ff00' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept"><span><b>Novelle Media portfolio concept</b> — VANTA is a demo brand, not a real store</span><span>Demo prices &amp; checkout · Data saved in your browser only (localStorage)</span></div>
+<header class="site">
+<nav class="nav" aria-label="Main navigation">
+<a class="logo" href="index.html" aria-label="VANTA home"><i aria-hidden="true"></i>VANTA</a>
+<div class="nav-links"><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="lookbook.html">Lookbook</a><a href="drops.html">Drops</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a></div>
+<div class="nav-tools">
+<a href="dashboard.html" class="hide-m" aria-label="Wishlist and dashboard">Wishlist <span class="count" data-wish-count>0</span></a>
+<button type="button" data-open-cart aria-controls="cartDrawer" aria-expanded="false" aria-haspopup="dialog">Cart <span class="count" data-cart-count>0</span></button>
+<button type="button" class="burger" data-open-nav aria-controls="navDrawer" aria-expanded="false" aria-haspopup="dialog">Menu</button>
+</div>
+</nav>
+</header>
+<div class="drawer" id="navDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site menu">
+<div class="scrim" data-close-drawer></div>
+<div class="panel">
+<div class="drawer-head"><h2>Menu / Index</h2><button type="button" class="xbtn" data-close-drawer aria-label="Close menu">✕</button></div>
+<nav class="mobile-nav" aria-label="Mobile navigation"><a href="index.html">Home<span>01</span></a><a href="shop.html">Shop<span>02</span></a><a href="lookbook.html">Lookbook<span>03</span></a><a href="drops.html">Drops<span>04</span></a><a href="journal.html">Journal<span>05</span></a><a href="contact.html">Contact<span>06</span></a><a href="dashboard.html">Dashboard<span>07</span></a></nav>
+<p class="mono" style="padding:20px;font-size:.7rem">Novelle Media portfolio concept.<br>Demo store — nothing here is for real sale.</p>
+</div>
+</div>
+<div class="drawer" id="cartDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Shopping cart">
+<div class="scrim" data-close-drawer></div>
+<div class="panel">
+<div class="drawer-head"><h2>Cart <span class="mono" style="font-size:.75rem">(demo)</span></h2><button type="button" class="xbtn" data-close-drawer aria-label="Close cart">✕</button></div>
+<div class="cart-scroll" id="cartLines"></div>
+<div class="cart-foot" id="cartFoot">
+<div class="sum-row total" style="font-size:1.25rem"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+<p class="mono" style="font-size:.68rem;margin:8px 0 14px">Demo prices. Delivery, tax &amp; promo VANTA10 calculated at checkout.</p>
+<a class="btn" href="checkout.html" style="width:100%;justify-content:center">Go to demo checkout →</a>
+</div>
+</div>
+</div>
+<main id="main">
+
+<div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span aria-current="page">Product</span></p>
+<section style="padding-bottom:clamp(48px,7vw,88px)"><div class="pdp" id="pdpRoot"></div></section>
+</div>
+<div class="modal" id="sizeModal" role="dialog" aria-modal="true" aria-labelledby="sizeModalTitle">
+<div class="scrim" data-close-modal></div>
+<div class="box"><div style="display:flex;justify-content:space-between;align-items:start;gap:16px"><h2 id="sizeModalTitle">Size guide</h2><button type="button" class="xbtn" data-close-modal aria-label="Close size guide">✕</button></div>
+<p style="margin-bottom:16px">Body measurements in centimetres. VANTA fits boxy — chest width is the number that matters. Demo guide for a fictional label.</p>
+<table><thead><tr><th scope="col">Size</th><th scope="col">Chest</th><th scope="col">Waist</th><th scope="col">Hip</th></tr></thead>
+<tbody><tr><td>XS</td><td>84–89</td><td>66–71</td><td>89–94</td></tr><tr><td>S</td><td>89–94</td><td>71–76</td><td>94–99</td></tr><tr><td>M</td><td>94–102</td><td>76–84</td><td>99–107</td></tr><tr><td>L</td><td>102–110</td><td>84–92</td><td>107–115</td></tr><tr><td>XL</td><td>110–118</td><td>92–100</td><td>115–123</td></tr><tr><td>OS</td><td colspan="3">One size, adjustable where relevant</td></tr></tbody></table>
+<p class="mono" style="font-size:.7rem;margin-top:16px">Between sizes? Size down for hoodies, stay true for bottoms.</p>
+</div></div>
+<section class="block" style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><p class="kicker mono"><span class="idx">VT—REL</span> Keep looking</p><h2>Same rail</h2></div></div>
+<div class="grid" id="relatedGrid"></div>
+</div></section>
+</main>
+<div class="marquee dark" aria-hidden="true"><div class="marquee-track"><span>Vanta — wear the index</span><span>Vanta — wear the index</span><span>Vanta — wear the index</span><span>Vanta — wear the index</span><span>Vanta — wear the index</span><span>Vanta — wear the index</span><span>Vanta — wear the index</span><span>Vanta — wear the index</span></div></div>
+<footer class="site">
+<div class="foot-big" aria-hidden="true">VANTA®</div>
+<div class="foot-grid">
+<div><h3>The label (concept)</h3><p style="color:#d8d8cf;max-width:36ch">VANTA is a fictional premium streetwear label created as a Novelle Media portfolio concept. Every price, product and checkout on this site is a demonstration.</p><p style="margin-top:16px"><span class="sticker">Portfolio concept</span></p></div>
+<div><h3>Shop</h3><a href="shop.html">All styles</a><a href="shop.html?cat=Hoodies">Hoodies</a><a href="shop.html?cat=Tees">Tees</a><a href="shop.html?cat=Outerwear">Outerwear</a><a href="drops.html">Next drop</a></div>
+<div><h3>Explore</h3><a href="lookbook.html">Lookbook</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Your dashboard</a></div>
+<div><h3>Demo notes</h3><a href="checkout.html">Demo checkout</a><a href="dashboard.html">Saved data</a><p style="color:#a9a9a0;font-size:.9rem;padding-top:5px">Cart, orders, notify signups, enquiries and wishlist are stored only in your browser (localStorage). No account, no payment, no shipping.</p></div>
+</div>
+<div class="foot-base"><span>© VANTA — Novelle Media portfolio concept</span><span>Stock imagery via Unsplash · Demo data only</span></div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

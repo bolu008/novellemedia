@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Checkout — KOFFA RESERVE</title><meta name="description" content="Validated multi-step demo checkout with live totals.">
+<meta property="og:title" content="Demo Checkout — KOFFA RESERVE"><meta property="og:description" content="Validated multi-step demo checkout with live totals."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">☕ Novelle Media portfolio concept — demo brand, demo prices &amp; demo checkout. Data saves only in your browser (localStorage).</div>
+<header class="site"><div class="nav"><a class="logo" href="index.html"><span class="bean" aria-hidden="true">◐</span><span>KOFFA<small>RESERVE</small></span></a>
+<button class="iconbtn burger" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+<nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="origins.html">Origins</a><a href="subscription.html">Subscribe</a><a href="brew-guide.html">Brew Guide</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a></nav>
+<button class="iconbtn" data-open-cart aria-label="Open cart">Cart<span class="count cart-count">0</span></button></div></header>
+<main id="main">
+<div class="pagehead"><p class="eyebrow">Demo checkout</p><h1>Checkout</h1><p class="muted">No real payment is taken. Try promo <strong>KOFFA10</strong>.</p></div>
+<section class="wrap"><div id="checkoutRoot"><div class="steps" id="coSteps"><span>1 Details</span><span>2 Delivery &amp; promo</span><span>3 Payment (demo)</span></div>
+<div class="split"><div class="card">
+<div class="co-step"><h2>Your details</h2>
+<label for="coName">Full name</label><input id="coName" autocomplete="name">
+<label for="coEmail">Email</label><input id="coEmail" type="email" autocomplete="email">
+<label for="coAddr">Street address</label><input id="coAddr" autocomplete="street-address">
+<label for="coCity">City</label><input id="coCity" autocomplete="address-level2">
+<label for="coZip">Postcode / ZIP</label><input id="coZip" autocomplete="postal-code"></div>
+<div class="co-step" hidden><h2>Delivery &amp; promo</h2>
+<label><input type="radio" name="delivery" value="standard" checked style="width:auto"> Standard — $4.95 (free over $50 after discount)</label>
+<label><input type="radio" name="delivery" value="express" style="width:auto"> Express — $9.95</label>
+<label for="promo">Promo code</label><div style="display:flex;gap:.6rem"><input id="promo" placeholder="KOFFA10"><button class="btn alt" id="applyPromo" type="button">Apply</button></div></div>
+<div class="co-step" hidden><h2>Payment (demo only)</h2><div class="notice small">Never enter a real card here. Use 4242 4242 4242 4242, any future MM/YY, any CVC.</div>
+<label for="cardNum">Card number</label><input id="cardNum" inputmode="numeric" placeholder="4242 4242 4242 4242">
+<label for="cardExp">Expiry (MM/YY)</label><input id="cardExp" placeholder="12/28">
+<label for="cardCvc">CVC</label><input id="cardCvc" inputmode="numeric" placeholder="123"></div>
+<p class="error" id="coError" role="alert"></p>
+<p><button class="btn alt" id="coBack">← Back</button> <button class="btn copper" id="coNext">Continue →</button></p></div>
+<aside class="summary" id="coSummary" aria-live="polite"></aside></div></div></section></main>
+<footer class="site"><div class="wrap"><div><h3 class="serif">KOFFA RESERVE</h3><p>A premium specialty-coffee brand concept created for the Novelle Media portfolio. Not a real shop: no orders are fulfilled and no payments are taken. Origin stories are brand fiction for demonstration.</p></div>
+<div><h3>Explore</h3><p><a href="shop.html">Shop beans</a><br><a href="subscription.html">Subscription builder</a><br><a href="brew-guide.html">Brew calculator</a><br><a href="journal.html">Journal</a></p></div>
+<div><h3>Concept notes</h3><p>Demo prices &amp; checkout.<br>localStorage only — a production build would use real payments, fulfilment and accounts.<br>Stock photography via Unsplash.</p></div></div></footer>
+<div class="drawer-wrap" aria-hidden="false"><div class="scrim" data-close-cart></div><aside class="drawer" tabindex="-1" aria-label="Shopping cart">
+<button class="iconbtn" data-close-cart style="float:right">✕ Close</button><h2>Your cart</h2><p class="muted small">Demo cart — stored only in this browser.</p>
+<div id="cartItems"></div><p style="font-size:1.15rem">Subtotal <strong id="cartSubtotal">$0.00</strong> <span class="muted small">(demo)</span></p>
+<a class="btn copper" href="checkout.html" style="width:100%;justify-content:center">Go to demo checkout →</a>
+<p class="small muted">Try promo <strong>KOFFA10</strong> at checkout for 10% off (demo).</p></aside></div>
+<script src="assets/app.js"></script></body></html>

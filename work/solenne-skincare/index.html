@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLENNE — Botanical Skincare Rituals (Novelle Media Portfolio Concept)</title>
+<meta name="description" content="SOLENNE is a premium skincare brand concept by Novelle Media: botanical rituals, ingredient explorer, routine builder quiz and a demo shop with localStorage checkout.">
+<meta property="og:title" content="SOLENNE — Botanical Skincare Rituals (Novelle Media Portfolio Concept)">
+<meta property="og:description" content="SOLENNE is a premium skincare brand concept by Novelle Media: botanical rituals, ingredient explorer, routine builder quiz and a demo shop with localStorage checkout.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=80&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 C70 35 82 52 82 68 a32 32 0 1 1 -64 0 C18 52 30 35 50 5Z' fill='%237d8f74'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="ribbon"><strong>Novelle Media portfolio concept</strong> — SOLENNE is a demonstration brand. Demo prices &amp; checkout; your data stays in your browser (localStorage).</div>
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="SOLENNE home">SOLENNE<span>.</span></a>
+      <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="ingredients.html">Ingredients</a></li>
+          <li><a href="routine.html">Routine Builder</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="icon-btn" href="dashboard.html" aria-label="Your dashboard" style="text-decoration:none">♡</a>
+        <button type="button" class="icon-btn" id="cart-btn" aria-label="Open ritual bag" aria-expanded="false" aria-haspopup="dialog">👜<span class="cart-count" id="cart-count" style="display:none">0</span></button>
+        <button type="button" class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+      </div>
+    </nav>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="ingredients.html">Ingredients</a>
+        <a href="routine.html">Routine Builder</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="hero-blob blob-a" aria-hidden="true"></div>
+  <div class="hero-blob blob-b" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow reveal">Botanical skincare rituals</p>
+      <h1 class="reveal d1">Skin that feels like <em>morning light</em></h1>
+      <p class="lede reveal d2">Solenne is a small, considered collection for skin that wants to feel hydrated, comfortable and fresh-looking. Fewer steps, kinder textures, and a ritual you'll actually keep.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn clay" href="routine.html">Build my routine ✿</a>
+        <a class="btn ghost" href="shop.html">Shop the collection</a>
+      </div>
+      <div class="hero-notes reveal d3">
+        <span>Cosmetic language, honest labels</span>
+        <span>Demo prices, clearly marked</span>
+        <span>Two-minute rituals</span>
+      </div>
+    </div>
+    <div class="hero-media reveal d2">
+      <div class="arch hero-arch kenburns"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1100&q=80&auto=format&fit=crop" alt="Woman enjoying a calm facial ritual in soft natural light"></div>
+      <div class="hero-card"><strong>The two-minute ritual</strong><span>Cleanse, treat, moisturise, rest. That's the whole philosophy.</span></div>
+    </div>
+  </div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>hydrated-feeling skin <b>❀</b></span><span>a fresher-looking glow <b>❀</b></span><span>slow mornings <b>❀</b></span><span>botanical textures <b>❀</b></span><span>evening wind-downs <b>❀</b></span><span>gentle layering <b>❀</b></span>
+  <span>hydrated-feeling skin <b>❀</b></span><span>a fresher-looking glow <b>❀</b></span><span>slow mornings <b>❀</b></span><span>botanical textures <b>❀</b></span><span>evening wind-downs <b>❀</b></span><span>gentle layering <b>❀</b></span>
+</div></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center reveal"><p class="eyebrow">Shop by feeling</p>
+    <h2>Start with how your skin feels today</h2>
+    <p class="lede">No complicated charts. Pick the feeling that sounds most like your skin this week.</p></div>
+    <div class="grid grid-4" style="margin-top:2.6rem">
+      <article class="card reveal"><div class="media" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=700&q=80&auto=format&fit=crop" alt="Serum droplet falling from a dropper" loading="lazy"></div><div class="body"><h3>Dry-feeling</h3><p class="muted small">Thirsty, tight, asking for another layer.</p><a href="shop.html?concern=dry" style="font-weight:800;text-decoration:none">Shop hydration →</a></div></article>
+      <article class="card reveal d1"><div class="media" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=700&q=80&auto=format&fit=crop" alt="Golden serum dropper in morning light" loading="lazy"></div><div class="body"><h3>Dull-looking</h3><p class="muted small">Tired-looking skin that wants its glow back.</p><a href="shop.html?concern=dull" style="font-weight:800;text-decoration:none">Shop glow →</a></div></article>
+      <article class="card reveal d2"><div class="media" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80&auto=format&fit=crop" alt="Swirl of light gel cream texture" loading="lazy"></div><div class="body"><h3>Shine-prone feel</h3><p class="muted small">Fresh and balanced, never heavy.</p><a href="shop.html?concern=shine" style="font-weight:800;text-decoration:none">Shop balance →</a></div></article>
+      <article class="card reveal d3"><div class="media" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=700&q=80&auto=format&fit=crop" alt="Creamy comfort mask texture" loading="lazy"></div><div class="body"><h3>Needs comfort</h3><p class="muted small">Out-of-sorts days that call for a cocoon.</p><a href="shop.html?concern=comfort" style="font-weight:800;text-decoration:none">Shop comfort →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="ritual reveal" id="ritual">
+      <div class="ritual-grid">
+        <div class="ritual-media" id="ritual-media"></div>
+        <div class="ritual-copy">
+          <p class="eyebrow">The Solenne ritual</p>
+          <div id="ritual-copy" aria-live="polite"></div>
+          <div class="ritual-controls">
+            <button type="button" class="ritual-arrow" id="ritual-prev" aria-label="Previous ritual step">←</button>
+            <span id="ritual-dots" style="display:flex;gap:.5rem"></span>
+            <button type="button" class="ritual-arrow" id="ritual-next" aria-label="Next ritual step">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="reveal"><p class="eyebrow">Loved steps</p><h2>The collection, in miniature</h2>
+    <p class="lede">Four of the steps people reach for most in this concept collection. Demo prices throughout.</p></div>
+    <div class="grid grid-4" id="featured-grid" style="margin-top:2.4rem"></div>
+    <p class="center" style="margin-top:2.4rem"><a class="btn" href="shop.html">See all products</a></p>
+  </div>
+</section>
+
+<section class="section" style="background:var(--sage-mist)">
+  <div class="wrap feature-split">
+    <div class="blob-img reveal"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1000&q=80&auto=format&fit=crop" alt="Hand holding a young green plant in sunlight" data-parallax="0.05" loading="lazy"></div>
+    <div class="reveal d1">
+      <p class="eyebrow">Ingredient honesty</p>
+      <h2>Know what's in the jar — and why</h2>
+      <p class="lede">Every Solenne formula is built around ingredients we can explain in plain language: what they do, how they feel, and how to layer them.</p>
+      <ul class="tick-list">
+        <li><strong>Hyaluronic acid</strong> — helps skin feel hydrated and bouncy.</li>
+        <li><strong>Oat extract</strong> — the comforter, for settled-feeling skin.</li>
+        <li><strong>Squalane</strong> — a silk veil that softens without heaviness.</li>
+        <li><strong>Vitamin C</strong> — the sunrise step for a fresher-looking glow.</li>
+      </ul>
+      <a class="btn" href="ingredients.html">Explore the ingredients</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap feature-split">
+    <div class="reveal">
+      <p class="eyebrow">Routine builder</p>
+      <h2>Two minutes of questions, a ritual shaped around you</h2>
+      <p class="lede">Tell us how your skin feels, what you'd love from your routine, and how much time you honestly have. We'll suggest a morning and evening ritual you can save and shop.</p>
+      <p class="muted small">A cosmetic routine suggestion — not a diagnosis or medical advice.</p>
+      <a class="btn clay" href="routine.html" style="margin-top:1rem">Take the quiz ✿</a>
+    </div>
+    <div class="arch reveal d1" style="aspect-ratio:4/4.2"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1000&q=80&auto=format&fit=crop" alt="Calm spa setting with soft towels and candlelight" data-parallax="0.05" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <p class="eyebrow" style="justify-content:center;color:var(--clay-soft)">Begin gently</p>
+      <h2>Your calmest routine starts with one step</h2>
+      <p class="lede">Browse the concept collection, try the demo checkout with code <strong>SOLENNE10</strong>, and see your order land on your dashboard.</p>
+      <p style="margin-top:1.8rem"><a class="btn clay" href="shop.html">Shop the collection</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo">SOLENNE.</p>
+        <p>Botanical skincare rituals for skin that feels hydrated, comfortable and fresh-looking. A calm, considered routine — morning and evening.</p>
+        <p class="small">Portfolio concept by <strong>Novelle Media</strong>. Not a real store: demo prices, demo checkout, no payment taken, nothing shipped. Data is stored only in your browser (localStorage).</p>
+      </div>
+      <div><h3>Shop</h3><ul>
+        <li><a href="shop.html">All products</a></li>
+        <li><a href="shop.html?step=Cleanse">Cleanse</a></li>
+        <li><a href="shop.html?step=Serums">Serums</a></li>
+        <li><a href="shop.html?step=Moisturise">Moisturise</a></li>
+        <li><a href="shop.html?concern=dry">For dry-feeling skin</a></li>
+      </ul></div>
+      <div><h3>Learn</h3><ul>
+        <li><a href="ingredients.html">Ingredient explorer</a></li>
+        <li><a href="routine.html">Routine builder quiz</a></li>
+        <li><a href="journal.html">The Journal</a></li>
+        <li><a href="article.html?slug=layering-without-pilling">Layering guide</a></li>
+      </ul></div>
+      <div><h3>Your ritual</h3><ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="checkout.html">Demo checkout</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© SOLENNE — a Novelle Media portfolio concept. Cosmetic language only; not medical advice.</span>
+      <span>Photography: Unsplash (stock — replace with licensed imagery for commercial use).</span>
+    </div>
+  </div>
+</footer>
+<div class="drawer-backdrop" id="drawer-backdrop"></div>
+<aside class="drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+  <div class="drawer-head"><h2 id="drawer-title">Your ritual bag</h2>
+  <button type="button" class="icon-btn" id="drawer-close" aria-label="Close ritual bag">✕</button></div>
+  <div class="drawer-body" id="drawer-body"></div>
+  <div class="drawer-foot" id="drawer-foot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="page-veil" aria-hidden="true"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
