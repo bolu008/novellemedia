@@ -2746,7 +2746,7 @@ Work with Novelle Media
               Enquire About AI Video
               <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"></path></svg>
 </a>
-<a class="link-arrow" href="#portfolio">
+<a class="link-arrow" href="#portfolio?category=video">
               See related work
               <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
 </a>
@@ -2795,7 +2795,7 @@ Work with Novelle Media
               Enquire About a Website
               <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"></path></svg>
 </a>
-<a class="link-arrow" href="#portfolio">
+<a class="link-arrow" href="#portfolio?category=web">
               See related work
               <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
 </a>
@@ -2904,7 +2904,7 @@ Work with Novelle Media
         </p>
 </div>
 </section>
-<section class="section">
+<section class="section" id="portfolio-work">
 <div class="container">
 <div class="section-head">
 <div class="section-head__copy" data-reveal="">
@@ -3869,6 +3869,12 @@ Work with Novelle Media
         btn.classList.add('is-active');
         btn.setAttribute('aria-pressed', 'true');
         var f = btn.getAttribute('data-filter');
+        if ((window.location.hash || '').indexOf('#portfolio') === 0) {
+          var nextHash = f === 'all' ? '#portfolio' : '#portfolio?category=' + encodeURIComponent(f);
+          if (window.location.hash !== nextHash) {
+            window.history.replaceState(null, '', nextHash);
+          }
+        }
         projects.forEach(function (p) {
           var match = f === 'all' || (p.getAttribute('data-cat') || '').indexOf(f) > -1;
           p.classList.toggle('is-hidden', !match);
@@ -4642,6 +4648,16 @@ Work with Novelle Media
     }
   }
 
+  function applyPortfolioCategory(raw){
+    const qIndex = raw.indexOf('?');
+    const params = qIndex === -1 ? new URLSearchParams() : new URLSearchParams(raw.slice(qIndex + 1));
+    const wanted = params.get('category');
+    const category = ['video','web'].includes(wanted) ? wanted : 'all';
+    const button = document.querySelector('[data-filter="' + category + '"]');
+    if (button) button.click();
+    return wanted ? category : '';
+  }
+
   function route(){
     let raw = location.hash.replace(/^#/, '') || 'home';
     let basePart = raw.split('?')[0];
@@ -4666,8 +4682,12 @@ Work with Novelle Media
     document.title = titles[routeName] || titles.home;
     updateActiveNav(routeName);
 
+    let portfolioCategory = '';
     if (routeName === 'contact') {
       applyContactService(raw);
+    }
+    if (routeName === 'portfolio') {
+      portfolioCategory = applyPortfolioCategory(raw);
     }
 
     document.body.classList.remove('nav-open');
@@ -4677,9 +4697,9 @@ Work with Novelle Media
     if (drawer) drawer.setAttribute('aria-hidden','true');
     document.body.style.overflow = '';
 
-    if (anchor) {
+    if (anchor || portfolioCategory) {
       setTimeout(() => {
-        const target = document.getElementById(decodeURIComponent(anchor));
+        const target = document.getElementById(anchor ? decodeURIComponent(anchor) : 'portfolio-work');
         if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }, 60);
     } else {
