@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property search (demo listings) — Keystone Estate OS</title><meta name="description" content="Search and filter demo property listings by type, beds, price, area and furnishing. Novelle Media portfolio concept.">
+<meta property="og:title" content="Property search (demo listings) — Keystone Estate OS"><meta property="og:description" content="Search and filter demo property listings by type, beds, price, area and furnishing. Novelle Media portfolio concept.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1a2e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23e0aa5e' font-family='Arial' font-weight='bold'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"></head>
+<body data-page="properties"><a class="skip" href="#main">Skip to main content</a>
+<div id="wipe" aria-hidden="true"><span>KEYSTONE ESTATE OS</span></div>
+<div class="concept"><div class="wrap"><span><b>Novelle Media portfolio concept</b> — demo listings, demo prices, no real homes to let.</span>
+<span class="hide-s">Data saves in your browser only (localStorage)</span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Keystone Estate OS home"><span class="logo-mark">K</span><span>KEYSTONE<small>ESTATE OS</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav>
+<div class="nav-cta"><button class="icon-btn" data-open-favs aria-label="Open saved favourites">♡<span class="count fav-count" style="display:none">0</span></button>
+<a class="btn small" href="book-viewing.html">Book a viewing</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle menu">☰</button></div></div>
+<div class="wrap"><nav class="mobile-menu" aria-label="Mobile"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav></div></header>
+<main id="main"><div class="page-hero"><div class="blueprint"></div><div class="wrap" style="position:relative">
+<p class="crumbs"><a href="index.html">Home</a> / Properties</p><h1>Search the <em>demo inventory</em>.</h1><p class="lead">Twelve invented listings with demo prices — filter, sort, favourite and open a detail page. Nothing here is a real available home.</p></div></div>
+<section style="padding-top:3rem"><div class="wrap">
+<form class="filters reveal in" id="filters" onsubmit="return false" aria-label="Property filters">
+<div class="field"><label for="f-q">Search</label><input id="f-q" type="search" placeholder="Try “loft”, “Ancoats”, “penthouse”…"></div>
+<div class="field"><label for="f-type">Type</label><select id="f-type"><option>All</option><option>Apartment</option><option>House</option><option>Penthouse</option><option>Studio</option></select></div>
+<div class="field"><label for="f-area">Area</label><select id="f-area"><option>All</option></select></div>
+<div class="field"><label for="f-furn">Furnishing</label><select id="f-furn"><option>All</option><option>Furnished</option><option>Part-furnished</option><option>Unfurnished</option></select></div>
+<div class="field"><label for="f-price">Max rent /mo (demo)</label><input id="f-price" type="number" min="0" step="50" placeholder="Any"></div>
+</form>
+<div class="toolbar"><span class="count" id="result-count" role="status">Loading…</span>
+<div class="chips" id="bed-chips" role="group" aria-label="Minimum bedrooms">
+<button class="chip" data-beds="0" aria-pressed="true">Any beds</button>
+<button class="chip" data-beds="1" aria-pressed="false">1+</button>
+<button class="chip" data-beds="2" aria-pressed="false">2+</button>
+<button class="chip" data-beds="3" aria-pressed="false">3+</button>
+<button class="chip" data-beds="4" aria-pressed="false">4+</button></div>
+<div class="field" style="min-width:190px"><label for="f-sort">Sort by</label>
+<select id="f-sort"><option value="newest">Newest first</option><option value="price-asc">Price: low to high</option>
+<option value="price-desc">Price: high to low</option><option value="beds">Most bedrooms</option></select></div></div>
+<div class="prop-grid" id="prop-grid"></div>
+<p class="note" style="margin-top:2rem">Demo inventory only — invented properties, demo prices, stock photography. Your own dashboard listings appear here too. Favourites save to this browser (localStorage).</p>
+</div></section></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">K</span><span>KEYSTONE<small style="color:#93a7bf">ESTATE OS</small></span></a>
+<p style="margin-top:1rem;max-width:34ch">A property operations platform concept — search, viewings, maintenance and portfolio insight in one measured system.</p></div>
+<div><h3>Platform</h3><a href="properties.html">Property search</a><a href="book-viewing.html">Book a viewing</a><a href="maintenance.html">Maintenance tracker</a><a href="calculator.html">Affordability calculator</a><a href="dashboard.html">Landlord dashboard</a></div>
+<div><h3>Studio</h3><a href="services.html">Services &amp; about</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h3>Honesty note</h3><p style="font-size:.92rem">Novelle Media portfolio concept. All listings, prices and charts are demo data. Nothing here is a real available home, and no data leaves your browser.</p></div>
+</div>
+<div class="foot-big" aria-hidden="true">KEYSTONE ESTATE OS</div>
+<div class="foot-base"><span>© Keystone Estate OS — a Novelle Media portfolio concept</span><span>Demo data · localStorage only · Stock photography via Unsplash</span></div>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="fav-drawer" aria-label="Saved favourites">
+<div class="drawer-head"><div><span class="mono" style="color:var(--copper)">Saved in this browser</span><h2>Your favourites</h2></div>
+<button class="icon-btn" data-close-drawer aria-label="Close favourites">✕</button></div>
+<div id="fav-list"></div></aside>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script></body></html>

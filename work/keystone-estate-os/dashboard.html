@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landlord & agent dashboard — Keystone Estate OS</title><meta name="description" content="Dashboard with listing CRUD, viewing and maintenance queues, and animated demo charts.">
+<meta property="og:title" content="Landlord & agent dashboard — Keystone Estate OS"><meta property="og:description" content="Dashboard with listing CRUD, viewing and maintenance queues, and animated demo charts.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1a2e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23e0aa5e' font-family='Arial' font-weight='bold'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"></head>
+<body data-page="dashboard"><a class="skip" href="#main">Skip to main content</a>
+<div id="wipe" aria-hidden="true"><span>KEYSTONE ESTATE OS</span></div>
+<div class="concept"><div class="wrap"><span><b>Novelle Media portfolio concept</b> — demo listings, demo prices, no real homes to let.</span>
+<span class="hide-s">Data saves in your browser only (localStorage)</span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Keystone Estate OS home"><span class="logo-mark">K</span><span>KEYSTONE<small>ESTATE OS</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav>
+<div class="nav-cta"><button class="icon-btn" data-open-favs aria-label="Open saved favourites">♡<span class="count fav-count" style="display:none">0</span></button>
+<a class="btn small" href="book-viewing.html">Book a viewing</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle menu">☰</button></div></div>
+<div class="wrap"><nav class="mobile-menu" aria-label="Mobile"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav></div></header>
+<main id="main"><div class="page-hero"><div class="blueprint"></div><div class="wrap" style="position:relative">
+<p class="crumbs"><a href="index.html">Home</a> / Dashboard</p><h1>The portfolio, <em>at a glance</em>.</h1><p class="lead">Your demo listings, viewing requests and maintenance queue — read back from this browser. Charts use labelled demo data.</p></div></div>
+<section style="padding-top:3rem"><div class="wrap">
+<div class="dash-grid">
+<div class="stat reveal in"><span class="mono">Live demo listings</span><b id="st-listings">—</b><span>inventory + yours</span></div>
+<div class="stat reveal in"><span class="mono">Demo rent roll</span><b id="st-rentroll">—</b><span>per month, invented</span></div>
+<div class="stat reveal in"><span class="mono">Viewing requests</span><b id="st-viewings">—</b><span>saved in this browser</span></div>
+<div class="stat reveal in"><span class="mono">Open repairs</span><b id="st-maint">—</b><span>not yet resolved</span></div></div>
+<div class="grid2" style="margin-bottom:1.6rem">
+<div class="panel"><span class="eyebrow">Demo data</span><h2 style="font-size:1.4rem;margin:.4rem 0">Occupancy by month (%)</h2>
+<div class="chart-bars" id="occ-chart" role="img" aria-label="Bar chart of demo occupancy by month"></div>
+<p style="color:var(--mut);font-size:.88rem;margin-top:.8rem">Illustrative series — production would compute this from live tenancies.</p></div>
+<div class="panel"><span class="eyebrow">Your browser data</span><h2 style="font-size:1.4rem;margin:.4rem 0 1rem">Maintenance by status</h2>
+<div class="donut-wrap"><svg width="180" height="180" viewBox="0 0 180 180" id="donut" role="img" aria-label="Donut chart of maintenance requests by status"></svg>
+<ul class="legend" id="donut-legend"></ul></div>
+<p style="color:var(--mut);font-size:.88rem;margin-top:.8rem">Counts your actual tracker entries — raise one and watch this move.</p></div></div>
+<div class="panel" style="margin-bottom:2rem"><span class="eyebrow">Demo data</span>
+<h2 style="font-size:1.4rem;margin:.4rem 0 1rem">Demo rent roll by area</h2><div id="area-bars"></div></div>
+<div class="tabs" role="tablist" aria-label="Dashboard sections">
+<button class="tab" data-tab="listings" role="tab" aria-selected="true">My listings</button>
+<button class="tab" data-tab="viewings" role="tab" aria-selected="false">Viewing requests</button>
+<button class="tab" data-tab="maint" role="tab" aria-selected="false">Maintenance queue</button></div>
+<div class="tab-panel" id="tab-listings"><div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem">
+<h2 style="font-size:1.5rem">Your demo listings</h2>
+<button class="btn copper" id="add-listing">+ Add a demo listing</button></div><div id="my-list"></div></div>
+<div class="tab-panel" id="tab-viewings" style="display:none"><h2 style="font-size:1.5rem;margin-bottom:1.2rem">Viewing requests</h2><div id="viewing-list"></div></div>
+<div class="tab-panel" id="tab-maint" style="display:none"><h2 style="font-size:1.5rem;margin-bottom:1.2rem">Maintenance queue</h2><div id="maint-queue"></div></div>
+<p class="note" style="margin-top:2rem">localStorage only: listings, viewings and repairs live in this browser and can be cancelled, deleted or cleared above. Production would use authenticated accounts, a listings feed/CRM and a repairs backend.</p>
+</div></section>
+<div class="modal" id="listing-modal" role="dialog" aria-modal="true" aria-labelledby="listing-modal-title">
+<div class="modal-box"><div style="display:flex;justify-content:space-between;align-items:center">
+<h2 id="listing-modal-title" style="font-size:1.5rem">Add a demo listing</h2>
+<button class="icon-btn" data-close-modal aria-label="Close">✕</button></div>
+<form id="listing-form" novalidate style="margin-top:1.2rem"><input type="hidden" id="l-id">
+<div class="form-grid">
+<div class="field full"><label for="l-title">Listing title</label><input id="l-title" placeholder="e.g. Canal View Apartment">
+<span class="err-msg" id="l-title-err"></span></div>
+<div class="field"><label for="l-type">Type</label><select id="l-type"><option>Apartment</option><option>House</option><option>Penthouse</option><option>Studio</option></select></div>
+<div class="field"><label for="l-area">Area</label><input id="l-area" placeholder="e.g. Ancoats"><span class="err-msg" id="l-area-err"></span></div>
+<div class="field"><label for="l-beds">Bedrooms</label><input id="l-beds" type="number" min="0" max="10" value="2"></div>
+<div class="field"><label for="l-baths">Bathrooms</label><input id="l-baths" type="number" min="1" max="10" value="1"></div>
+<div class="field"><label for="l-price">Demo rent / month (£)</label><input id="l-price" type="number" min="100" step="25" placeholder="1500">
+<span class="err-msg" id="l-price-err"></span></div>
+<div class="field"><label for="l-furn">Furnishing</label><select id="l-furn"><option>Furnished</option><option>Part-furnished</option><option>Unfurnished</option></select></div>
+<div class="field"><label for="l-sqft">Floor area (sq ft)</label><input id="l-sqft" type="number" min="100" step="10" value="850"></div>
+<div class="field full"><label for="l-desc">Description</label><textarea id="l-desc" rows="3" placeholder="What makes this demo home work?"></textarea></div>
+</div><button class="btn copper" type="submit" style="width:100%;justify-content:center;margin-top:1.2rem">Save demo listing</button>
+</form></div></div></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">K</span><span>KEYSTONE<small style="color:#93a7bf">ESTATE OS</small></span></a>
+<p style="margin-top:1rem;max-width:34ch">A property operations platform concept — search, viewings, maintenance and portfolio insight in one measured system.</p></div>
+<div><h3>Platform</h3><a href="properties.html">Property search</a><a href="book-viewing.html">Book a viewing</a><a href="maintenance.html">Maintenance tracker</a><a href="calculator.html">Affordability calculator</a><a href="dashboard.html">Landlord dashboard</a></div>
+<div><h3>Studio</h3><a href="services.html">Services &amp; about</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h3>Honesty note</h3><p style="font-size:.92rem">Novelle Media portfolio concept. All listings, prices and charts are demo data. Nothing here is a real available home, and no data leaves your browser.</p></div>
+</div>
+<div class="foot-big" aria-hidden="true">KEYSTONE ESTATE OS</div>
+<div class="foot-base"><span>© Keystone Estate OS — a Novelle Media portfolio concept</span><span>Demo data · localStorage only · Stock photography via Unsplash</span></div>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="fav-drawer" aria-label="Saved favourites">
+<div class="drawer-head"><div><span class="mono" style="color:var(--copper)">Saved in this browser</span><h2>Your favourites</h2></div>
+<button class="icon-btn" data-close-drawer aria-label="Close favourites">✕</button></div>
+<div id="fav-list"></div></aside>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script></body></html>

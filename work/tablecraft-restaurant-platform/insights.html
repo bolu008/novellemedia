@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manager Insights — Tablecraft | Novelle Media Portfolio Concept</title>
+<meta name="description" content="Animated manager-style charts from clearly-labelled demo data: covers by day, peak hours and zone occupancy.">
+<meta property="og:title" content="Manager Insights — Tablecraft (Portfolio Concept)">
+<meta property="og:description" content="Animated manager-style charts from clearly-labelled demo data: covers by day, peak hours and zone occupancy.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Manrope:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23c7512c'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23f7efe1' font-family='Georgia'>T</text></svg>">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept</strong> by Novelle Media — demo restaurant, demo menu, prices &amp; availability. Bookings save only in your browser.</div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Tablecraft home"><span class="logo-mark">T</span><span>TABLECRAFT<small>Reserve · Dine · Gather</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="availability.html">Availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private Dining</a><a href="journal.html">Journal</a><a href="insights.html" aria-current="page">Insights</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Contact</a><a class="btn primary small" href="reservations.html"><span>Book a table</span></a></nav>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button>
+</div></header>
+<div class="drawer" id="drawer"><div class="scrim" data-close-drawer></div><nav class="panel" aria-label="Mobile">
+<button class="close" data-close-drawer aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="availability.html">Availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private Dining</a><a href="journal.html">Journal</a><a href="insights.html">Insights</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Contact</a>
+<p style="margin-top:1.4rem;color:#cbb694;font-size:.85rem">Novelle Media portfolio concept. Demo data only; reservations persist in localStorage.</p>
+</nav></div>
+<main id="main">
+<section class="page-hero"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Insights</p>
+<p class="eyebrow">Manager insights · demo data</p><h1 style="margin:.7rem 0">The room, <em class="accent">at a glance</em></h1>
+<p>Animated charts built from illustrative demo data — not live trading figures. In production these would read from the real booking engine: covers, pacing, zone performance and waitlist conversion.</p>
+<p id="insights-mine" style="font-weight:700;color:var(--orange)"></p></div></section>
+<section style="padding-bottom:4rem"><div class="wrap" id="insights-root">
+<div class="kpi-row">
+<div class="kpi"><b data-count="988">0</b><span>Demo covers / week</span></div>
+<div class="kpi"><b data-count="73" data-suffix="%">0</b><span>Demo avg. occupancy</span></div>
+<div class="kpi"><b data-count="20">0</b><span>Peak hour (demo)</span></div>
+<div class="kpi"><b data-count="13">0</b><span>Tables on floor plan</span></div>
+</div>
+<div class="grid g2">
+<div class="chart-card reveal"><h3>Covers by day</h3><p class="sub">Demo week — Saturday carries the room, Monday is the quiet craft night.</p><div class="bars" id="covers-chart"></div></div>
+<div class="chart-card reveal d1"><h3>Peak-hour curve</h3><p class="sub">Demo occupancy by hour — the 19:00–20:00 cliff the slot stagger is designed to soften.</p><div class="hbars" id="peak-chart"></div></div>
+<div class="chart-card reveal"><h3>Zone occupancy</h3><p class="sub">Demo share of covers by zone. Window seats earn their keep; the private room is event-led.</p>
+<div class="donut-wrap"><div class="donut" id="zone-donut"><div class="hole"><span><b>4</b>zones</span></div></div><ul class="legend-list" id="zone-legend"></ul></div></div>
+<div class="chart-card reveal d1"><h3>What production would wire up</h3><p class="sub">The honest roadmap behind this concept panel.</p>
+<ul class="checklist">
+<li>Real booking engine with table holds, deposits &amp; no-show policy</li>
+<li>Host-stand live floor plan synced across devices</li>
+<li>Email/SMS confirmations, reminders &amp; waitlist alerts</li>
+<li>POS + CRM integration for guest history and spend per cover</li>
+<li>Staffing forecasts from the peak-hour curve</li></ul>
+<div style="margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn primary" href="availability.html"><span>See the table map</span></a><a class="btn ghost" href="dashboard.html"><span>Guest view</span></a></div></div>
+</div>
+<div class="demo-note">All figures on this page are demo data for a Novelle Media portfolio concept. No real restaurant performance is claimed.</div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:var(--cream)"><span class="logo-mark">T</span><span>TABLECRAFT<small style="color:#cbb694">Reserve · Dine · Gather</small></span></a>
+<p style="margin-top:1rem;max-width:36ch">A restaurant reservation &amp; table-management platform concept — menu explorer, live demo availability, multi-step booking, waitlist, guest dashboard and manager insights.</p></div>
+<div><h4>Explore</h4><a href="menu.html">Menu explorer</a><a href="availability.html">Table availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private dining</a></div>
+<div><h4>Platform</h4><a href="dashboard.html">Guest dashboard</a><a href="insights.html">Manager insights</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h4>Honesty note</h4><p style="font-size:.92rem">Portfolio concept by <strong style="color:var(--cream)">Novelle Media</strong>. No real restaurant, testimonials, ratings or results. Demo data persists in localStorage only; production would wire a real booking engine &amp; backend. Stock imagery needs licensed replacements for commercial use.</p></div>
+</div>
+<div class="foot-bottom"><span>© Tablecraft — a Novelle Media portfolio concept.</span><span>Demo prices · Demo availability · localStorage only</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+</body></html>

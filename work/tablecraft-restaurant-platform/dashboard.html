@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guest Dashboard — Tablecraft | Novelle Media Portfolio Concept</title>
+<meta name="description" content="Your demo reservations and waitlist places, read back from localStorage. Modify, cancel or clear — no seeded records.">
+<meta property="og:title" content="Guest Dashboard — Tablecraft (Portfolio Concept)">
+<meta property="og:description" content="Your demo reservations and waitlist places, read back from localStorage. Modify, cancel or clear — no seeded records.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Manrope:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23c7512c'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23f7efe1' font-family='Georgia'>T</text></svg>">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept</strong> by Novelle Media — demo restaurant, demo menu, prices &amp; availability. Bookings save only in your browser.</div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Tablecraft home"><span class="logo-mark">T</span><span>TABLECRAFT<small>Reserve · Dine · Gather</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="availability.html">Availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private Dining</a><a href="journal.html">Journal</a><a href="insights.html">Insights</a><a href="dashboard.html" aria-current="page">Dashboard</a><a href="contact.html">Contact</a><a class="btn primary small" href="reservations.html"><span>Book a table</span></a></nav>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button>
+</div></header>
+<div class="drawer" id="drawer"><div class="scrim" data-close-drawer></div><nav class="panel" aria-label="Mobile">
+<button class="close" data-close-drawer aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="availability.html">Availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private Dining</a><a href="journal.html">Journal</a><a href="insights.html">Insights</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Contact</a>
+<p style="margin-top:1.4rem;color:#cbb694;font-size:.85rem">Novelle Media portfolio concept. Demo data only; reservations persist in localStorage.</p>
+</nav></div>
+<main id="main">
+<section class="page-hero"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Dashboard</p>
+<p class="eyebrow">Guest dashboard</p><h1 style="margin:.7rem 0">Your <em class="accent">reservations</em></h1>
+<p id="dash-counts" role="status">Loading…</p>
+<div class="demo-note">Everything here lives only in this browser (localStorage) and starts empty — no seeded or fake records. Modify re-checks demo availability; cancel removes the record.</div>
+<div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn primary" href="reservations.html"><span>+ New reservation</span></a>
+<button class="btn ghost" id="dash-clear" style="display:none"><span>Clear all demo records</span></button></div>
+</div></section>
+<section style="padding-bottom:4rem"><div class="wrap" id="dash-list"></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:var(--cream)"><span class="logo-mark">T</span><span>TABLECRAFT<small style="color:#cbb694">Reserve · Dine · Gather</small></span></a>
+<p style="margin-top:1rem;max-width:36ch">A restaurant reservation &amp; table-management platform concept — menu explorer, live demo availability, multi-step booking, waitlist, guest dashboard and manager insights.</p></div>
+<div><h4>Explore</h4><a href="menu.html">Menu explorer</a><a href="availability.html">Table availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private dining</a></div>
+<div><h4>Platform</h4><a href="dashboard.html">Guest dashboard</a><a href="insights.html">Manager insights</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h4>Honesty note</h4><p style="font-size:.92rem">Portfolio concept by <strong style="color:var(--cream)">Novelle Media</strong>. No real restaurant, testimonials, ratings or results. Demo data persists in localStorage only; production would wire a real booking engine &amp; backend. Stock imagery needs licensed replacements for commercial use.</p></div>
+</div>
+<div class="foot-bottom"><span>© Tablecraft — a Novelle Media portfolio concept.</span><span>Demo prices · Demo availability · localStorage only</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+</body></html>

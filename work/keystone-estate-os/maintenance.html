@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maintenance tracker — Keystone Estate OS</title><meta name="description" content="Tenant maintenance request tracker with status workflow, filters and localStorage persistence.">
+<meta property="og:title" content="Maintenance tracker — Keystone Estate OS"><meta property="og:description" content="Tenant maintenance request tracker with status workflow, filters and localStorage persistence.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1a2e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23e0aa5e' font-family='Arial' font-weight='bold'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"></head>
+<body data-page="maintenance"><a class="skip" href="#main">Skip to main content</a>
+<div id="wipe" aria-hidden="true"><span>KEYSTONE ESTATE OS</span></div>
+<div class="concept"><div class="wrap"><span><b>Novelle Media portfolio concept</b> — demo listings, demo prices, no real homes to let.</span>
+<span class="hide-s">Data saves in your browser only (localStorage)</span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Keystone Estate OS home"><span class="logo-mark">K</span><span>KEYSTONE<small>ESTATE OS</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav>
+<div class="nav-cta"><button class="icon-btn" data-open-favs aria-label="Open saved favourites">♡<span class="count fav-count" style="display:none">0</span></button>
+<a class="btn small" href="book-viewing.html">Book a viewing</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle menu">☰</button></div></div>
+<div class="wrap"><nav class="mobile-menu" aria-label="Mobile"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav></div></header>
+<main id="main"><div class="page-hero"><div class="blueprint"></div><div class="wrap" style="position:relative">
+<p class="crumbs"><a href="index.html">Home</a> / Maintenance</p><h1>Report it. <em>Watch it move.</em></h1><p class="lead">Raise a demo repair request and advance it through Submitted → In review → Scheduled → Resolved. Everything persists in this browser.</p></div></div>
+<section style="padding-top:3rem"><div class="wrap" style="display:grid;grid-template-columns:.9fr 1.4fr;gap:2.2rem;align-items:start" >
+<div class="panel reveal in"><span class="eyebrow">New request</span><h2 style="margin-top:.5rem">Raise a repair</h2>
+<p class="sub">Category, priority and a clear description get jobs fixed first time.</p>
+<form id="m-form" novalidate><div class="form-grid" style="grid-template-columns:1fr">
+<div class="field"><label for="m-category">Category</label><select id="m-category">
+<option value="">Choose…</option><option>Heating &amp; hot water</option><option>Plumbing</option>
+<option>Electrical</option><option>Appliances</option><option>Doors, locks &amp; windows</option>
+<option>Damp &amp; mould</option><option>General repair</option></select><span class="err-msg" id="m-category-err"></span></div>
+<div class="field"><label for="m-priority">Priority</label><select id="m-priority">
+<option value="">Choose…</option><option>Low</option><option>Medium</option><option>High</option></select>
+<span class="err-msg" id="m-priority-err"></span></div>
+<div class="field"><label for="m-property">Property (demo)</label><input id="m-property" placeholder="e.g. The Foundry Loft, Flat 12"></div>
+<div class="field"><label for="m-title">Short title</label><input id="m-title" placeholder="e.g. Boiler losing pressure">
+<span class="err-msg" id="m-title-err"></span></div>
+<div class="field"><label for="m-desc">Description</label><textarea id="m-desc" rows="4" placeholder="What happened, where exactly, and when you can give access…"></textarea>
+<span class="err-msg" id="m-desc-err"></span></div>
+<button class="btn copper" type="submit" style="justify-content:center">Submit request <span class="arr">→</span></button>
+<p style="font-size:.85rem;color:var(--mut)">Demo only — no contractor is dispatched. Production would route this to the repairs backend and notify the property manager.</p>
+</div></form></div>
+<div><div class="toolbar" style="margin-top:0"><span class="count" id="m-count" role="status"></span>
+<div class="chips" id="m-filters" role="group" aria-label="Filter by status">
+<button class="chip" data-filter="All" aria-pressed="true">All</button>
+<button class="chip" data-filter="Submitted" aria-pressed="false">Submitted</button>
+<button class="chip" data-filter="In review" aria-pressed="false">In review</button>
+<button class="chip" data-filter="Scheduled" aria-pressed="false">Scheduled</button>
+<button class="chip" data-filter="Resolved" aria-pressed="false">Resolved</button></div></div>
+<div class="req-list" id="m-list"></div></div></div></section>
+<style>@media(max-width:900px){section .wrap[style]{grid-template-columns:1fr!important}}</style></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">K</span><span>KEYSTONE<small style="color:#93a7bf">ESTATE OS</small></span></a>
+<p style="margin-top:1rem;max-width:34ch">A property operations platform concept — search, viewings, maintenance and portfolio insight in one measured system.</p></div>
+<div><h3>Platform</h3><a href="properties.html">Property search</a><a href="book-viewing.html">Book a viewing</a><a href="maintenance.html">Maintenance tracker</a><a href="calculator.html">Affordability calculator</a><a href="dashboard.html">Landlord dashboard</a></div>
+<div><h3>Studio</h3><a href="services.html">Services &amp; about</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h3>Honesty note</h3><p style="font-size:.92rem">Novelle Media portfolio concept. All listings, prices and charts are demo data. Nothing here is a real available home, and no data leaves your browser.</p></div>
+</div>
+<div class="foot-big" aria-hidden="true">KEYSTONE ESTATE OS</div>
+<div class="foot-base"><span>© Keystone Estate OS — a Novelle Media portfolio concept</span><span>Demo data · localStorage only · Stock photography via Unsplash</span></div>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="fav-drawer" aria-label="Saved favourites">
+<div class="drawer-head"><div><span class="mono" style="color:var(--copper)">Saved in this browser</span><h2>Your favourites</h2></div>
+<button class="icon-btn" data-close-drawer aria-label="Close favourites">✕</button></div>
+<div id="fav-list"></div></aside>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script></body></html>

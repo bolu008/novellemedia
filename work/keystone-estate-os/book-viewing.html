@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a viewing — Keystone Estate OS</title><meta name="description" content="Multi-step demo viewing booking with slot picker, validation, live summary and confirmation reference.">
+<meta property="og:title" content="Book a viewing — Keystone Estate OS"><meta property="og:description" content="Multi-step demo viewing booking with slot picker, validation, live summary and confirmation reference.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a1a2e'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23e0aa5e' font-family='Arial' font-weight='bold'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"></head>
+<body data-page="booking"><a class="skip" href="#main">Skip to main content</a>
+<div id="wipe" aria-hidden="true"><span>KEYSTONE ESTATE OS</span></div>
+<div class="concept"><div class="wrap"><span><b>Novelle Media portfolio concept</b> — demo listings, demo prices, no real homes to let.</span>
+<span class="hide-s">Data saves in your browser only (localStorage)</span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Keystone Estate OS home"><span class="logo-mark">K</span><span>KEYSTONE<small>ESTATE OS</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav>
+<div class="nav-cta"><button class="icon-btn" data-open-favs aria-label="Open saved favourites">♡<span class="count fav-count" style="display:none">0</span></button>
+<a class="btn small" href="book-viewing.html">Book a viewing</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle menu">☰</button></div></div>
+<div class="wrap"><nav class="mobile-menu" aria-label="Mobile"><a href="index.html" data-nav="home">Home</a><a href="properties.html" data-nav="properties">Properties</a><a href="book-viewing.html" data-nav="booking">Book a viewing</a><a href="maintenance.html" data-nav="maintenance">Maintenance</a><a href="calculator.html" data-nav="calculator">Calculator</a><a href="dashboard.html" data-nav="dashboard">Dashboard</a><a href="journal.html" data-nav="journal">Journal</a><a href="services.html" data-nav="services">Services</a><a href="contact.html" data-nav="contact">Contact</a></nav></div></header>
+<main id="main"><div class="page-hero"><div class="blueprint"></div><div class="wrap" style="position:relative">
+<p class="crumbs"><a href="index.html">Home</a> / Book a viewing</p><h1>Book a viewing in <em>four measured steps</em>.</h1><p class="lead">Choose a demo property, a date and slot, add your details, review — then keep your KE- reference. Saved in this browser only.</p></div></div>
+<section style="padding-top:3rem"><div class="wrap">
+<div class="steps-bar" aria-label="Booking progress">
+<div class="step-pill active"><b>STEP 01</b>Property &amp; slot</div>
+<div class="step-pill"><b>STEP 02</b>Your details</div>
+<div class="step-pill"><b>STEP 03</b>Review</div>
+<div class="step-pill"><b>STEP 04</b>Confirmed</div></div>
+<div style="display:grid;grid-template-columns:1.5fr .8fr;gap:2rem;align-items:start" class="booking-cols">
+<div class="panel">
+<div class="step-panel"><h2>Property, date &amp; time</h2><p class="sub">Demo inventory — slots marked taken are simulated.</p>
+<div class="form-grid">
+<div class="field full"><label for="b-property">Demo property</label><select id="b-property"></select>
+<span class="err-msg" id="b-property-err"></span></div>
+<div class="field"><label for="b-date">Viewing date</label><input id="b-date" type="date">
+<span class="err-msg" id="b-date-err"></span></div>
+<div class="field"><label>Available slots</label><p style="color:var(--mut);font-size:.9rem;padding-top:.6rem">Pick a date first, then a slot below.</p></div>
+<div class="field full"><label>Time slot</label><div class="slot-grid" id="slot-grid"></div>
+<span class="err-msg" id="slot-err"></span></div></div></div>
+<div class="step-panel" style="display:none"><h2>Your details</h2><p class="sub">Validated in the browser; never sent anywhere in this concept.</p>
+<div class="form-grid">
+<div class="field full"><label for="b-name">Full name</label><input id="b-name" autocomplete="name" placeholder="e.g. Jordan Ellis">
+<span class="err-msg" id="b-name-err"></span></div>
+<div class="field"><label for="b-email">Email</label><input id="b-email" type="email" autocomplete="email" placeholder="you@example.com">
+<span class="err-msg" id="b-email-err"></span></div>
+<div class="field"><label for="b-phone">Phone</label><input id="b-phone" type="tel" autocomplete="tel" placeholder="07…">
+<span class="err-msg" id="b-phone-err"></span></div>
+<div class="field full"><label for="b-notes">Notes for the agent (optional)</label>
+<textarea id="b-notes" rows="3" placeholder="Parking, access, questions…"></textarea></div></div></div>
+<div class="step-panel" style="display:none"><h2>Review your viewing</h2>
+<p class="sub">Check the summary panel — it updates live as you edit. Confirm to generate your reference.</p>
+<p class="note">This is a portfolio concept: confirming saves the request to this browser (localStorage) and shows it in the dashboard. A production system would email you, sync the agent diary and hold the slot in the CRM.</p></div>
+<div class="step-panel" style="display:none"><div class="success">
+<div class="tick">✓</div><h2>Viewing requested</h2>
+<p style="color:var(--mut)">Quote this reference:</p><div class="ref" id="confirm-ref">KE-000000</div>
+<p id="confirm-text" style="color:var(--mut);max-width:52ch;margin-inline:auto"></p>
+<div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem">
+<a class="btn" href="dashboard.html">See it in the dashboard →</a>
+<a class="btn ghost" href="properties.html">Browse more demo homes</a></div></div></div>
+<div id="b-actions" style="display:flex;justify-content:space-between;gap:1rem;margin-top:2rem">
+<button class="btn ghost" id="b-back" style="display:none">← Back</button><span></span>
+<button class="btn copper" id="b-next">Continue <span class="arr">→</span></button></div>
+</div>
+<aside class="summary"><span class="mono" style="color:var(--copper2)">Live summary</span>
+<h3 style="margin-top:.4rem">Your viewing</h3><dl>
+<div><dt>Property</dt><dd id="sum-property">—</dd></div>
+<div><dt>Area</dt><dd id="sum-area">—</dd></div>
+<div><dt>Date</dt><dd id="sum-date">—</dd></div>
+<div><dt>Time</dt><dd id="sum-slot">—</dd></div>
+<div><dt>Name</dt><dd id="sum-name">—</dd></div>
+<div><dt>Demo rent</dt><dd id="sum-rent">—</dd></div></dl>
+<p style="font-size:.85rem;color:#93a7bf;margin-top:1.1rem">No payment, no real appointment — a working demonstration of the booking development.</p></aside>
+</div></div></section>
+<style>@media(max-width:900px){.booking-cols{grid-template-columns:1fr!important}}</style></main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">K</span><span>KEYSTONE<small style="color:#93a7bf">ESTATE OS</small></span></a>
+<p style="margin-top:1rem;max-width:34ch">A property operations platform concept — search, viewings, maintenance and portfolio insight in one measured system.</p></div>
+<div><h3>Platform</h3><a href="properties.html">Property search</a><a href="book-viewing.html">Book a viewing</a><a href="maintenance.html">Maintenance tracker</a><a href="calculator.html">Affordability calculator</a><a href="dashboard.html">Landlord dashboard</a></div>
+<div><h3>Studio</h3><a href="services.html">Services &amp; about</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h3>Honesty note</h3><p style="font-size:.92rem">Novelle Media portfolio concept. All listings, prices and charts are demo data. Nothing here is a real available home, and no data leaves your browser.</p></div>
+</div>
+<div class="foot-big" aria-hidden="true">KEYSTONE ESTATE OS</div>
+<div class="foot-base"><span>© Keystone Estate OS — a Novelle Media portfolio concept</span><span>Demo data · localStorage only · Stock photography via Unsplash</span></div>
+</div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="fav-drawer" aria-label="Saved favourites">
+<div class="drawer-head"><div><span class="mono" style="color:var(--copper)">Saved in this browser</span><h2>Your favourites</h2></div>
+<button class="icon-btn" data-close-drawer aria-label="Close favourites">✕</button></div>
+<div id="fav-list"></div></aside>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script></body></html>

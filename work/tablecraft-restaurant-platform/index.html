@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restaurant Reservations & Table Management — Tablecraft | Novelle Media Portfolio Concept</title>
+<meta name="description" content="Tablecraft concept: browse a demo menu, check live table availability by zone, book in a multi-step flow and manage reservations.">
+<meta property="og:title" content="Restaurant Reservations & Table Management — Tablecraft (Portfolio Concept)">
+<meta property="og:description" content="Tablecraft concept: browse a demo menu, check live table availability by zone, book in a multi-step flow and manage reservations.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Manrope:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23c7512c'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%23f7efe1' font-family='Georgia'>T</text></svg>">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept</strong> by Novelle Media — demo restaurant, demo menu, prices &amp; availability. Bookings save only in your browser.</div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="Tablecraft home"><span class="logo-mark">T</span><span>TABLECRAFT<small>Reserve · Dine · Gather</small></span></a>
+<nav class="nav-links" aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="availability.html">Availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private Dining</a><a href="journal.html">Journal</a><a href="insights.html">Insights</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Contact</a><a class="btn primary small" href="reservations.html"><span>Book a table</span></a></nav>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button>
+</div></header>
+<div class="drawer" id="drawer"><div class="scrim" data-close-drawer></div><nav class="panel" aria-label="Mobile">
+<button class="close" data-close-drawer aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="availability.html">Availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private Dining</a><a href="journal.html">Journal</a><a href="insights.html">Insights</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Contact</a>
+<p style="margin-top:1.4rem;color:#cbb694;font-size:.85rem">Novelle Media portfolio concept. Demo data only; reservations persist in localStorage.</p>
+</nav></div>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="badge"><span class="dot"></span> Demo floor plan live — 13 tables, 4 zones</span>
+<h1 style="margin:1.2rem 0"><span class="line"><span>Every table,</span></span><span class="line"><span><em class="accent">beautifully</em></span></span><span class="line"><span>accounted for.</span></span></h1>
+<p class="lead">Tablecraft is a reservation and table-management platform concept: guests explore the menu, see exactly which tables are free by zone, and book in four calm steps — while managers watch the room fill.</p>
+<div class="hero-cta"><a class="btn primary" href="reservations.html"><span>Book a table →</span></a><a class="btn ghost" href="menu.html"><span>Explore the menu</span></a></div>
+<div class="hero-meta"><div><b>4</b><span>Dining zones</span></div><div><b>13</b><span>Demo tables</span></div><div><b>10</b><span>Evening slots</span></div><div><b>18</b><span>Demo dishes</span></div></div>
+</div>
+<div class="hero-visual"><div class="hero-img"><img data-parallax src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop" alt="Elegant restaurant dining room with set tables (demo imagery)"></div>
+<div class="hero-card"><b>Tonight at the window</b><p>Pick a date and party size — the table map shows what is genuinely free in the demo.</p><a class="link-arrow" href="availability.html">Check availability →</a></div></div>
+</div></section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Window seats</span><span>Chef’s bar</span><span>Terrace lights</span><span>Private room</span><span>Seasonal menu</span><span>Zero-proof spritz</span><span>Waitlist, honestly</span><span>Book in 4 steps</span><span>Window seats</span><span>Chef’s bar</span><span>Terrace lights</span><span>Private room</span><span>Seasonal menu</span><span>Zero-proof spritz</span><span>Waitlist, honestly</span><span>Book in 4 steps</span></div></div>
+<section class="block" style="padding-top:1rem"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">Quick check</p><h2>Is there a table <em class="accent">tonight?</em></h2></div><p>Demo availability is deterministic — the same date, time and table always agree, so the map, booking flow and dashboard never contradict each other.</p></div>
+<form id="quick-check" class="toolbar" style="margin:0"><div class="toolbar-row">
+<div class="field"><label for="q-date">Date</label><input id="q-date" type="date" required></div>
+<div class="field"><label for="q-time">Time</label><select id="q-time"></select></div>
+<div class="field"><label for="q-party">Party size</label><select id="q-party"><option >1</option><option selected>2</option><option >3</option><option >4</option><option >5</option><option >6</option><option >7</option><option >8</option><option >9</option><option >10</option></select></div>
+<button class="btn primary" type="submit"><span>See the table map →</span></button>
+</div></form></div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">Signature plates</p><h2>From the <em class="accent">pass</em></h2></div><p>Drag, use the arrows, or focus the carousel and press ← →. Every slide leads to a full dish page with ingredients and allergens.</p></div>
+<div class="carousel reveal"><div class="car-viewport" id="car-viewport"><div class="car-track" id="car-track"></div></div>
+<div class="car-btns"><button class="car-btn" id="car-prev" aria-label="Previous slide">←</button><button class="car-btn" id="car-next" aria-label="Next slide">→</button><div class="car-dots" id="car-dots"></div></div></div>
+</div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">Four zones</p><h2>Choose your <em class="accent">corner</em> of the room</h2></div><a class="link-arrow" href="availability.html">Open the full table map →</a></div>
+<div class="grid g4" id="zone-cards"></div></div></section>
+<section class="block"><div class="wrap split">
+<div class="img reveal"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1600&auto=format&fit=crop" alt="Warm restaurant interior with guests dining (demo imagery)" loading="lazy"></div>
+<div class="reveal d1"><p class="eyebrow">How booking works</p><h2 style="margin:.7rem 0">Four steps, <em class="accent">no phone tag</em></h2>
+<p class="lead">The flow a real guest would use — with validation, a live summary and a reference code at the end.</p>
+<ul class="checklist">
+<li><strong>Date, time &amp; party</strong> — slots show how many tables are actually free.</li>
+<li><strong>Pick your table</strong> on a visual map, by zone and capacity.</li>
+<li><strong>Guest details</strong> with inline validation — no silent failures.</li>
+<li><strong>Review &amp; confirm</strong> — reference code saved to your dashboard to modify or cancel.</li>
+<li><strong>Full slot?</strong> Join the waitlist instead of hitting a dead end.</li></ul>
+<div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn primary" href="reservations.html"><span>Try the booking flow</span></a><a class="btn ghost" href="dashboard.html"><span>Guest dashboard</span></a></div>
+</div></div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">Menu highlights</p><h2>Tonight's <em class="accent">shortlist</em></h2></div><a class="link-arrow" href="menu.html">Search &amp; filter all 18 dishes →</a></div>
+<div class="grid g3" id="featured-dishes"></div></div></section>
+<section class="block"><div class="wrap"><div class="dark reveal">
+<p class="eyebrow" style="color:var(--orange2)">For managers</p>
+<h2 style="margin:.7rem 0;max-width:18ch">See the room the way the host stand does.</h2>
+<p style="max-width:58ch">Covers by day, peak-hour curves and zone occupancy — animated charts built from clearly-labelled demo data, plus the questions a production dashboard would answer from a real booking engine.</p>
+<div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn light" href="insights.html"><span>Open manager insights</span></a><a class="btn ghost" style="color:var(--cream);border-color:var(--line-l)" href="private-dining.html"><span>Private dining &amp; events</span></a></div>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:var(--cream)"><span class="logo-mark">T</span><span>TABLECRAFT<small style="color:#cbb694">Reserve · Dine · Gather</small></span></a>
+<p style="margin-top:1rem;max-width:36ch">A restaurant reservation &amp; table-management platform concept — menu explorer, live demo availability, multi-step booking, waitlist, guest dashboard and manager insights.</p></div>
+<div><h4>Explore</h4><a href="menu.html">Menu explorer</a><a href="availability.html">Table availability</a><a href="reservations.html">Reservations</a><a href="private-dining.html">Private dining</a></div>
+<div><h4>Platform</h4><a href="dashboard.html">Guest dashboard</a><a href="insights.html">Manager insights</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div>
+<div><h4>Honesty note</h4><p style="font-size:.92rem">Portfolio concept by <strong style="color:var(--cream)">Novelle Media</strong>. No real restaurant, testimonials, ratings or results. Demo data persists in localStorage only; production would wire a real booking engine &amp; backend. Stock imagery needs licensed replacements for commercial use.</p></div>
+</div>
+<div class="foot-bottom"><span>© Tablecraft — a Novelle Media portfolio concept.</span><span>Demo prices · Demo availability · localStorage only</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — LearnLoop · Novelle Media portfolio concept</title>
+<meta name="description" content="Contact form demo with validation and a saved-message reference. Messages stay in your browser.">
+<meta property="og:title" content="Contact — LearnLoop (portfolio concept)">
+<meta property="og:description" content="Contact form demo with validation and a saved-message reference. Messages stay in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%236d28d9'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="concept-bar">✦ <strong>Portfolio concept</strong> by Novelle Media — a demo online learning platform. Courses, prices and data are fictional; progress saves only in your browser.</div>
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="LearnLoop home"><span class="logo-mark" aria-hidden="true">↻</span>Learn<em>Loop</em></a>
+      <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="courses.html">Courses</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="journal.html">Journal</a></li><li><a href="dashboard.html">Dashboard</a></li><li><a href="instructor.html">Instructor</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+      <div class="nav-actions">
+        <button class="cart-btn" aria-label="Open basket" aria-expanded="false">🎒<span class="cart-count" style="display:none">0</span></button>
+        <a class="btn btn-primary btn-sm" href="courses.html">Start learning</a>
+        <button class="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+    <nav class="mobile-nav" aria-label="Mobile navigation"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a><a href="instructor.html">Instructor</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="section" style="padding-top:2.4rem"><div class="wrap">
+  <div class="grid grid-2" style="align-items:start">
+    <div>
+      <span class="eyebrow">Contact · demo</span>
+      <h1 style="font-size:clamp(2.2rem,5vw,3.4rem);margin:1rem 0 .8rem">Say hello to the loop</h1>
+      <p class="lede">Questions about courses, plans or teaching on LearnLoop? Send a message — in this concept it is validated and saved in your browser with a reference code, exactly as a production form would confirm receipt.</p>
+      <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80" alt="Learners in a bright seminar room raising hands" style="border-radius:32px;margin-top:2rem;aspect-ratio:16/10;object-fit:cover;width:100%">
+      <p class="demo-note" style="margin-top:1.4rem">Portfolio concept: no message leaves this browser. A production site would deliver to a team inbox or CRM.</p>
+    </div>
+    <div id="contact-wrap">
+      <form class="panel" id="contact-form" novalidate>
+        <h2>Send a message</h2>
+        <div class="form-grid">
+          <div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name"><span class="err" data-err="name"></span></div>
+          <div class="field"><label for="c-email">Email address</label><input id="c-email" type="email" placeholder="you@example.com" autocomplete="email"><span class="err" data-err="email"></span></div>
+          <div class="field full"><label for="c-topic">Topic</label><select id="c-topic">
+            <option value="">Choose a topic…</option><option>Course question</option><option>Plans &amp; pricing</option>
+            <option>Teaching on LearnLoop</option><option>Teams &amp; organisations</option><option>Something else</option></select>
+            <span class="err" data-err="topic"></span></div>
+          <div class="field full"><label for="c-message">Message</label><textarea id="c-message" rows="5" placeholder="How can we help?"></textarea><span class="err" data-err="message"></span></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;margin-top:1.6rem">Send message (demo) <span class="arr">→</span></button>
+      </form>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="foot-logo" href="index.html">Learn<em>Loop</em></a>
+        <p style="margin-top:1rem;max-width:36ch">A playful, premium online learning platform concept — designed and built by Novelle Media to show what a real LMS front-end can feel like.</p>
+        <p style="margin-top:1rem"><span class="demo-tag">Portfolio concept</span></p>
+      </div>
+      <div><h4>Learn</h4><ul>
+        <li><a href="courses.html">Course catalogue</a></li>
+        <li><a href="pricing.html">Pricing &amp; plans</a></li>
+        <li><a href="journal.html">Learning journal</a></li>
+        <li><a href="lesson.html?course=design-foundations">Lesson player demo</a></li>
+      </ul></div>
+      <div><h4>Your loop</h4><ul>
+        <li><a href="dashboard.html">Student dashboard</a></li>
+        <li><a href="quiz.html?course=design-foundations">Course quiz demo</a></li>
+        <li><a href="checkout.html">Demo checkout</a></li>
+        <li><a href="instructor.html">Instructor insights</a></li>
+      </ul></div>
+      <div><h4>Concept notes</h4><ul>
+        <li><a href="contact.html">Contact</a></li>
+        <li>Demo data only — no real courses, payments or certificates.</li>
+        <li>State persists in your browser (localStorage).</li>
+        <li>Stock photos via Unsplash; license before commercial use.</li>
+      </ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 LearnLoop — a Novelle Media portfolio concept. Not a real learning platform.</span>
+      <span>Website design &amp; development · Novelle Media</span>
+    </div>
+  </div>
+</footer>
+<div class="drawer-scrim" aria-hidden="true"></div>
+<aside class="drawer" aria-label="Basket">
+  <div class="drawer-head"><h2 style="font-size:1.4rem">Your basket 🎒</h2><button class="icon-btn" data-close-drawer aria-label="Close basket">✕</button></div>
+  <div class="drawer-body"></div>
+  <div class="drawer-foot"></div>
+</aside>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
