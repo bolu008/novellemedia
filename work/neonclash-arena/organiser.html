@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Organiser dashboard — NEONCLASH ARENA (portfolio concept)</title>
+<meta name="description" content="Enter demo match results and advance bracket winners.">
+<meta property="og:title" content="Organiser dashboard — NEONCLASH ARENA"><meta property="og:description" content="Enter demo match results and advance bracket winners."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="organiser"><a class="skip" href="#main">Skip to content</a>
+<div class="ticker" aria-label="Demo live ticker"><div class="ticker-track"><span><b>DEMO TICKER</b> fictional scores</span><span class="cy">VDR 2–0 BYB · Neon Major QF (demo)</span><span>GLQ vs BYB · Winter Clash <span class="gn">LIVE (demo)</span></span><span class="cy">NWV 2–1 SOL · semi-final slot decided (demo)</span><span>Registration open: Neon Major 2027 · Arena Open Qualifier · Rookie Rumble</span><span class="cy">All teams, prizes &amp; results on this site are invented demo data</span><span><b>DEMO TICKER</b> fictional scores</span><span class="cy">VDR 2–0 BYB · Neon Major QF (demo)</span><span>GLQ vs BYB · Winter Clash <span class="gn">LIVE (demo)</span></span><span class="cy">NWV 2–1 SOL · semi-final slot decided (demo)</span><span>Registration open: Neon Major 2027 · Arena Open Qualifier · Rookie Rumble</span><span class="cy">All teams, prizes &amp; results on this site are invented demo data</span></div></div>
+<header><div class="wrap"><div class="hud">
+<a class="logo" href="index.html" aria-label="NEONCLASH ARENA home"><span class="logo-mark" aria-hidden="true">N</span><span><b>Neon<span>Clash</span></b><small>Arena · demo concept</small></span></a>
+<nav class="main" aria-label="Main navigation"><a href="tournaments.html">Tournaments</a><a href="bracket.html">Bracket</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="rules.html">Rules</a><a href="dashboard.html">Player HQ</a><a href="organiser.html" aria-current="page">Organiser</a><a href="contact.html">Contact</a></nav>
+<a class="btn sm" href="join.html">Enter tournament</a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">☰</button>
+</div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="tournaments.html">Tournaments</a><a href="bracket.html">Bracket</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="rules.html">Rules</a><a href="dashboard.html">Player HQ</a><a href="organiser.html">Organiser</a><a href="contact.html">Contact</a><a href="join.html">Enter a tournament →</a></nav></div></header><main id="main"><div class="page-hero"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Organiser desk</p>
+<p class="eyebrow">Results control room</p><h1 style="margin-top:1rem">Organiser dashboard</h1><p class="lead">Enter or edit demo match scores. Winners advance through the bracket instantly, and results persist in this browser for the bracket viewer and homepage.</p>
+<p style="margin-top:1.1rem"><span class="demo-tag">Portfolio concept · fictional demo data</span></p></div></div>
+<section><div class="wrap">
+<p class="mono" id="orgStatus" role="status" style="color:var(--am);letter-spacing:.1em;margin-bottom:1rem"></p>
+<div class="grid2" style="align-items:start">
+<div class="panel"><p class="eyebrow mg">Enter results</p><div id="orgEditors"></div>
+<button class="btn ghost" id="orgReset" type="button" style="margin-top:1.4rem">Reset to demo seed results</button>
+<p style="color:var(--mut);font-size:.9rem;margin-top:1.1rem">Draws are rejected. Changing an earlier round clears downstream scores whose finalists are no longer decided.</p></div>
+<div><p class="eyebrow">Live bracket preview</p><div id="orgBracket" style="margin-top:1.2rem"></div></div>
+</div>
+<div class="notice" style="margin-top:2.4rem">Demo organiser tools: results are fictional and stored only in localStorage. Production would require authenticated officials, audit logs and verified match-server data.</div>
+</div></section></main><footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">N</span><span><b>Neon<span>Clash</span></b><small>Arena · demo concept</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:38ch">A portfolio concept for an esports tournament platform. Every team, player, prize and result is fictional demo data.</p>
+<p style="margin-top:1rem"><span class="demo-tag">Portfolio concept · not a real league</span></p></div>
+<div><h4>Compete</h4><a href="tournaments.html">Tournaments</a><a href="join.html">Enter a tournament</a><a href="bracket.html">Bracket viewer</a><a href="schedule.html">Match schedule</a></div>
+<div><h4>Arena</h4><a href="teams.html">Demo teams</a><a href="rules.html">Rules &amp; journal</a><a href="dashboard.html">Player HQ</a><a href="organiser.html">Organiser desk</a></div>
+<div><h4>Concept notes</h4><a href="contact.html">Contact the studio</a><p style="color:var(--mut);font-size:.9rem;margin-top:.6rem">Entries &amp; results persist only in your browser (localStorage). A production build would wire accounts, payments and match APIs to a real backend.</p></div>
+</div><div class="foot-base"><span>© 2027 NEONCLASH ARENA — portfolio concept by Novelle Media. Not a real esports league.</span><span>Stock imagery: Unsplash · replace with licensed media for commercial use</span></div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script><script src="assets/ui.js"></script></body></html>

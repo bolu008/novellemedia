@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enter a tournament — NEONCLASH ARENA (portfolio concept)</title>
+<meta name="description" content="Three-step validated demo team entry with live summary and ARENA reference.">
+<meta property="og:title" content="Enter a tournament — NEONCLASH ARENA"><meta property="og:description" content="Three-step validated demo team entry with live summary and ARENA reference."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="join"><a class="skip" href="#main">Skip to content</a>
+<div class="ticker" aria-label="Demo live ticker"><div class="ticker-track"><span><b>DEMO TICKER</b> fictional scores</span><span class="cy">VDR 2–0 BYB · Neon Major QF (demo)</span><span>GLQ vs BYB · Winter Clash <span class="gn">LIVE (demo)</span></span><span class="cy">NWV 2–1 SOL · semi-final slot decided (demo)</span><span>Registration open: Neon Major 2027 · Arena Open Qualifier · Rookie Rumble</span><span class="cy">All teams, prizes &amp; results on this site are invented demo data</span><span><b>DEMO TICKER</b> fictional scores</span><span class="cy">VDR 2–0 BYB · Neon Major QF (demo)</span><span>GLQ vs BYB · Winter Clash <span class="gn">LIVE (demo)</span></span><span class="cy">NWV 2–1 SOL · semi-final slot decided (demo)</span><span>Registration open: Neon Major 2027 · Arena Open Qualifier · Rookie Rumble</span><span class="cy">All teams, prizes &amp; results on this site are invented demo data</span></div></div>
+<header><div class="wrap"><div class="hud">
+<a class="logo" href="index.html" aria-label="NEONCLASH ARENA home"><span class="logo-mark" aria-hidden="true">N</span><span><b>Neon<span>Clash</span></b><small>Arena · demo concept</small></span></a>
+<nav class="main" aria-label="Main navigation"><a href="tournaments.html">Tournaments</a><a href="bracket.html">Bracket</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="rules.html">Rules</a><a href="dashboard.html">Player HQ</a><a href="organiser.html">Organiser</a><a href="contact.html">Contact</a></nav>
+<a class="btn sm" href="join.html">Enter tournament</a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">☰</button>
+</div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="tournaments.html">Tournaments</a><a href="bracket.html">Bracket</a><a href="teams.html">Teams</a><a href="schedule.html">Schedule</a><a href="rules.html">Rules</a><a href="dashboard.html">Player HQ</a><a href="organiser.html">Organiser</a><a href="contact.html">Contact</a><a href="join.html">Enter a tournament →</a></nav></div></header><main id="main"><div class="page-hero"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Enter tournament</p>
+<p class="eyebrow">Three-step demo entry</p><h1 style="margin-top:1rem">Enter your team</h1><p class="lead">Validated multi-step entry with a live summary and confirmation reference. Stored only in this browser — no real registration or payment.</p>
+<p style="margin-top:1.1rem"><span class="demo-tag">Portfolio concept · fictional demo data</span></p></div></div>
+<section><div class="wrap">
+<div class="steps-bar" aria-label="Entry progress"><div id="bar1" class="on">01 · Team details</div><div id="bar2">02 · Roster</div><div id="bar3">03 · Review &amp; confirm</div></div>
+<div class="join-grid"><div>
+<div class="panel" id="joinDone" style="display:none;text-align:center;padding:3rem 2rem">
+<p class="eyebrow" style="justify-content:center">Demo entry confirmed</p>
+<p class="ref-big" id="doneRef" style="margin:1.2rem 0"></p><p id="doneText" style="color:var(--mut);max-width:52ch;margin:0 auto"></p>
+<div style="margin-top:1.8rem;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap"><a class="btn" href="dashboard.html">Open Player HQ</a><a class="btn ghost" href="bracket.html">View bracket</a></div></div>
+
+<form id="step1" class="panel" novalidate><h3 style="font-size:1.6rem;margin-bottom:1.5rem">Team details</h3>
+<div class="field" id="f-tournament"><label for="jTournament">Demo tournament *</label><select id="jTournament"></select><p class="err"></p></div>
+<div class="roster-grid">
+<div class="field" id="f-team"><label for="jTeam">Team name *</label><input id="jTeam" placeholder="e.g. Midnight Owls" autocomplete="organization"><p class="err"></p></div>
+<div class="field" id="f-tag"><label for="jTag">Team tag (2–5 chars) *</label><input id="jTag" placeholder="e.g. MDO" maxlength="5" autocomplete="off"><p class="err"></p></div>
+<div class="field" id="f-region"><label for="jRegion">Region *</label><select id="jRegion"><option value="">Choose region…</option><option>EU West</option><option>NA East</option><option>NA West</option><option>Asia Pacific</option></select><p class="err"></p></div>
+<div class="field" id="f-captain"><label for="jCaptain">Captain name *</label><input id="jCaptain" placeholder="Your name" autocomplete="name"><p class="err"></p></div></div>
+<div class="field" id="f-email"><label for="jEmail">Captain email *</label><input id="jEmail" type="email" placeholder="captain@yourteam.gg" autocomplete="email"><p class="err"></p></div>
+<button class="btn" type="button" id="toStep2">Continue to roster →</button></form>
+
+<form id="step2" class="panel" style="display:none" novalidate><h3 style="font-size:1.6rem;margin-bottom:.6rem">Roster</h3>
+<p style="color:var(--mut);margin-bottom:1.5rem">Add at least 3 unique gamertags (5 for a full starting roster). Demo names are fine.</p>
+<div id="f-roster"><div class="roster-grid"><div class="field"><label for="r1">Player 1 gamertag *</label><input id="r1" class="roster-in" placeholder="e.g. Player1Tag" autocomplete="off"></div><div class="field"><label for="r2">Player 2 gamertag *</label><input id="r2" class="roster-in" placeholder="e.g. Player2Tag" autocomplete="off"></div><div class="field"><label for="r3">Player 3 gamertag *</label><input id="r3" class="roster-in" placeholder="e.g. Player3Tag" autocomplete="off"></div><div class="field"><label for="r4">Player 4 gamertag (optional)</label><input id="r4" class="roster-in" placeholder="e.g. Player4Tag" autocomplete="off"></div><div class="field"><label for="r5">Player 5 gamertag (optional)</label><input id="r5" class="roster-in" placeholder="e.g. Player5Tag" autocomplete="off"></div></div><p class="err"></p></div>
+<div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem"><button class="btn ghost" type="button" id="back1">← Back</button>
+<button class="btn" type="button" id="toStep3">Review entry →</button></div></form>
+
+<form id="step3" class="panel" style="display:none" novalidate><h3 style="font-size:1.6rem;margin-bottom:1.2rem">Review &amp; confirm</h3>
+<div id="reviewBody"></div>
+<div class="field" id="f-agree" style="margin-top:1.2rem"><label style="text-transform:none;letter-spacing:0;font-family:var(--body);font-size:.95rem;color:var(--mut);display:flex;gap:.7rem;align-items:flex-start">
+<input type="checkbox" id="jAgree" style="width:auto;margin-top:.3rem"> I understand this is a fictional demo entry stored only in my browser, and I accept the <a href="rules.html">demo rules</a>.</label><p class="err"></p></div>
+<div style="display:flex;gap:.8rem;flex-wrap:wrap"><button class="btn ghost" type="button" id="back2">← Back</button>
+<button class="btn" type="button" id="confirmJoin">Confirm demo entry</button></div></form>
+</div>
+<aside class="panel summary" aria-label="Live entry summary"><p class="eyebrow">Live summary</p><dl id="sumBody"></dl>
+<div class="notice cy" style="margin-top:1.5rem;font-size:.85rem">Demo only: no fee, no account, no email. Your entry and ARENA reference persist in this browser's localStorage.</div></aside>
+</div></div></section></main><footer><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">N</span><span><b>Neon<span>Clash</span></b><small>Arena · demo concept</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:38ch">A portfolio concept for an esports tournament platform. Every team, player, prize and result is fictional demo data.</p>
+<p style="margin-top:1rem"><span class="demo-tag">Portfolio concept · not a real league</span></p></div>
+<div><h4>Compete</h4><a href="tournaments.html">Tournaments</a><a href="join.html">Enter a tournament</a><a href="bracket.html">Bracket viewer</a><a href="schedule.html">Match schedule</a></div>
+<div><h4>Arena</h4><a href="teams.html">Demo teams</a><a href="rules.html">Rules &amp; journal</a><a href="dashboard.html">Player HQ</a><a href="organiser.html">Organiser desk</a></div>
+<div><h4>Concept notes</h4><a href="contact.html">Contact the studio</a><p style="color:var(--mut);font-size:.9rem;margin-top:.6rem">Entries &amp; results persist only in your browser (localStorage). A production build would wire accounts, payments and match APIs to a real backend.</p></div>
+</div><div class="foot-base"><span>© 2027 NEONCLASH ARENA — portfolio concept by Novelle Media. Not a real esports league.</span><span>Stock imagery: Unsplash · replace with licensed media for commercial use</span></div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script><script src="assets/ui.js"></script></body></html>
