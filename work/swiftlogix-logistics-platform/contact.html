@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — SWIFTLOGIX</title>
+<meta name="description" content="Demo contact form with validation, saved to localStorage only. Novelle Media portfolio concept.">
+<meta property="og:title" content="Contact — SWIFTLOGIX">
+<meta property="og:description" content="Demo contact form with validation, saved to localStorage only. Novelle Media portfolio concept.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&q=80&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-strip"><b>Portfolio concept by Novelle Media</b> · SWIFTLOGIX is a demonstration website — demo data only, bookings save in your browser (localStorage), no real shipments or payments.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="SWIFTLOGIX home"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<nav class="main" aria-label="Primary"><a href="tracking.html">Tracking</a><a href="services.html">Services</a><a href="network.html">Network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a></nav>
+<a class="btn sm" href="book.html">Book shipment</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<div class="drawer" aria-label="Menu"><div class="scrim"></div><div class="panel">
+<p class="eyebrow">Menu</p><a href="index.html">Home</a><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Operations dashboard</a><a href="contact.html">Contact</a>
+<a class="btn" href="book.html" style="justify-content:center;margin-top:1rem">Book shipment</a>
+<p class="small" style="margin-top:1rem">Novelle Media portfolio concept. Demo data; localStorage only.</p>
+</div></div>
+<main id="main">
+
+<section><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Contact</p>
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Talk to <span class="dim">the network.</span></h1>
+<p class="lede">Demo contact form: messages are validated and saved in this browser only — nothing is sent anywhere.</p></div>
+<div class="hero-grid" style="align-items:start">
+<form class="panel" id="contact-form" novalidate style="display:grid;gap:1.2rem">
+<div class="form-grid">
+<label>Your name<input id="c-name" autocomplete="name" placeholder="Full name"><span class="err" id="err-c-name"></span></label>
+<label>Email<input id="c-email" type="email" autocomplete="email" placeholder="you@example.com"><span class="err" id="err-c-email"></span></label>
+</div>
+<label>Topic<select id="c-topic">
+<option>Tracking help</option><option>Quote &amp; pricing</option><option>Booking</option>
+<option>Warehousing</option><option>Partnership</option><option>Other</option></select></label>
+<label>Tracking code (optional)<input id="c-code" class="mono" placeholder="SL-XXXXXXXX" style="text-transform:uppercase"><span class="err" id="err-c-code"></span></label>
+<label>Message<textarea id="c-msg" rows="5" placeholder="How can the demo team help?"></textarea><span class="err" id="err-c-msg"></span></label>
+<button class="btn" type="submit" style="justify-content:center">Save message (demo)</button>
+<div id="c-result" aria-live="polite"></div>
+</form>
+<div style="display:grid;gap:1.2rem">
+<img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80&auto=format&fit=crop" alt="Warehouse worker scanning parcels on a conveyor" loading="lazy" style="border-radius:var(--r);border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;width:100%">
+<div class="panel"><h3 style="margin-bottom:1rem">Demo contact points</h3>
+<dl class="kv">
+<dt>Support</dt><dd>Illustrative only — no live inbox</dd>
+<dt>Hubs</dt><dd>12 demo cities · <a class="arrow-link" href="network.html">Explore network <i>→</i></a></dd>
+<dt>Tracking</dt><dd><a class="arrow-link" href="tracking.html">Track a shipment <i>→</i></a></dd>
+<dt>Concept</dt><dd>Novelle Media portfolio piece</dd>
+</dl></div>
+<div class="panel"><h3 style="margin-bottom:.6rem">Saved messages</h3>
+<p class="small" id="c-saved">None saved in this browser yet.</p></div>
+</div>
+</div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<p class="small" style="margin-top:1rem;max-width:34ch">A logistics &amp; shipment-tracking platform concept: tracking, quoting, booking and an operations dashboard, built as working front-end development.</p>
+<p class="small" style="margin-top:.8rem"><span class="tag accent">Novelle Media portfolio concept</span></p></div>
+<div><h4>Ship</h4><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="pricing.html">Pricing</a></div><div><h4>Company</h4><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div><div><h4>Operations</h4><a href="dashboard.html">Operations dashboard</a><a href="tracking.html">Demo tracking codes</a><a href="quote.html">Demo rate engine</a></div>
+</div>
+<div class="foot-base">
+<span>© <span data-year>2026</span> SWIFTLOGIX — a Novelle Media portfolio concept. Not a real carrier.</span>
+<span>Demo data &amp; demo rates · Bookings/messages persist only in your browser (localStorage) · Imagery: Unsplash</span>
+</div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+
+function savedNote(){var m=SL.readLS(SL.LS_MSG,[]);
+ document.getElementById('c-saved').textContent=m.length
+  ?(m.length+' message(s) saved locally. Latest: “'+m[0].topic+'” — '+m[0].when+'.')
+  :'None saved in this browser yet.';}
+savedNote();
+document.getElementById('contact-form').addEventListener('submit',function(e){
+ e.preventDefault();
+ function chk(id,ok,msg){var el=document.getElementById(id);el.textContent=ok?'':msg;el.classList.toggle('show',!ok);return ok;}
+ var code=document.getElementById('c-code').value.trim();
+ var ok=[chk('err-c-name',SL.validName(document.getElementById('c-name').value),'Enter your name.'),
+  chk('err-c-email',SL.validEmail(document.getElementById('c-email').value),'Enter a valid email.'),
+  chk('err-c-code',!code||SL.isValidCodeFormat(code),'Codes look like SL-XXXXXXXX.'),
+  chk('err-c-msg',document.getElementById('c-msg').value.trim().length>=10,'Tell us a little more (10+ characters).')].every(Boolean);
+ if(!ok){slToast('Please fix the highlighted fields.');return;}
+ var msgs=SL.readLS(SL.LS_MSG,[]);
+ msgs.unshift({name:document.getElementById('c-name').value.trim(),
+  email:document.getElementById('c-email').value.trim(),
+  topic:document.getElementById('c-topic').value,code:SL.normalizeCode(code),
+  message:document.getElementById('c-msg').value.trim(),
+  when:new Date().toLocaleString('en-GB')});
+ SL.writeLS(SL.LS_MSG,msgs);
+ document.getElementById('c-result').innerHTML='<div class="notice ok" role="status"><b>Message saved locally (demo).</b> In production this would route to a support inbox/CRM; here it stays in your browser.</div>';
+ this.reset();savedNote();slToast('Message saved in this browser.');
+});
+
+</script>
+</body>
+</html>

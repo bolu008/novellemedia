@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discover demo events — STAGEPASS (Novelle Media portfolio concept)</title>
+<meta name="description" content="Search and filter demo events by category, city, date and price on the STAGEPASS portfolio concept.">
+<meta property="og:title" content="Discover demo events — STAGEPASS"><meta property="og:description" content="Search and filter demo events by category, city, date and price on the STAGEPASS portfolio concept."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff4d5e'/%3E%3Ctext x='16' y='22' font-size='17' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="events">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept by Novelle Media.</strong> STAGEPASS is a demonstration website — all events, artists, prices and availability are demo data, and anything you save stays in your browser (localStorage). No real tickets are sold.</div>
+<header class="site"><div class="wrap"><div class="nav">
+<a class="logo" href="index.html">Stage<em>pass</em></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="events.html" aria-current="page">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a></nav>
+<a class="btn ghost small" href="tickets.html">My tickets</a>
+<button class="icon-btn" data-open-basket aria-label="Open basket">🛒<span class="basket-count" style="display:none">0</span></button>
+<button class="icon-btn burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><nav class="mobile-nav" aria-label="Mobile"><a href="index.html">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a><a href="tickets.html">My tickets</a><a href="dashboard.html">Organiser dashboard</a><a href="create-event.html">Create event</a></nav></div></header>
+<main id="main">
+<section style="padding-top:clamp(36px,6vw,64px)"><div class="wrap">
+<p class="eyebrow">Discovery · demo listings</p><h1 class="two-tone" style="font-size:clamp(2.2rem,5.5vw,4rem)">Find your <span>night.</span></h1>
+<p class="lead" style="margin:18px 0 34px">Search, filter and sort the demo catalogue. Favourites and any events you create are stored only in this browser.</p>
+<form class="filters" id="filters" onsubmit="return false" aria-label="Event filters">
+<div><label for="f-q">Search</label><input id="f-q" type="search" placeholder="Artist, venue, city…"></div>
+<div><label for="f-cat">Category</label><select id="f-cat"></select></div>
+<div><label for="f-city">City</label><select id="f-city"></select></div>
+<div><label for="f-from">From date</label><input id="f-from" type="date"></div>
+<div><label for="f-to">To date</label><input id="f-to" type="date"></div>
+<div><label for="f-price">Max from-price (£)</label><input id="f-price" type="number" min="0" placeholder="Any"></div>
+<div><label for="f-sort">Sort by</label><select id="f-sort"><option value="date">Date</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="title">Title A–Z</option></select></div>
+<div style="display:flex;align-items:end;gap:10px;padding-bottom:2px"><label style="display:flex;gap:8px;align-items:center;margin:0"><input id="f-favs" type="checkbox" style="width:auto;accent-color:var(--accent)"> Favourites only</label></div>
+<div style="display:flex;align-items:end"><button class="btn ghost small" id="f-reset" type="button">Reset filters</button></div>
+</form>
+<p class="muted" id="events-count" role="status" style="margin-bottom:20px"></p>
+<div class="grid" id="events-grid"></div>
+<div class="empty" id="events-empty" style="display:none"><h3>No demo events match those filters</h3><p style="margin:10px 0 18px">Try widening the date range or clearing the search.</p><button class="btn" onclick="document.getElementById('f-reset').click()">Clear all filters</button></div>
+</div></section></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html">Stage<em>pass</em></a><p class="muted" style="margin-top:14px;max-width:36ch">A bold editorial ticketing concept — discovery, checkout, wallet and organiser tools in one demo.</p></div>
+<div><h3 style="margin-bottom:12px">Discover</h3><a href="events.html">All demo events</a><a href="venues.html">Venues &amp; categories</a><a href="journal.html">Journal</a></div>
+<div><h3 style="margin-bottom:12px">Your night</h3><a href="tickets.html">My tickets wallet</a><a href="checkout.html">Demo checkout</a><a href="events.html">Favourites</a></div>
+<div><h3 style="margin-bottom:12px">Organisers</h3><a href="dashboard.html">Dashboard</a><a href="create-event.html">Create an event</a><a href="sell.html">Fees &amp; selling</a><a href="contact.html">Contact</a></div>
+</div><div class="foot-note"><span>STAGEPASS — a Novelle Media portfolio concept. Demo data only; saved state lives in your browser (localStorage). A production version would connect a real inventory, payment provider and email service.</span><span>Imagery: Unsplash (demo use — license for commercial use).</span></div></div></footer>
+<div class="drawer-overlay"></div>
+<aside class="drawer" aria-label="Basket" aria-hidden="true"><div class="drawer-head"><h3>Your basket</h3><button class="icon-btn" data-close-drawer aria-label="Close basket">×</button></div><div class="drawer-body" id="drawer-body"></div><div class="drawer-foot" id="drawer-foot"></div></aside>
+<script src="assets/core.js"></script><script src="assets/app.js"></script>
+</body></html>

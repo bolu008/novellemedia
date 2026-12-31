@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Event ticketing, poster-first — STAGEPASS (Novelle Media portfolio concept)</title>
+<meta name="description" content="STAGEPASS demo: discover demo events, book demo tickets and manage them in a wallet. A Novelle Media portfolio concept.">
+<meta property="og:title" content="Event ticketing, poster-first — STAGEPASS"><meta property="og:description" content="STAGEPASS demo: discover demo events, book demo tickets and manage them in a wallet. A Novelle Media portfolio concept."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff4d5e'/%3E%3Ctext x='16' y='22' font-size='17' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept by Novelle Media.</strong> STAGEPASS is a demonstration website — all events, artists, prices and availability are demo data, and anything you save stays in your browser (localStorage). No real tickets are sold.</div>
+<header class="site"><div class="wrap"><div class="nav">
+<a class="logo" href="index.html">Stage<em>pass</em></a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a></nav>
+<a class="btn ghost small" href="tickets.html">My tickets</a>
+<button class="icon-btn" data-open-basket aria-label="Open basket">🛒<span class="basket-count" style="display:none">0</span></button>
+<button class="icon-btn burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><nav class="mobile-nav" aria-label="Mobile"><a href="index.html">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a><a href="tickets.html">My tickets</a><a href="dashboard.html">Organiser dashboard</a><a href="create-event.html">Create event</a></nav></div></header>
+<main id="main">
+<div class="hero"><div class="wrap"><div class="hero-grid">
+<div><p class="eyebrow">Demo ticketing platform</p><h1 class="two-tone">Your next<br>night out,<br><span>on one pass.</span></h1>
+<p class="lead" style="margin-top:22px">Gig posters you can actually book from. Browse demo shows, pick a tier, check out in three steps and keep every ticket in one wallet.</p>
+<div class="hero-actions"><a class="btn" href="events.html">Browse demo events →</a><a class="btn ghost" href="sell.html">Sell with us</a></div>
+<p class="small muted" style="margin-top:16px">Portfolio concept — every event, price and ticket here is demo data.</p></div>
+<img class="hero-img" src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1100&q=80&auto=format&fit=crop" alt="Demo hero image of a concert crowd under stage lights">
+</div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track">Music <b>✦</b> Club <b>✦</b> Theatre <b>✦</b> Festival <b>✦</b> Film <b>✦</b> Conference <b>✦</b> Music <b>✦</b> Club <b>✦</b> Theatre <b>✦</b> Festival <b>✦</b> Film <b>✦</b> Conference <b>✦</b> Music <b>✦</b> Club <b>✦</b> Theatre <b>✦</b> Festival <b>✦</b> Film <b>✦</b> Conference <b>✦</b> Music <b>✦</b> Club <b>✦</b> Theatre <b>✦</b> Festival <b>✦</b> Film <b>✦</b> Conference <b>✦</b> </div></div></div>
+<section><div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">Featured demo events</p><h2 class="two-tone">This season, <span>at a glance.</span></h2></div>
+<div class="carousel-btns"><button class="icon-btn" id="car-prev" aria-label="Previous featured events">←</button><button class="icon-btn" id="car-next" aria-label="Next featured events">→</button></div></div>
+<div class="carousel"><div class="carousel-track" id="carousel-track" tabindex="0" aria-label="Featured demo events carousel — use arrow keys, drag, or the buttons"></div></div>
+<p class="small muted" style="margin-top:12px">Drag, use the buttons, or focus the carousel and press ← →. All events and prices are demo.</p></div></section>
+<div class="pin-section"><div class="pin-sticky"><div class="wrap"><p class="eyebrow">Keep scrolling</p><h2 class="two-tone" style="margin-bottom:34px">The poster wall <span>slides past.</span></h2></div><div class="pin-track" id="pin-track"></div></div></div>
+<section><div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">Discovery</p><h2 class="two-tone">Every demo show, <span>one grid.</span></h2></div><a class="btn ghost" href="events.html">Search &amp; filter all →</a></div>
+<div class="grid" id="home-grid"></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="split">
+<div class="reveal"><p class="eyebrow">For organisers</p><h2 class="two-tone">List it. Sell it. <span>See it move.</span></h2><p class="lead" style="margin:18px 0 26px">Create an event in the demo dashboard and it appears in discovery instantly — with animated demo sales charts and your own demo orders folded in.</p><a class="btn" href="dashboard.html">Open organiser dashboard →</a></div>
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1100&q=80&auto=format&fit=crop" alt="Demo image of an event production team at work" style="border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;width:100%">
+</div></div></section></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html">Stage<em>pass</em></a><p class="muted" style="margin-top:14px;max-width:36ch">A bold editorial ticketing concept — discovery, checkout, wallet and organiser tools in one demo.</p></div>
+<div><h3 style="margin-bottom:12px">Discover</h3><a href="events.html">All demo events</a><a href="venues.html">Venues &amp; categories</a><a href="journal.html">Journal</a></div>
+<div><h3 style="margin-bottom:12px">Your night</h3><a href="tickets.html">My tickets wallet</a><a href="checkout.html">Demo checkout</a><a href="events.html">Favourites</a></div>
+<div><h3 style="margin-bottom:12px">Organisers</h3><a href="dashboard.html">Dashboard</a><a href="create-event.html">Create an event</a><a href="sell.html">Fees &amp; selling</a><a href="contact.html">Contact</a></div>
+</div><div class="foot-note"><span>STAGEPASS — a Novelle Media portfolio concept. Demo data only; saved state lives in your browser (localStorage). A production version would connect a real inventory, payment provider and email service.</span><span>Imagery: Unsplash (demo use — license for commercial use).</span></div></div></footer>
+<div class="drawer-overlay"></div>
+<aside class="drawer" aria-label="Basket" aria-hidden="true"><div class="drawer-head"><h3>Your basket</h3><button class="icon-btn" data-close-drawer aria-label="Close basket">×</button></div><div class="drawer-body" id="drawer-body"></div><div class="drawer-foot" id="drawer-foot"></div></aside>
+<script src="assets/core.js"></script><script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operations dashboard — SWIFTLOGIX</title>
+<meta name="description" content="Search, filter, advance, edit and delete shipments with live charts. Demo records labelled; data in localStorage. Novelle Media portfolio concept.">
+<meta property="og:title" content="Operations dashboard — SWIFTLOGIX">
+<meta property="og:description" content="Search, filter, advance, edit and delete shipments with live charts. Demo records labelled; data in localStorage. Novelle Media portfolio concept.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&q=80&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-strip"><b>Portfolio concept by Novelle Media</b> · SWIFTLOGIX is a demonstration website — demo data only, bookings save in your browser (localStorage), no real shipments or payments.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="SWIFTLOGIX home"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<nav class="main" aria-label="Primary"><a href="tracking.html">Tracking</a><a href="services.html">Services</a><a href="network.html">Network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html" aria-current="page">Dashboard</a></nav>
+<a class="btn sm" href="book.html">Book shipment</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<div class="drawer" aria-label="Menu"><div class="scrim"></div><div class="panel">
+<p class="eyebrow">Menu</p><a href="index.html">Home</a><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Operations dashboard</a><a href="contact.html">Contact</a>
+<a class="btn" href="book.html" style="justify-content:center;margin-top:1rem">Book shipment</a>
+<p class="small" style="margin-top:1rem">Novelle Media portfolio concept. Demo data; localStorage only.</p>
+</div></div>
+<main id="main">
+
+<section><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Operations dashboard</p>
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">The control room.</h1>
+<p class="lede">Your bookings plus clearly-labelled demo records. Advance statuses, edit or delete your shipments — everything persists in this browser only.</p></div>
+<div class="dash-grid" id="dash-stats" style="margin-bottom:1.4rem"></div>
+<div class="grid cols-2" style="margin-bottom:2.2rem">
+<div class="card"><div style="display:flex;justify-content:space-between;align-items:center">
+<h3>Shipments by status</h3><span class="tag">Live from list below</span></div>
+<div class="chart-bars" id="chart-status" role="img" aria-label="Bar chart of shipments by status"></div></div>
+<div class="card"><div style="display:flex;justify-content:space-between;align-items:center">
+<h3>Weekly volume</h3><span class="tag accent">Demo series</span></div>
+<div class="chart-bars" id="chart-week" role="img" aria-label="Bar chart of demo weekly shipment volume"></div>
+<p class="small">Illustrative demo volumes; your bookings are counted in the status chart and stats above.</p></div>
+</div>
+<div class="toolbar">
+<input type="search" id="d-search" placeholder="Search code, city, receiver…" aria-label="Search shipments">
+<select id="d-filter" aria-label="Filter by status">
+<option value="all">All statuses</option></select>
+<select id="d-source" aria-label="Filter by source">
+<option value="all">Demo + mine</option><option value="mine">Mine only</option><option value="demo">Demo only</option></select>
+<span class="small mono" id="d-count"></span>
+<span style="margin-left:auto;display:flex;gap:.6rem;flex-wrap:wrap">
+<a class="btn sm" href="book.html">+ Book shipment</a>
+<button class="btn sm danger" id="d-clear" type="button">Clear my data</button></span>
+</div>
+<div id="d-list"></div>
+</div></section>
+<div class="modal" id="edit-modal" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+<div class="scrim"></div><div class="box">
+<p class="eyebrow">Edit shipment</p>
+<h2 id="edit-title" style="font-size:1.5rem;margin:.6rem 0 1.2rem">—</h2>
+<form id="edit-form" style="display:grid;gap:1.1rem" novalidate>
+<div class="form-grid">
+<label>Receiver name<input id="e-receiver"><span class="err" id="err-e-receiver"></span></label>
+<label>Contents<input id="e-contents"><span class="err" id="err-e-contents"></span></label>
+<label>Weight (kg)<input id="e-weight" type="number" min="0.1" step="0.1"><span class="err" id="err-e-weight"></span></label>
+<label>Pieces<input id="e-pieces" type="number" min="1" max="99"><span class="err" id="err-e-pieces"></span></label>
+</div>
+<div style="display:flex;gap:.7rem;justify-content:flex-end">
+<button class="btn ghost" type="button" id="edit-cancel">Cancel</button>
+<button class="btn" type="submit">Save changes</button></div>
+</form></div></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<p class="small" style="margin-top:1rem;max-width:34ch">A logistics &amp; shipment-tracking platform concept: tracking, quoting, booking and an operations dashboard, built as working front-end development.</p>
+<p class="small" style="margin-top:.8rem"><span class="tag accent">Novelle Media portfolio concept</span></p></div>
+<div><h4>Ship</h4><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="pricing.html">Pricing</a></div><div><h4>Company</h4><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div><div><h4>Operations</h4><a href="dashboard.html">Operations dashboard</a><a href="tracking.html">Demo tracking codes</a><a href="quote.html">Demo rate engine</a></div>
+</div>
+<div class="foot-base">
+<span>© <span data-year>2026</span> SWIFTLOGIX — a Novelle Media portfolio concept. Not a real carrier.</span>
+<span>Demo data &amp; demo rates · Bookings/messages persist only in your browser (localStorage) · Imagery: Unsplash</span>
+</div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+
+var filterSel=document.getElementById('d-filter');
+SL.STATUSES.forEach(function(s,i){var o=document.createElement('option');o.value=i;o.textContent=s.name;filterSel.appendChild(o);});
+var editing=null;
+function esc(s){return slEsc(s);}
+function render(){
+ var all=SL.allShipments(),mine=all.filter(function(s){return !s.demo;});
+ var inTransit=all.filter(function(s){return s.status>0&&s.status<4;}).length;
+ var delivered=all.filter(function(s){return s.status===4;}).length;
+ var revenue=mine.reduce(function(a,s){return a+(s.total||0);},0);
+ document.getElementById('dash-stats').innerHTML=
+  '<div><b>'+all.length+'</b><span>Total shipments shown (demo + yours)</span></div>'
+  +'<div><b>'+mine.length+'</b><span>Your bookings in this browser</span></div>'
+  +'<div><b>'+inTransit+'</b><span>Currently in the network</span></div>'
+  +'<div><b>'+delivered+'</b><span>Delivered</span></div>'
+  +'<div><b>'+slMoney(revenue)+'</b><span>Your demo booking value</span></div>';
+ /* status chart derived from data */
+ var counts=SL.STATUSES.map(function(_,i){return all.filter(function(s){return s.status===i;}).length;});
+ var max=Math.max.apply(null,counts.concat([1]));
+ document.getElementById('chart-status').innerHTML=counts.map(function(c,i){
+  return '<div class="bar"><span class="mono" style="color:var(--text);font-size:.8rem">'+c+'</span>'
+   +'<i data-h="'+Math.round(c/max*100)+'"></i><span>'+SL.STATUSES[i].name.split(' ')[0].toUpperCase()+'</span></div>';}).join('');
+ /* demo weekly series */
+ var week=[42,55,48,67,61,78,72],wmax=Math.max.apply(null,week);
+ document.getElementById('chart-week').innerHTML=week.map(function(c,i){
+  return '<div class="bar"><span class="mono" style="color:var(--text);font-size:.8rem">'+c+'</span>'
+   +'<i data-h="'+Math.round(c/wmax*100)+'"></i><span>W'+(i+1)+'</span></div>';}).join('');
+ requestAnimationFrame(function(){document.querySelectorAll('.chart-bars .bar i').forEach(function(el){
+   el.style.height='calc('+el.dataset.h+'% - 34px)';});});
+ /* list */
+ var q=document.getElementById('d-search').value.trim().toLowerCase();
+ var f=filterSel.value,src=document.getElementById('d-source').value;
+ var list=all.filter(function(s){
+   if(f!=='all'&&s.status!==Number(f))return false;
+   if(src==='mine'&&s.demo)return false;
+   if(src==='demo'&&!s.demo)return false;
+   if(!q)return true;
+   var hay=(s.code+' '+SL.cityById(s.origin).name+' '+SL.cityById(s.destination).name+' '+(s.receiver||'')+' '+(s.contents||'')).toLowerCase();
+   return hay.indexOf(q)>-1;});
+ document.getElementById('d-count').textContent=list.length+' SHOWN';
+ var box=document.getElementById('d-list');
+ if(!list.length){box.innerHTML='<div class="empty"><span class="tag accent">Nothing here</span>'
+   +'<p>No shipments match. '+(mine.length?'Try clearing the search or filter.':'Book your first demo shipment and it will appear here.')
+   +'</p><a class="btn sm" href="book.html">Book a shipment</a></div>';return;}
+ box.innerHTML='<div class="rows">'+list.map(function(s){
+  var o=SL.cityById(s.origin),d=SL.cityById(s.destination);
+  return '<div class="row"><div><a class="code" href="shipment.html?code='+s.code+'">'+s.code+'</a>'
+   +'<div class="small">'+(s.demo?'<span class="tag">Demo</span>':'<span class="tag accent">Yours</span>')
+   +' '+SL.SERVICES[s.service].name+' · '+s.weightKg+' kg</div></div>'
+   +'<div class="hide-m"><b>'+o.name+' → '+d.name+'</b><div class="small">'+esc(s.receiver||'')+' · '+esc(s.contents||'')+'</div></div>'
+   +'<div><span class="tag '+(s.status===4?'ok':'accent')+'">'+SL.STATUSES[s.status].name+'</span>'
+   +'<div class="progress" style="margin-top:.5rem;max-width:150px"><i style="width:'+SL.statusProgress(s.status)+'%"></i></div></div>'
+   +'<div style="display:flex;gap:.4rem;flex-wrap:wrap;justify-content:flex-end">'
+   +'<button class="btn sm ghost" data-act="back" data-code="'+s.code+'" '+(s.status===0?'disabled':'')+' aria-label="Move '+s.code+' back a status">←</button>'
+   +'<button class="btn sm ghost" data-act="fwd" data-code="'+s.code+'" '+(s.status===4?'disabled':'')+' aria-label="Advance '+s.code+' status">→</button>'
+   +(s.demo?'':'<button class="btn sm ghost" data-act="edit" data-code="'+s.code+'">Edit</button>'
+             +'<button class="btn sm danger" data-act="del" data-code="'+s.code+'">Delete</button>')
+   +'</div></div>';}).join('')+'</div>'
+  +'<p class="small" style="margin-top:.9rem">Demo records can be advanced to preview the workflow but not edited or deleted. Your bookings support full CRUD.</p>';
+}
+function setStatus(s,next){
+ if(s.demo){var over=SL.demoOverrides();over[s.code]=next;SL.writeLS(SL.LS_DEMO,over);}
+ else{var list=SL.userShipments();list.forEach(function(x){if(x.code===s.code)x.status=next;});SL.saveUserShipments(list);}
+ render();slToast(s.code+' → '+SL.STATUSES[next].name);
+}
+document.getElementById('d-list').addEventListener('click',function(e){
+ var b=e.target.closest('[data-act]');if(!b)return;
+ var s=SL.findShipment(b.dataset.code);if(!s)return;
+ if(b.dataset.act==='fwd')setStatus(s,SL.advanceStatus(s.status));
+ if(b.dataset.act==='back')setStatus(s,SL.regressStatus(s.status));
+ if(b.dataset.act==='del'){
+   SL.saveUserShipments(SL.userShipments().filter(function(x){return x.code!==s.code;}));
+   render();slToast('Deleted '+s.code+'.');}
+ if(b.dataset.act==='edit'){editing=s.code;
+   document.getElementById('edit-title').textContent=s.code;
+   document.getElementById('e-receiver').value=s.receiver||'';
+   document.getElementById('e-contents').value=s.contents||'';
+   document.getElementById('e-weight').value=s.weightKg;
+   document.getElementById('e-pieces').value=s.pieces;
+   openModal();}
+});
+var modal=document.getElementById('edit-modal');
+function openModal(){modal.classList.add('open');document.getElementById('e-receiver').focus();}
+function closeModal(){modal.classList.remove('open');editing=null;}
+document.getElementById('edit-cancel').addEventListener('click',closeModal);
+modal.querySelector('.scrim').addEventListener('click',closeModal);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+document.getElementById('edit-form').addEventListener('submit',function(e){
+ e.preventDefault();if(!editing)return;
+ function chk(id,ok,msg){var el=document.getElementById(id);el.textContent=ok?'':msg;el.classList.toggle('show',!ok);return ok;}
+ var ok=[chk('err-e-receiver',SL.validName(document.getElementById('e-receiver').value),'Enter the receiver name.'),
+  chk('err-e-contents',document.getElementById('e-contents').value.trim().length>=3,'Describe the contents.'),
+  chk('err-e-weight',Number(document.getElementById('e-weight').value)>0,'Weight must be above 0.'),
+  chk('err-e-pieces',Number(document.getElementById('e-pieces').value)>=1,'At least 1 piece.')].every(Boolean);
+ if(!ok)return;
+ var list=SL.userShipments();
+ list.forEach(function(x){if(x.code===editing){
+   x.receiver=document.getElementById('e-receiver').value.trim();
+   x.contents=document.getElementById('e-contents').value.trim();
+   x.weightKg=Number(document.getElementById('e-weight').value);
+   x.pieces=Number(document.getElementById('e-pieces').value);}});
+ SL.saveUserShipments(list);closeModal();render();slToast('Shipment updated.');
+});
+['d-search','d-filter','d-source'].forEach(function(id){
+ document.getElementById(id).addEventListener('input',render);});
+document.getElementById('d-clear').addEventListener('click',function(){
+ var mine=SL.userShipments().length;
+ SL.saveUserShipments([]);SL.writeLS(SL.LS_DEMO,{});
+ render();slToast(mine?('Cleared '+mine+' booking(s) and demo status changes.'):'Demo status changes reset.');
+});
+render();
+
+</script>
+</body>
+</html>

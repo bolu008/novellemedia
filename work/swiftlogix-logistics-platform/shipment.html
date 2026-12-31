@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipment detail — SWIFTLOGIX</title>
+<meta name="description" content="Full detail for a demo or locally-booked Swiftlogix shipment: journey timeline, facts and status workflow. Novelle Media portfolio concept.">
+<meta property="og:title" content="Shipment detail — SWIFTLOGIX">
+<meta property="og:description" content="Full detail for a demo or locally-booked Swiftlogix shipment: journey timeline, facts and status workflow. Novelle Media portfolio concept.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&q=80&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-strip"><b>Portfolio concept by Novelle Media</b> · SWIFTLOGIX is a demonstration website — demo data only, bookings save in your browser (localStorage), no real shipments or payments.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="SWIFTLOGIX home"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<nav class="main" aria-label="Primary"><a href="tracking.html" aria-current="page">Tracking</a><a href="services.html">Services</a><a href="network.html">Network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a></nav>
+<a class="btn sm" href="book.html">Book shipment</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<div class="drawer" aria-label="Menu"><div class="scrim"></div><div class="panel">
+<p class="eyebrow">Menu</p><a href="index.html">Home</a><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Operations dashboard</a><a href="contact.html">Contact</a>
+<a class="btn" href="book.html" style="justify-content:center;margin-top:1rem">Book shipment</a>
+<p class="small" style="margin-top:1rem">Novelle Media portfolio concept. Demo data; localStorage only.</p>
+</div></div>
+<main id="main">
+
+<section><div class="wrap" id="detail" aria-live="polite">
+<div class="empty"><span class="tag accent">Loading</span><p>Reading shipment…</p></div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<p class="small" style="margin-top:1rem;max-width:34ch">A logistics &amp; shipment-tracking platform concept: tracking, quoting, booking and an operations dashboard, built as working front-end development.</p>
+<p class="small" style="margin-top:.8rem"><span class="tag accent">Novelle Media portfolio concept</span></p></div>
+<div><h4>Ship</h4><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="pricing.html">Pricing</a></div><div><h4>Company</h4><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div><div><h4>Operations</h4><a href="dashboard.html">Operations dashboard</a><a href="tracking.html">Demo tracking codes</a><a href="quote.html">Demo rate engine</a></div>
+</div>
+<div class="foot-base">
+<span>© <span data-year>2026</span> SWIFTLOGIX — a Novelle Media portfolio concept. Not a real carrier.</span>
+<span>Demo data &amp; demo rates · Bookings/messages persist only in your browser (localStorage) · Imagery: Unsplash</span>
+</div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+
+var code=new URLSearchParams(location.search).get('code')||'';
+var box=document.getElementById('detail');
+function render(){
+ var s=SL.findShipment(code);
+ if(!s){box.innerHTML='<div class="sec-head"><p class="eyebrow">Shipment detail</p><h1 style="font-size:2.2rem">Shipment not found.</h1>'
+  +'<p class="lede">No demo record or local booking matches “'+slEsc(code||'(no code given)')+'” in this browser.</p></div>'
+  +'<p><a class="btn" href="tracking.html">Go to tracking</a> <a class="btn ghost" href="book.html">Book a shipment</a></p>';return;}
+ var o=SL.cityById(s.origin),d=SL.cityById(s.destination);
+ document.title=s.code+' — SWIFTLOGIX';
+ var steps=SL.STATUSES.map(function(st,i){
+  var cls=i<s.status?'done':(i===s.status?(s.status===4?'done':'current'):'');
+  return '<div class="tl-step '+cls+'"><span class="tl-dot">'+(i<s.status||s.status===4&&i===4?'✓':(i+1))+'</span>'
+   +'<div><h4>'+st.name+'</h4><p>'+st.note+'</p></div><time>'+(i<=s.status?(s.demo?'Demo scan':'Recorded'):'Pending')+'</time></div>';}).join('');
+ box.innerHTML='<p class="eyebrow">Shipment detail '+(s.demo?'· demo record':'· your booking')+'</p>'
+ +'<div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:end;margin:1rem 0 2rem">'
+ +'<div><p class="mono" style="color:var(--accent)">'+s.code+'</p><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">'+o.name+' <span class="dim">→</span> '+d.name+'</h1></div>'
+ +'<span class="tag '+(s.status===4?'ok':'accent')+'">'+SL.STATUSES[s.status].name+'</span></div>'
+ +'<div class="hero-grid" style="align-items:start">'
+ +'<div class="panel"><h3 style="margin-bottom:.6rem">Journey</h3>'
+ +'<div class="progress"><i style="width:'+SL.statusProgress(s.status)+'%"></i></div>'
+ +'<p class="small mono" style="margin-top:.5rem">ROUTE PROGRESS '+SL.statusProgress(s.status)+'% · '+SL.haversineKm(o,d).toLocaleString()+' KM (DEMO LANE)</p>'
+ +'<div class="timeline">'+steps+'</div></div>'
+ +'<div style="display:grid;gap:1.2rem"><div class="panel"><h3 style="margin-bottom:1rem">Shipment facts</h3><dl class="kv">'
+ +'<dt>Service</dt><dd>'+SL.SERVICES[s.service].name+'</dd>'
+ +'<dt>Weight</dt><dd>'+s.weightKg+' kg · '+s.pieces+' piece(s)</dd>'
+ +'<dt>Contents</dt><dd>'+slEsc(s.contents||'General goods')+'</dd>'
+ +'<dt>Sender</dt><dd>'+slEsc(s.sender||'—')+'</dd>'
+ +'<dt>Receiver</dt><dd>'+slEsc(s.receiver||'—')+'</dd>'
+ +'<dt>ETA</dt><dd>'+slEsc(s.eta||'To be confirmed')+'</dd>'
+ +'<dt>Created</dt><dd>'+slEsc(s.created||'—')+'</dd>'
+ +(s.total?'<dt>Demo total</dt><dd>'+slMoney(s.total)+' (demo estimate)</dd>':'')
+ +'</dl></div>'
+ +'<div class="panel"><h3 style="margin-bottom:.6rem">Manage</h3>'
+ +'<p class="small" style="margin-bottom:1rem">'+(s.demo
+    ?'Demo record: you can advance its status to preview the workflow; the change is stored in your browser only.'
+    :'Your booking: advance the status to simulate scans, or manage it in the dashboard.')+'</p>'
+ +'<div style="display:flex;gap:.6rem;flex-wrap:wrap">'
+ +'<button class="btn sm ghost" id="back" '+(s.status===0?'disabled':'')+'>← Previous status</button>'
+ +'<button class="btn sm" id="fwd" '+(s.status===4?'disabled':'')+'>Advance status →</button>'
+ +'<a class="btn sm ghost" href="dashboard.html">Dashboard</a></div></div>'
+ +'<p class="small">Novelle Media portfolio concept. '+(s.demo?'This is illustrative demo data.':'Stored only in this browser (localStorage).')+'</p>'
+ +'</div></div>';
+ function setStatus(next){
+   if(s.demo){var over=SL.demoOverrides();over[s.code]=next;SL.writeLS(SL.LS_DEMO,over);}
+   else{var list=SL.userShipments();list.forEach(function(x){if(x.code===s.code)x.status=next;});SL.saveUserShipments(list);}
+   render();slToast(s.code+' is now “'+SL.STATUSES[next].name+'”.');
+ }
+ var f=document.getElementById('fwd'),b=document.getElementById('back');
+ if(f)f.addEventListener('click',function(){setStatus(SL.advanceStatus(s.status));});
+ if(b)b.addEventListener('click',function(){setStatus(SL.regressStatus(s.status));});
+}
+render();
+
+</script>
+</body>
+</html>

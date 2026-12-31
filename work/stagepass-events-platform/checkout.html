@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo checkout — STAGEPASS (Novelle Media portfolio concept)</title>
+<meta name="description" content="Multi-step demo checkout with live summary, promo code and confirmation references on STAGEPASS.">
+<meta property="og:title" content="Demo checkout — STAGEPASS"><meta property="og:description" content="Multi-step demo checkout with live summary, promo code and confirmation references on STAGEPASS."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff4d5e'/%3E%3Ctext x='16' y='22' font-size='17' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="checkout">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept by Novelle Media.</strong> STAGEPASS is a demonstration website — all events, artists, prices and availability are demo data, and anything you save stays in your browser (localStorage). No real tickets are sold.</div>
+<header class="site"><div class="wrap"><div class="nav">
+<a class="logo" href="index.html">Stage<em>pass</em></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a></nav>
+<a class="btn ghost small" href="tickets.html">My tickets</a>
+<button class="icon-btn" data-open-basket aria-label="Open basket">🛒<span class="basket-count" style="display:none">0</span></button>
+<button class="icon-btn burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><nav class="mobile-nav" aria-label="Mobile"><a href="index.html">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a><a href="tickets.html">My tickets</a><a href="dashboard.html">Organiser dashboard</a><a href="create-event.html">Create event</a></nav></div></header>
+<main id="main">
+<section style="padding-top:clamp(36px,6vw,64px)"><div class="wrap">
+<p class="eyebrow">Demo checkout — no payment is taken</p><h1 class="two-tone" style="font-size:clamp(2.2rem,5.5vw,4rem)">Almost <span>there.</span></h1>
+<div id="checkout-flow" style="margin-top:36px">
+<div class="steps" aria-label="Checkout progress"><span class="active">1 · Basket &amp; promo</span><span>2 · Your details</span><span>3 · Review &amp; confirm</span></div>
+<div class="split"><div>
+<div id="step-1"><h2 style="margin-bottom:18px">Your basket</h2>
+<div class="field" style="max-width:420px"><label for="promo">Demo promo code</label><div style="display:flex;gap:10px"><input id="promo" placeholder="Try STAGE10"><button class="btn ghost" id="promo-apply" type="button">Apply</button></div><p class="small muted" id="promo-msg" role="status" style="margin-top:8px"></p></div>
+<button class="btn" id="to-step-2">Continue to your details →</button></div>
+<div id="step-2" style="display:none"><h2 style="margin-bottom:18px">Buyer details</h2>
+<div class="field"><label for="b-name">Full name</label><input id="b-name" autocomplete="name" placeholder="Alex Rivera"><p class="error" id="err-name"></p></div>
+<div class="field"><label for="b-email">Email</label><input id="b-email" type="email" autocomplete="email" placeholder="alex@example.com"><p class="error" id="err-email"></p></div>
+<div class="field"><label for="b-phone">Phone</label><input id="b-phone" type="tel" autocomplete="tel" placeholder="+44 7000 000000"><p class="error" id="err-phone"></p></div>
+<div class="field"><label style="display:flex;gap:10px;align-items:start;font-weight:400"><input id="b-ack" type="checkbox" style="width:auto;margin-top:4px;accent-color:var(--accent)"><span>I understand this is a <strong>demo checkout</strong> for a Novelle Media portfolio concept — no payment is taken and no real tickets are issued.</span></label><p class="error" id="err-ack"></p></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn ghost" id="back-1">← Back</button><button class="btn" id="to-step-3">Review order →</button></div></div>
+<div id="step-3" style="display:none"><h2 style="margin-bottom:18px">Review &amp; confirm</h2>
+<div class="panel" style="margin-bottom:20px"><p class="small muted" style="margin-bottom:6px">Buyer</p><p id="review-buyer"></p></div>
+<div id="review-summary" style="margin-bottom:24px"></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn ghost" id="back-2">← Back</button><button class="btn" id="place-order">Confirm demo order →</button></div></div>
+</div>
+<aside class="panel" aria-label="Order summary"><h3 style="margin-bottom:8px">Order summary</h3><p class="small muted" style="margin-bottom:10px">Live demo totals — fees and tax included before you confirm.</p><div id="summary"></div></aside>
+</div></div>
+<div id="confirmation" style="display:none;margin-top:40px">
+<p class="eyebrow">Demo order confirmed</p><h2 class="two-tone">You're on the list. <span>(Demo list.)</span></h2>
+<div class="rows" style="max-width:560px;margin:26px 0"><div><span class="muted">Order reference</span><strong id="conf-ref"></strong></div><div><span class="muted">Total</span><strong id="conf-total"></strong></div></div>
+<div id="conf-tickets"></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px"><a class="btn" href="tickets.html">Open my tickets wallet →</a><a class="btn ghost" href="events.html">Browse more demo events</a></div>
+</div>
+</div></section></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html">Stage<em>pass</em></a><p class="muted" style="margin-top:14px;max-width:36ch">A bold editorial ticketing concept — discovery, checkout, wallet and organiser tools in one demo.</p></div>
+<div><h3 style="margin-bottom:12px">Discover</h3><a href="events.html">All demo events</a><a href="venues.html">Venues &amp; categories</a><a href="journal.html">Journal</a></div>
+<div><h3 style="margin-bottom:12px">Your night</h3><a href="tickets.html">My tickets wallet</a><a href="checkout.html">Demo checkout</a><a href="events.html">Favourites</a></div>
+<div><h3 style="margin-bottom:12px">Organisers</h3><a href="dashboard.html">Dashboard</a><a href="create-event.html">Create an event</a><a href="sell.html">Fees &amp; selling</a><a href="contact.html">Contact</a></div>
+</div><div class="foot-note"><span>STAGEPASS — a Novelle Media portfolio concept. Demo data only; saved state lives in your browser (localStorage). A production version would connect a real inventory, payment provider and email service.</span><span>Imagery: Unsplash (demo use — license for commercial use).</span></div></div></footer>
+<div class="drawer-overlay"></div>
+<aside class="drawer" aria-label="Basket" aria-hidden="true"><div class="drawer-head"><h3>Your basket</h3><button class="icon-btn" data-close-drawer aria-label="Close basket">×</button></div><div class="drawer-body" id="drawer-body"></div><div class="drawer-foot" id="drawer-foot"></div></aside>
+<script src="assets/core.js"></script><script src="assets/app.js"></script>
+</body></html>

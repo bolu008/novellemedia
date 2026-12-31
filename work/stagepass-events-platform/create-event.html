@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create or edit a demo event — STAGEPASS (Novelle Media portfolio concept)</title>
+<meta name="description" content="Create or edit a demo event that appears in STAGEPASS discovery, stored in your browser.">
+<meta property="og:title" content="Create or edit a demo event — STAGEPASS"><meta property="og:description" content="Create or edit a demo event that appears in STAGEPASS discovery, stored in your browser."><meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff4d5e'/%3E%3Ctext x='16' y='22' font-size='17' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="create">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar"><strong>Portfolio concept by Novelle Media.</strong> STAGEPASS is a demonstration website — all events, artists, prices and availability are demo data, and anything you save stays in your browser (localStorage). No real tickets are sold.</div>
+<header class="site"><div class="wrap"><div class="nav">
+<a class="logo" href="index.html">Stage<em>pass</em></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a></nav>
+<a class="btn ghost small" href="tickets.html">My tickets</a>
+<button class="icon-btn" data-open-basket aria-label="Open basket">🛒<span class="basket-count" style="display:none">0</span></button>
+<button class="icon-btn burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div><nav class="mobile-nav" aria-label="Mobile"><a href="index.html">Home</a><a href="events.html">Events</a><a href="venues.html">Venues</a><a href="journal.html">Journal</a><a href="sell.html">Sell with us</a><a href="contact.html">Contact</a><a href="tickets.html">My tickets</a><a href="dashboard.html">Organiser dashboard</a><a href="create-event.html">Create event</a></nav></div></header>
+<main id="main">
+<section style="padding-top:clamp(36px,6vw,64px)"><div class="wrap">
+<p class="eyebrow">Organiser · stored locally</p><h1 class="two-tone" id="create-title" style="font-size:clamp(2.2rem,5.5vw,4rem)">Create an event.</h1>
+<p class="lead" style="margin:18px 0 36px">Your event is saved in this browser and appears in discovery and on its own detail page straight away. Balcony and VIP demo tiers are derived from your General price.</p>
+<form id="create-form" novalidate style="max-width:760px">
+<div class="field"><label for="c-title">Event title</label><input id="c-title" placeholder="e.g. Rooftop Cinema Club"><p class="error" id="err-c-title"></p></div>
+<div class="field"><label for="c-artist">Artist / host</label><input id="c-artist" placeholder="e.g. The Night Owls (demo)"><p class="error" id="err-c-artist"></p></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+<div class="field"><label for="c-category">Category</label><select id="c-category"><option>Music</option><option>Club</option><option>Theatre</option><option>Festival</option><option>Film</option><option>Conference</option></select></div>
+<div class="field"><label for="c-city">City</label><input id="c-city" placeholder="London"><p class="error" id="err-c-city"></p></div>
+<div class="field"><label for="c-venue">Venue</label><input id="c-venue" placeholder="Demo venue name"><p class="error" id="err-c-venue"></p></div>
+<div class="field"><label for="c-date">Date</label><input id="c-date" type="date"><p class="error" id="err-c-date"></p></div>
+<div class="field"><label for="c-time">Start time</label><input id="c-time" type="time" value="19:30"></div>
+<div class="field"><label for="c-price">General price (£, demo)</label><input id="c-price" type="number" min="1" step="0.5" placeholder="30"><p class="error" id="err-c-price"></p></div>
+<div class="field"><label for="c-capacity">General capacity</label><input id="c-capacity" type="number" min="1" placeholder="200"><p class="error" id="err-c-capacity"></p></div>
+</div>
+<div class="field"><label for="c-blurb">About the event</label><textarea id="c-blurb" rows="4" placeholder="One or two sentences that sell the night (demo copy)."></textarea></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn" type="submit">Save event →</button><a class="btn ghost" href="dashboard.html">Back to dashboard</a></div>
+</form></div></section></main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html">Stage<em>pass</em></a><p class="muted" style="margin-top:14px;max-width:36ch">A bold editorial ticketing concept — discovery, checkout, wallet and organiser tools in one demo.</p></div>
+<div><h3 style="margin-bottom:12px">Discover</h3><a href="events.html">All demo events</a><a href="venues.html">Venues &amp; categories</a><a href="journal.html">Journal</a></div>
+<div><h3 style="margin-bottom:12px">Your night</h3><a href="tickets.html">My tickets wallet</a><a href="checkout.html">Demo checkout</a><a href="events.html">Favourites</a></div>
+<div><h3 style="margin-bottom:12px">Organisers</h3><a href="dashboard.html">Dashboard</a><a href="create-event.html">Create an event</a><a href="sell.html">Fees &amp; selling</a><a href="contact.html">Contact</a></div>
+</div><div class="foot-note"><span>STAGEPASS — a Novelle Media portfolio concept. Demo data only; saved state lives in your browser (localStorage). A production version would connect a real inventory, payment provider and email service.</span><span>Imagery: Unsplash (demo use — license for commercial use).</span></div></div></footer>
+<div class="drawer-overlay"></div>
+<aside class="drawer" aria-label="Basket" aria-hidden="true"><div class="drawer-head"><h3>Your basket</h3><button class="icon-btn" data-close-drawer aria-label="Close basket">×</button></div><div class="drawer-body" id="drawer-body"></div><div class="drawer-foot" id="drawer-foot"></div></aside>
+<script src="assets/core.js"></script><script src="assets/app.js"></script>
+</body></html>

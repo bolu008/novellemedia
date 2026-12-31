@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a shipment — SWIFTLOGIX</title>
+<meta name="description" content="Four-step demo booking with validation, live summary and a generated tracking code saved to localStorage. Novelle Media portfolio concept.">
+<meta property="og:title" content="Book a shipment — SWIFTLOGIX">
+<meta property="og:description" content="Four-step demo booking with validation, live summary and a generated tracking code saved to localStorage. Novelle Media portfolio concept.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&q=80&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-strip"><b>Portfolio concept by Novelle Media</b> · SWIFTLOGIX is a demonstration website — demo data only, bookings save in your browser (localStorage), no real shipments or payments.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="SWIFTLOGIX home"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<nav class="main" aria-label="Primary"><a href="tracking.html">Tracking</a><a href="services.html">Services</a><a href="network.html">Network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a></nav>
+<a class="btn sm" href="book.html">Book shipment</a>
+<button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
+<div class="drawer" aria-label="Menu"><div class="scrim"></div><div class="panel">
+<p class="eyebrow">Menu</p><a href="index.html">Home</a><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="pricing.html">Pricing</a><a href="journal.html">Journal</a><a href="dashboard.html">Operations dashboard</a><a href="contact.html">Contact</a>
+<a class="btn" href="book.html" style="justify-content:center;margin-top:1rem">Book shipment</a>
+<p class="small" style="margin-top:1rem">Novelle Media portfolio concept. Demo data; localStorage only.</p>
+</div></div>
+<main id="main">
+
+<section><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Book a shipment</p>
+<h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Four steps to <span class="dim">a tracking code.</span></h1>
+<p class="lede">Demo booking: nothing is shipped and nothing is charged. Your shipment is saved in this browser and becomes trackable immediately.</p></div>
+<div class="steps-bar" id="steps-bar" aria-label="Booking progress">
+<div data-step="1" class="on">1 · Route</div><div data-step="2">2 · Parcel</div>
+<div data-step="3">3 · Parties</div><div data-step="4">4 · Service</div></div>
+<div class="hero-grid" style="align-items:start">
+<form class="panel" id="book-form" novalidate>
+<div class="bstep" data-step="1" style="display:grid;gap:1.2rem">
+<h2 style="font-size:1.4rem">Route</h2>
+<div class="form-grid">
+<label>Origin (demo network)<select id="b-origin"></select></label>
+<label>Destination (demo network)<select id="b-dest"></select></label>
+</div>
+<p class="err" id="err-route"></p>
+<p class="small mono" id="route-meta"></p>
+</div>
+<div class="bstep" data-step="2" hidden style="display:grid;gap:1.2rem">
+<h2 style="font-size:1.4rem">Parcel details</h2>
+<div class="form-grid">
+<label>Weight (kg)<input id="b-weight" type="number" min="0.1" step="0.1" value="5"><span class="err" id="err-weight"></span></label>
+<label>Pieces<input id="b-pieces" type="number" min="1" max="99" value="1"><span class="err" id="err-pieces"></span></label>
+<label>Length (cm)<input id="b-l" type="number" min="1" value="40"></label>
+<label>Width (cm)<input id="b-w" type="number" min="1" value="30"></label>
+<label>Height (cm)<input id="b-h" type="number" min="1" value="30"></label>
+</div>
+<label>Contents description<input id="b-contents" placeholder="e.g. Cotton garments" maxlength="80"><span class="err" id="err-contents"></span></label>
+</div>
+<div class="bstep" data-step="3" hidden style="display:grid;gap:1.2rem">
+<h2 style="font-size:1.4rem">Sender &amp; receiver</h2>
+<div class="form-grid">
+<label>Sender name<input id="b-sender" autocomplete="name" placeholder="Your name"><span class="err" id="err-sender"></span></label>
+<label>Sender email<input id="b-semail" type="email" autocomplete="email" placeholder="you@example.com"><span class="err" id="err-semail"></span></label>
+<label>Receiver name<input id="b-receiver" placeholder="Receiver name"><span class="err" id="err-receiver"></span></label>
+<label>Receiver phone<input id="b-rphone" type="tel" placeholder="+234 …"><span class="err" id="err-rphone"></span></label>
+</div>
+<label>Receiver address<textarea id="b-address" rows="2" placeholder="Street, city, postcode"></textarea><span class="err" id="err-address"></span></label>
+</div>
+<div class="bstep" data-step="4" hidden style="display:grid;gap:1.2rem">
+<h2 style="font-size:1.4rem">Service &amp; cover</h2>
+<div class="seg" role="group" aria-label="Service level" id="b-service">
+<button type="button" data-svc="standard" aria-pressed="false">Standard</button>
+<button type="button" data-svc="express" aria-pressed="true">Express</button>
+<button type="button" data-svc="priority" aria-pressed="false">Priority</button></div>
+<label class="switch"><input type="checkbox" id="b-ins"> Add cargo insurance (demo)</label>
+<label id="b-declared-wrap" hidden>Declared value (USD)<input id="b-declared" type="number" min="0" value="500"></label>
+<div class="notice">Demo checkout: confirming creates a local record and tracking code only. No payment is taken and no carrier is notified.</div>
+</div>
+<div id="confirm" hidden></div>
+<div style="display:flex;gap:.7rem;margin-top:1.6rem" id="book-nav">
+<button class="btn ghost" type="button" id="b-back" hidden>← Back</button>
+<button class="btn" type="button" id="b-next" style="margin-left:auto">Continue →</button>
+</div>
+</form>
+<aside class="panel" aria-live="polite">
+<p class="eyebrow">Live summary</p>
+<div id="b-summary" style="margin-top:1.1rem"></div>
+</aside>
+</div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="mark">S</span>SWIFT<span>LOGIX</span></a>
+<p class="small" style="margin-top:1rem;max-width:34ch">A logistics &amp; shipment-tracking platform concept: tracking, quoting, booking and an operations dashboard, built as working front-end development.</p>
+<p class="small" style="margin-top:.8rem"><span class="tag accent">Novelle Media portfolio concept</span></p></div>
+<div><h4>Ship</h4><a href="tracking.html">Track a shipment</a><a href="quote.html">Quote calculator</a><a href="book.html">Book a shipment</a><a href="pricing.html">Pricing</a></div><div><h4>Company</h4><a href="services.html">Services</a><a href="network.html">Warehouses & network</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div><div><h4>Operations</h4><a href="dashboard.html">Operations dashboard</a><a href="tracking.html">Demo tracking codes</a><a href="quote.html">Demo rate engine</a></div>
+</div>
+<div class="foot-base">
+<span>© <span data-year>2026</span> SWIFTLOGIX — a Novelle Media portfolio concept. Not a real carrier.</span>
+<span>Demo data &amp; demo rates · Bookings/messages persist only in your browser (localStorage) · Imagery: Unsplash</span>
+</div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+
+var svc='express',step=1;
+var params=new URLSearchParams(location.search);
+function opts(sel,val){sel.innerHTML=SL.CITIES.map(function(c){
+ return '<option value="'+c.id+'"'+(c.id===val?' selected':'')+'>'+c.name+', '+c.country+'</option>';}).join('');}
+opts(document.getElementById('b-origin'),params.get('origin')||'lagos');
+opts(document.getElementById('b-dest'),params.get('destination')||'london');
+['weight','l','w','h','declared'].forEach(function(k){if(params.get(k))document.getElementById('b-'+k).value=params.get(k);});
+if(params.get('service')&&SL.SERVICES[params.get('service')])svc=params.get('service');
+if(params.get('insurance')==='1'){document.getElementById('b-ins').checked=true;
+ document.getElementById('b-declared-wrap').hidden=false;}
+function v(id){return document.getElementById(id).value;}
+function setSvc(s){svc=s;document.querySelectorAll('#b-service button').forEach(function(b){
+ b.setAttribute('aria-pressed',String(b.dataset.svc===s));});summary();}
+document.getElementById('b-service').addEventListener('click',function(e){
+ var b=e.target.closest('[data-svc]');if(b)setSvc(b.dataset.svc);});
+document.getElementById('b-ins').addEventListener('change',function(){
+ document.getElementById('b-declared-wrap').hidden=!this.checked;summary();});
+function currentQuote(){return SL.quote({origin:v('b-origin'),destination:v('b-dest'),weightKg:v('b-weight'),
+ lengthCm:v('b-l'),widthCm:v('b-w'),heightCm:v('b-h'),service:svc,
+ insurance:document.getElementById('b-ins').checked,declaredValue:v('b-declared')});}
+function summary(){
+ var o=SL.cityById(v('b-origin')),d=SL.cityById(v('b-dest')),q=currentQuote();
+ document.getElementById('route-meta').textContent=o&&d&&o.id!==d.id
+  ?(o.name.toUpperCase()+' → '+d.name.toUpperCase()+' · '+SL.haversineKm(o,d).toLocaleString()+' KM (DEMO LANE)'):'';
+ document.getElementById('b-summary').innerHTML=q.error
+  ?'<div class="notice bad">'+q.error+'</div>'
+  :'<dl class="kv"><dt>Route</dt><dd>'+o.name+' → '+d.name+'</dd>'
+   +'<dt>Parcel</dt><dd>'+v('b-weight')+' kg · '+v('b-pieces')+' piece(s) · chargeable '+q.chargeableKg+' kg</dd>'
+   +'<dt>Service</dt><dd>'+q.service.name+' ('+q.etaDays[0]+'–'+q.etaDays[1]+' days, demo)</dd>'
+   +(v('b-contents')?'<dt>Contents</dt><dd>'+slEsc(v('b-contents'))+'</dd>':'')
+   +(v('b-receiver')?'<dt>Receiver</dt><dd>'+slEsc(v('b-receiver'))+'</dd>':'')
+   +'</dl><div class="line-items" style="margin-top:1.1rem">'
+   +'<div class="li"><span>Freight (demo)</span><b>'+slMoney(q.total-q.insurance)+'</b></div>'
+   +(q.insurance?'<div class="li"><span>Insurance (demo)</span><b>'+slMoney(q.insurance)+'</b></div>':'')
+   +'<div class="li total"><span>Demo total</span><b>'+slMoney(q.total)+'</b></div></div>';
+}
+document.getElementById('book-form').addEventListener('input',summary);
+function showErr(id,msg){var e=document.getElementById(id);e.textContent=msg||'';e.classList.toggle('show',!!msg);return !msg;}
+function validate(n){
+ if(n===1)return showErr('err-route',v('b-origin')===v('b-dest')?'Origin and destination must differ.':'');
+ if(n===2){var a=showErr('err-weight',Number(v('b-weight'))>0?'':'Enter a weight above 0 kg.');
+   var b=showErr('err-pieces',Number(v('b-pieces'))>=1?'':'At least 1 piece.');
+   var c=showErr('err-contents',v('b-contents').trim().length>=3?'':'Describe the contents (3+ characters) — customs needs it.');
+   return a&&b&&c;}
+ if(n===3){var a=showErr('err-sender',SL.validName(v('b-sender'))?'':'Enter the sender name.');
+   var b=showErr('err-semail',SL.validEmail(v('b-semail'))?'':'Enter a valid sender email.');
+   var c=showErr('err-receiver',SL.validName(v('b-receiver'))?'':'Enter the receiver name.');
+   var d=showErr('err-rphone',SL.validPhone(v('b-rphone'))?'':'Enter a valid receiver phone (7–15 digits).');
+   var e=showErr('err-address',SL.validAddress(v('b-address'))?'':'Enter the receiver address (8+ characters).');
+   return a&&b&&c&&d&&e;}
+ return true;
+}
+function go(n){step=n;
+ document.querySelectorAll('.bstep').forEach(function(el){el.hidden=Number(el.dataset.step)!==n;});
+ document.querySelectorAll('#steps-bar div').forEach(function(el){var s=Number(el.dataset.step);
+  el.className=s===n?'on':(s<n?'done':'');});
+ document.getElementById('b-back').hidden=n===1;
+ document.getElementById('b-next').textContent=n===4?'Confirm demo booking ✓':'Continue →';
+ summary();}
+document.getElementById('b-back').addEventListener('click',function(){go(Math.max(1,step-1));});
+document.getElementById('b-next').addEventListener('click',function(){
+ if(!validate(step)){slToast('Please fix the highlighted fields.');return;}
+ if(step<4){go(step+1);return;}
+ var q=currentQuote();if(q.error){slToast(q.error);return;}
+ var code=SL.generateCode();
+ while(SL.findShipment(code))code=SL.generateCode();
+ var rec={code:code,demo:false,origin:v('b-origin'),destination:v('b-dest'),service:svc,
+  weightKg:Number(v('b-weight')),pieces:Number(v('b-pieces')),contents:v('b-contents').trim(),
+  sender:v('b-sender').trim(),receiver:v('b-receiver').trim(),status:0,
+  eta:q.etaDays[0]+'–'+q.etaDays[1]+' days (demo estimate)',total:q.total,
+  created:new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
+ var list=SL.userShipments();list.unshift(rec);SL.saveUserShipments(list);
+ document.querySelectorAll('.bstep').forEach(function(el){el.hidden=true;});
+ document.getElementById('book-nav').hidden=true;
+ document.querySelectorAll('#steps-bar div').forEach(function(el){el.className='done';});
+ var c=document.getElementById('confirm');c.hidden=false;
+ c.innerHTML='<div class="notice ok" role="status"><b>Demo booking confirmed.</b> Saved in this browser only — no payment taken, no carrier notified.</div>'
+  +'<p class="small" style="margin:1.4rem 0 .3rem">Your tracking code</p>'
+  +'<p class="mono" style="font-size:2rem;color:var(--accent);letter-spacing:.06em">'+code+'</p>'
+  +'<p class="small">'+SL.cityById(rec.origin).name+' → '+SL.cityById(rec.destination).name+' · '+SL.SERVICES[svc].name
+  +' · demo total '+slMoney(q.total)+' · ETA '+rec.eta+'</p>'
+  +'<div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem">'
+  +'<a class="btn" href="tracking.html?code='+code+'">Track it now →</a>'
+  +'<a class="btn ghost" href="dashboard.html">Open dashboard</a>'
+  +'<button class="btn ghost" type="button" id="copy-code">Copy code</button></div>';
+ document.getElementById('copy-code').addEventListener('click',function(){
+   if(navigator.clipboard)navigator.clipboard.writeText(code);slToast('Tracking code copied: '+code);});
+ slToast('Booked — tracking code '+code);
+});
+setSvc(svc);go(1);
+
+</script>
+</body>
+</html>
