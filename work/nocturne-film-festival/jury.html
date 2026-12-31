@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jury — NOCTURNE Independent Cinema Festival (Portfolio Concept)</title>
+<meta name="description" content="Meet six fictional demo jurors for the NOCTURNE portfolio-concept festival, with biography dialogs and judging principles.">
+<meta property="og:title" content="Jury — NOCTURNE (demo festival concept)">
+<meta property="og:description" content="Meet six fictional demo jurors for the NOCTURNE portfolio-concept festival, with biography dialogs and judging principles.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="jury">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · Demo programme</b> — NOCTURNE is a fictional festival. All films, people &amp; screenings are invented; no tickets are sold.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="NOCTURNE home"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<nav class="main" aria-label="Main navigation"><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme<span class="badge" data-prog-count>0</span></a><a href="jury.html" aria-current="page">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a class="btn small" href="submit.html">Submit a film</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span><span></span><span></span><span></span></span></button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+<button class="close" aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme</a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a href="submit.html">Submit a film</a><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="contact.html">Contact</a>
+<p style="color:var(--muted);margin-top:1.4rem;font-size:.9rem">Demo festival concept. Your programme, submissions and messages are saved only in this browser (localStorage).</p></nav>
+<main id="main">
+<div class="page-hero" data-ghost="Jury"><div class="wrap">
+<p class="eyebrow">The jury · Fictional</p><h1>Six pairs of<br><em>eyes</em></h1><p class="lede">Demo jurors invented for this portfolio concept — names, roles and biographies are fictional and labelled as such. Tap a juror to read their demo bio and what they look for.</p></div></div><div class="perf" aria-hidden="true"></div>
+<section><div class="wrap">
+<div class="people" id="jury-grid" style="grid-template-columns:repeat(3,1fr)"></div>
+<dialog id="jury-dialog" aria-labelledby="dlg-name">
+<button type="button" class="close-x" id="dlg-close" aria-label="Close juror biography">✕</button>
+<img id="dlg-img" src="" alt="">
+<div class="dlg-in"><p class="eyebrow" id="dlg-role"></p><h2 id="dlg-name" style="font-size:2.2rem"></h2>
+<p id="dlg-bio" style="color:var(--muted)"></p>
+<p style="margin-top:1.2rem"><span class="tag red">Fictional juror · Demo bio</span></p></div></dialog>
+<div class="okbox" style="margin-top:2.4rem"><strong>Honest labelling:</strong> no real person is depicted or quoted here. Portraits are stock photography; in a production edition each juror would approve their photo, bio and conflicts-of-interest note before publication.</div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">How judging would work</p><h2>Deliberation, <em>not arithmetic</em></h2></div></div>
+<div class="steps">
+<article class="step"><div class="n">01</div><h3>Watch everything</h3><p>Every shortlisted film is seen in full, in a cinema, with an audience — never from a screener link alone.</p></article>
+<article class="step"><div class="n">02</div><h3>Argue in good faith</h3><p>The jury deliberates by conversation, not scoresheets. No ratings are published, here or anywhere on this concept.</p></article>
+<article class="step"><div class="n">03</div><h3>Cite the work</h3><p>Each award carries a written citation about the film itself — craft, courage, afterlife — never invented results.</p></article>
+</div>
+<p style="margin-top:2rem"><a class="btn" href="awards.html">See award categories &amp; demo shortlist →</a></p>
+</div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="news reveal">
+<p class="eyebrow" style="justify-content:center">The Late Screening Letter</p>
+<h2>One email, after the <em>lights come up</em></h2>
+<p class="lede" style="margin-inline:auto">Programme announcements, journal essays and submission deadlines — in a real edition. Here, the signup is a demo saved only in your browser.</p>
+<form class="js-newsletter" novalidate><label class="skip" for="nl-email">Email address</label>
+<input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn" type="submit">Join the demo list</button>
+<p class="form-msg" role="status" aria-live="polite" style="width:100%;color:var(--amber2)"></p></form>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">A fictional festival of discovery, built as a website-development portfolio concept. Every film, filmmaker, juror and screening here is invented and labelled as demo. No tickets, no checkout — just finding films and building your days.</p></div>
+<div><h4>Discover</h4><a href="films.html">Film catalogue</a><a href="programme.html">Programme schedule</a><a href="my-programme.html">My programme builder</a><a href="journal.html">Festival journal</a></div>
+<div><h4>Festival</h4><a href="jury.html">Meet the jury (demo)</a><a href="awards.html">Awards &amp; shortlist (demo)</a><a href="submit.html">Submit a film</a><a href="contact.html">Contact</a></div>
+<div><h4>Dashboards</h4><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="films.html?section=Shorts%20%26%20Sparks">Shorts &amp; Sparks</a><a href="films.html?section=New%20Voices">New Voices</a></div>
+</div>
+<div class="foot-big" aria-hidden="true">Nocturne</div>
+<div class="foot-legal"><span>© 2027 NOCTURNE (fictional) · Portfolio concept — demo data only, stock imagery via Unsplash.</span>
+<span>Data you create here persists only in your browser (localStorage). A production build would connect a real CMS, submissions backend and mailing list.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

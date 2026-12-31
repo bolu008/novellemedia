@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Virtual tour — PLINTH Museum (portfolio concept)</title><meta name="description" content="Guided step-through virtual tour of five demo rooms with progress.">
+<meta property="og:title" content="Virtual tour — PLINTH (demo concept)"><meta property="og:description" content="Guided step-through virtual tour of five demo rooms with progress."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Archivo:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="tour"><a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · demo</b> — PLINTH is a fictional museum. Exhibitions, artworks &amp; artists are demo content; data saves in your browser only.</div>
+<header><div class="bar"><a class="word" href="index.html">PLINTH<small>Museum of Light &amp; Material</small></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="exhibitions.html">Exhibitions</a><a href="tour.html" aria-current="page">Virtual tour</a><a href="collection.html">Collection</a><a href="journal.html">Journal</a><a href="contact.html">Visit & contact</a></nav>
+<div class="hact"><a class="btn ghost small" href="visit-list.html">Visit list <span class="count" data-saved-count>0</span></a><a class="btn small" href="planner.html">Plan a visit</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button></div></div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Virtual tour</p>
+<p class="eyebrow">Guided path · demo rooms</p><h1>The slow loop, <em>from your chair</em></h1>
+<p class="lede">Five rooms, in order, at walking pace. Your place is remembered in this browser, so you can leave and resume. Use the room numerals to jump.</p></div></section>
+<section><div class="wrap"><div class="tour-stage reveal in">
+<img id="tour-img" alt="Demo image of the current tour room">
+<div class="bd"><p class="eyebrow" id="tour-room" style="color:#e8b34b">Room I of 5</p><h2 id="tour-name" style="color:#fff"></h2>
+<p id="tour-text" style="color:#d8d0bf"></p><p id="tour-focus" style="font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;color:#e8b34b"></p>
+<div class="progress" id="tour-bar-wrap" role="progressbar" aria-label="Tour progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><i id="tour-bar" style="width:20%"></i></div>
+<div class="room-dots" id="room-dots" aria-label="Jump to room"></div>
+<p style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="btn ghost small" id="tour-prev" style="color:#fff;border-color:#5a5344">← Previous room</button>
+<button class="btn small" id="tour-next">Next room →</button><button class="save-btn" id="tour-restart" style="color:#ece5d4;border-color:#5a5344">Restart tour</button></p>
+</div></div>
+<p style="margin-top:1.4rem;color:var(--mut)">Demo tour of a fictional museum. A production version could stream 360° captures and audio narration per room.</p></div></section></main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="word" href="index.html">PLINTH</a><p>A fictional museum of light, material and memory — built as a website-development portfolio concept. Every exhibition, artwork and artist here is demo content.</p></div>
+<div><h4>Explore</h4><a href="exhibitions.html">Exhibitions</a><a href="collection.html">Collection search</a><a href="tour.html">Guided virtual tour</a><a href="journal.html">Journal</a></div>
+<div><h4>Your visit</h4><a href="planner.html">Visit planner</a><a href="visit-list.html">Saved visit list</a><a href="dashboard.html">Curator dashboard</a><a href="contact.html">Contact</a></div>
+<div><h4>Demo notes</h4><p>Demo hours: Tue–Sun, 10:00–18:00.<br>Demo address: 1 Plinth Square (fictional).<br>Imagery: Unsplash stock — licence replacements needed for commercial use.</p></div>
+</div><div class="foot-note"><span>© 2026 PLINTH — portfolio concept, not a real museum.</span><span>Saved data persists in localStorage in this browser only.</span></div></div></footer>
+<script src="assets/data.js"></script><script src="assets/app.js"></script></body></html>

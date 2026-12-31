@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmmaker Dashboard — NOCTURNE Independent Cinema Festival (Portfolio Concept)</title>
+<meta name="description" content="Read back, withdraw, delete or clear your demo film submissions, stored only in your browser.">
+<meta property="og:title" content="Filmmaker Dashboard — NOCTURNE (demo festival concept)">
+<meta property="og:description" content="Read back, withdraw, delete or clear your demo film submissions, stored only in your browser.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="filmmaker">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · Demo programme</b> — NOCTURNE is a fictional festival. All films, people &amp; screenings are invented; no tickets are sold.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="NOCTURNE home"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<nav class="main" aria-label="Main navigation"><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme<span class="badge" data-prog-count>0</span></a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a class="btn small" href="submit.html">Submit a film</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span><span></span><span></span><span></span></span></button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+<button class="close" aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme</a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a href="submit.html">Submit a film</a><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="contact.html">Contact</a>
+<p style="color:var(--muted);margin-top:1.4rem;font-size:.9rem">Demo festival concept. Your programme, submissions and messages are saved only in this browser (localStorage).</p></nav>
+<main id="main">
+<div class="page-hero" data-ghost="Dashboard"><div class="wrap">
+<p class="eyebrow">Filmmaker dashboard · Demo records</p><h1>Your submissions,<br><em>read back</em></h1><p class="lede">Every demo submission you make on this device appears here exactly as saved. Withdraw it, delete it, or clear the lot — the data lives only in your browser.</p></div></div><div class="perf" aria-hidden="true"></div>
+<section><div class="wrap">
+<div class="stats" id="dash-stats"></div>
+<div id="dash-list"></div>
+<div class="empty" id="dash-empty" hidden><h3>No demo submissions yet</h3>
+<p>When you complete the four-step submission flow, your film will appear here with its reference and status.</p>
+<p style="margin-top:1.3rem"><a class="btn" href="submit.html">Start a demo submission →</a></p></div>
+<div id="dash-clear-wrap" style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap">
+<button type="button" class="btn danger" id="dash-clear">Clear all submissions</button>
+<a class="btn ghost" href="submit.html">Submit another film</a>
+<a class="btn ghost" href="my-programme.html">My programme</a></div>
+<div class="okbox" style="margin-top:2.4rem"><strong>Storage note:</strong> records persist in localStorage on this device and browser only. They are not sent to any festival. A production dashboard would read from a submissions backend with accounts, reviewer status and decision letters.</div>
+</div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="news reveal">
+<p class="eyebrow" style="justify-content:center">The Late Screening Letter</p>
+<h2>One email, after the <em>lights come up</em></h2>
+<p class="lede" style="margin-inline:auto">Programme announcements, journal essays and submission deadlines — in a real edition. Here, the signup is a demo saved only in your browser.</p>
+<form class="js-newsletter" novalidate><label class="skip" for="nl-email">Email address</label>
+<input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn" type="submit">Join the demo list</button>
+<p class="form-msg" role="status" aria-live="polite" style="width:100%;color:var(--amber2)"></p></form>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">A fictional festival of discovery, built as a website-development portfolio concept. Every film, filmmaker, juror and screening here is invented and labelled as demo. No tickets, no checkout — just finding films and building your days.</p></div>
+<div><h4>Discover</h4><a href="films.html">Film catalogue</a><a href="programme.html">Programme schedule</a><a href="my-programme.html">My programme builder</a><a href="journal.html">Festival journal</a></div>
+<div><h4>Festival</h4><a href="jury.html">Meet the jury (demo)</a><a href="awards.html">Awards &amp; shortlist (demo)</a><a href="submit.html">Submit a film</a><a href="contact.html">Contact</a></div>
+<div><h4>Dashboards</h4><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="films.html?section=Shorts%20%26%20Sparks">Shorts &amp; Sparks</a><a href="films.html?section=New%20Voices">New Voices</a></div>
+</div>
+<div class="foot-big" aria-hidden="true">Nocturne</div>
+<div class="foot-legal"><span>© 2027 NOCTURNE (fictional) · Portfolio concept — demo data only, stock imagery via Unsplash.</span>
+<span>Data you create here persists only in your browser (localStorage). A production build would connect a real CMS, submissions backend and mailing list.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

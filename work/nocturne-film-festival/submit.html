@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a Film — NOCTURNE Independent Cinema Festival (Portfolio Concept)</title>
+<meta name="description" content="Four-step validated demo film submission with live summary and instant reference for the fictional NOCTURNE festival.">
+<meta property="og:title" content="Submit a Film — NOCTURNE (demo festival concept)">
+<meta property="og:description" content="Four-step validated demo film submission with live summary and instant reference for the fictional NOCTURNE festival.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="submit">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · Demo programme</b> — NOCTURNE is a fictional festival. All films, people &amp; screenings are invented; no tickets are sold.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="NOCTURNE home"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<nav class="main" aria-label="Main navigation"><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme<span class="badge" data-prog-count>0</span></a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a class="btn small" href="submit.html">Submit a film</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span><span></span><span></span><span></span></span></button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+<button class="close" aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme</a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a href="submit.html">Submit a film</a><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="contact.html">Contact</a>
+<p style="color:var(--muted);margin-top:1.4rem;font-size:.9rem">Demo festival concept. Your programme, submissions and messages are saved only in this browser (localStorage).</p></nav>
+<main id="main">
+<div class="page-hero" data-ghost="Submit"><div class="wrap">
+<p class="eyebrow">Filmmaker submissions · Demo</p><h1>Send us your<br><em>dark horse</em></h1><p class="lede">A four-step demo submission flow with validation, a live summary and an instant reference. Your entry is saved only in this browser and appears in your filmmaker dashboard — nothing is uploaded or emailed.</p></div></div><div class="perf" aria-hidden="true"></div>
+<section><div class="wrap">
+<div class="okbox" id="submit-success" hidden role="status">
+<h3 style="font-size:1.8rem;margin-bottom:.5rem">Demo submission received ✦</h3>
+<p>“<span id="success-title"></span>” is saved in this browser with reference <strong id="success-ref"></strong>.
+No email was sent and no festival received anything — this is a portfolio concept. View, withdraw or delete the record in your dashboard.</p>
+<p style="margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn" href="filmmaker-dashboard.html">Open filmmaker dashboard</a>
+<a class="btn ghost" href="submit.html">Submit another demo film</a></p></div>
+<div class="form-grid">
+<form id="submit-form" novalidate>
+<div class="progress-steps" aria-label="Submission progress">
+<div class="ps">1 · Film</div><div class="ps">2 · Filmmaker</div><div class="ps">3 · Materials &amp; rights</div><div class="ps">4 · Review</div></div>
+<fieldset data-step-panel><legend>Step 1 — The film</legend>
+<div class="field" data-field="title"><label for="s-title">Film title *</label><input id="s-title" name="title" type="text" placeholder="e.g. The Night Ferry" autocomplete="off"><p class="err" role="alert"></p></div>
+<div class="two">
+<div class="field" data-field="genre"><label for="s-genre">Genre *</label><select id="s-genre" name="genre"><option value="">Choose a genre…</option><option>Drama</option><option>Documentary</option><option>Thriller</option><option>Comedy</option><option>Animation</option><option>Experimental</option></select><p class="err" role="alert"></p></div><div class="field" data-field="section"><label for="s-section">Strand *</label><select id="s-section" name="section"><option value="">Choose a strand…</option><option>Opening Nights</option><option>New Voices</option><option>World Lens</option><option>Shorts &amp; Sparks</option></select><p class="err" role="alert"></p></div>
+</div><div class="two">
+<div class="field" data-field="runtime"><label for="s-runtime">Runtime (minutes) *</label><input id="s-runtime" name="runtime" type="number" min="1" max="400" placeholder="e.g. 94"><p class="err" role="alert"></p></div><div class="field" data-field="year"><label for="s-year">Completion year *</label><input id="s-year" name="year" type="number" min="1990" max="2027" placeholder="e.g. 2026"><p class="err" role="alert"></p></div>
+</div>
+<div class="field" data-field="country"><label for="s-country">Country of production *</label><input id="s-country" name="country" type="text" placeholder="e.g. Ireland" autocomplete="off"><p class="err" role="alert"></p></div><div class="field" data-field="logline"><label for="s-logline">Logline * (one strong sentence)</label><textarea id="s-logline" name="logline" rows="3" placeholder="A lighthouse keeper’s daughter inherits a radio that receives broadcasts from the summer she swore to forget."></textarea><p class="err" role="alert"></p></div>
+</fieldset>
+<fieldset data-step-panel hidden><legend>Step 2 — The filmmaker</legend>
+<div class="field" data-field="director"><label for="s-director">Director name *</label><input id="s-director" name="director" type="text" placeholder="Your name" autocomplete="name"><p class="err" role="alert"></p></div><div class="field" data-field="email"><label for="s-email">Contact email *</label><input id="s-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"><p class="err" role="alert"></p></div>
+<div class="field"><label for="s-bio">Director bio (optional)</label><textarea id="s-bio" name="bio" rows="4" placeholder="Two or three sentences. In production this would appear in the catalogue if selected."></textarea></div>
+<div class="field"><label for="s-premiere">Premiere status</label><select id="s-premiere" name="premiere"><option>Not yet premiered</option><option>World premiere available</option><option>International premiere available</option><option>Already screened publicly</option></select></div>
+</fieldset>
+<fieldset data-step-panel hidden><legend>Step 3 — Materials &amp; rights</legend>
+<div class="field" data-field="screener"><label for="s-screener">Screener link *</label><input id="s-screener" name="screener" type="url" placeholder="https://example.com/screener"><p class="err" role="alert"></p></div>
+<div class="field"><label for="s-stills">Stills / press kit link (optional)</label><input id="s-stills" name="stills" type="url" placeholder="https://example.com/press-kit"></div>
+<div class="field" data-field="rights"><label class="check"><input type="checkbox" name="rights" id="s-rights"> I confirm I hold the rights to submit this film and to grant screening rights if selected. *</label><p class="err" role="alert"></p></div>
+<div class="field" data-field="demoAck"><label class="check"><input type="checkbox" name="demoAck" id="s-demoAck"> I understand this is a demo submission for a fictional festival, stored only in my browser. *</label><p class="err" role="alert"></p></div>
+</fieldset>
+<fieldset data-step-panel hidden><legend>Step 4 — Review &amp; submit</legend>
+<p style="color:var(--muted);margin-bottom:1.4rem">Check everything below — it mirrors the live summary. Submitting creates a demo record with a reference you can withdraw or delete from your dashboard.</p>
+<dl class="kv" id="review-body"></dl>
+</fieldset>
+<div class="form-nav">
+<button type="button" class="btn ghost" id="step-back" disabled>← Back</button>
+<button type="button" class="btn" id="step-next">Continue →</button>
+<button type="submit" class="btn" id="step-submit" hidden>Submit demo film ✦</button>
+</div></form>
+<aside class="panel summary"><h3>Live summary</h3><dl class="kv" id="summary-body"></dl>
+<p style="color:var(--muted);font-size:.88rem">Updates as you type. Saved only in this browser (localStorage) on submit; a production flow would upload to a submissions backend and email a confirmation.</p></aside>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap" style="max-width:920px">
+<div class="sec-head"><div><p class="eyebrow">Before you submit</p><h2>What programmers <em>actually read</em></h2></div></div>
+<div class="faq"><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-0">How long should my logline be?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-0"><p>One sentence, twenty characters minimum in this demo — but really: a protagonist, a pressure, a promise. If it needs a second sentence, the first one isn't finished.</p></div></div><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-1">What screener link should I use?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-1"><p>In production: a private, password-protected link that stays live through the selection period. In this demo, any valid https:// link passes validation and nothing is fetched.</p></div></div><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-2">Is there a submission fee?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-2"><p>No fee is charged or simulated here — NOCTURNE is fictional and takes no payments. A real festival would publish fees, waivers and deadlines up front.</p></div></div><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-3">What happens after I submit?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-3"><p>Here: a reference, a dashboard record, and the ability to withdraw. In production: confirmation email, reviewer assignment, and a decision by a published date.</p></div></div></div></div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="news reveal">
+<p class="eyebrow" style="justify-content:center">The Late Screening Letter</p>
+<h2>One email, after the <em>lights come up</em></h2>
+<p class="lede" style="margin-inline:auto">Programme announcements, journal essays and submission deadlines — in a real edition. Here, the signup is a demo saved only in your browser.</p>
+<form class="js-newsletter" novalidate><label class="skip" for="nl-email">Email address</label>
+<input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn" type="submit">Join the demo list</button>
+<p class="form-msg" role="status" aria-live="polite" style="width:100%;color:var(--amber2)"></p></form>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">A fictional festival of discovery, built as a website-development portfolio concept. Every film, filmmaker, juror and screening here is invented and labelled as demo. No tickets, no checkout — just finding films and building your days.</p></div>
+<div><h4>Discover</h4><a href="films.html">Film catalogue</a><a href="programme.html">Programme schedule</a><a href="my-programme.html">My programme builder</a><a href="journal.html">Festival journal</a></div>
+<div><h4>Festival</h4><a href="jury.html">Meet the jury (demo)</a><a href="awards.html">Awards &amp; shortlist (demo)</a><a href="submit.html">Submit a film</a><a href="contact.html">Contact</a></div>
+<div><h4>Dashboards</h4><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="films.html?section=Shorts%20%26%20Sparks">Shorts &amp; Sparks</a><a href="films.html?section=New%20Voices">New Voices</a></div>
+</div>
+<div class="foot-big" aria-hidden="true">Nocturne</div>
+<div class="foot-legal"><span>© 2027 NOCTURNE (fictional) · Portfolio concept — demo data only, stock imagery via Unsplash.</span>
+<span>Data you create here persists only in your browser (localStorage). A production build would connect a real CMS, submissions backend and mailing list.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

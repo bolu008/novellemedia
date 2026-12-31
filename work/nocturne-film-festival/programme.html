@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Schedule — NOCTURNE Independent Cinema Festival (Portfolio Concept)</title>
+<meta name="description" content="Browse the fictional four-day demo schedule by day and venue, and add screenings to your personal programme. No ticketing.">
+<meta property="og:title" content="Programme Schedule — NOCTURNE (demo festival concept)">
+<meta property="og:description" content="Browse the fictional four-day demo schedule by day and venue, and add screenings to your personal programme. No ticketing.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="programme">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · Demo programme</b> — NOCTURNE is a fictional festival. All films, people &amp; screenings are invented; no tickets are sold.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="NOCTURNE home"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<nav class="main" aria-label="Main navigation"><a href="films.html">Films</a><a href="programme.html" aria-current="page">Programme</a><a href="my-programme.html">My Programme<span class="badge" data-prog-count>0</span></a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a class="btn small" href="submit.html">Submit a film</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span><span></span><span></span><span></span></span></button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+<button class="close" aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme</a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a href="submit.html">Submit a film</a><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="contact.html">Contact</a>
+<p style="color:var(--muted);margin-top:1.4rem;font-size:.9rem">Demo festival concept. Your programme, submissions and messages are saved only in this browser (localStorage).</p></nav>
+<main id="main">
+<div class="page-hero" data-ghost="Schedule"><div class="wrap">
+<p class="eyebrow">Programme · Demo schedule</p><h1>Four days,<br><em>three screens</em></h1><p class="lede">The full fictional schedule, day by day. Add screenings to your personal programme and resolve overlaps in the builder. This is a discovery platform — there is no ticketing or checkout anywhere on the site.</p></div></div><div class="perf" aria-hidden="true"></div>
+<section><div class="wrap">
+<div class="tabs" id="day-tabs" role="tablist" aria-label="Filter by festival day"></div>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:end;margin-bottom:1rem">
+<div style="min-width:220px"><label for="venue-filter">Venue</label><select id="venue-filter"></select></div>
+<a class="btn ghost" href="my-programme.html">Open my programme (<span data-prog-count>0</span>) →</a></div>
+<p class="results-line" id="programme-count" role="status" aria-live="polite"></p>
+<div class="sched" id="programme-list"></div>
+<div class="empty" id="programme-empty" hidden><h3>No demo screenings in this view</h3><p>Try another day or venue — or add a screening yourself in the organiser dashboard.</p>
+<p style="margin-top:1.2rem"><a class="btn" href="organiser.html">Open organiser dashboard</a></p></div>
+<div class="okbox" style="margin-top:2.4rem"><strong>Demo programme:</strong> dates (Thu 14 – Sun 17 Oct 2027), venues and times are invented for this concept. Screenings you add are saved only in this browser; organiser edits made in the dashboard appear here immediately.</div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">The rooms</p><h2>Three ways to <em>sit in the dark</em></h2></div></div>
+<div class="steps">
+<article class="step"><div class="n">01</div><h3>Marquee Hall</h3><p>The big room: opening and closing nights, the communal screenings and the longest applause. Fictional venue, demo schedule.</p></article>
+<article class="step"><div class="n">02</div><h3>The Reel Room</h3><p>Intimate and analogue-leaning: shorts programmes, documentaries and late repeats for the devoted.</p></article>
+<article class="step"><div class="n">03</div><h3>Courtyard Screen</h3><p>Open-air evening screenings under actual stars — weather, blankets and neon thrillers permitting.</p></article>
+</div></div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="news reveal">
+<p class="eyebrow" style="justify-content:center">The Late Screening Letter</p>
+<h2>One email, after the <em>lights come up</em></h2>
+<p class="lede" style="margin-inline:auto">Programme announcements, journal essays and submission deadlines — in a real edition. Here, the signup is a demo saved only in your browser.</p>
+<form class="js-newsletter" novalidate><label class="skip" for="nl-email">Email address</label>
+<input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn" type="submit">Join the demo list</button>
+<p class="form-msg" role="status" aria-live="polite" style="width:100%;color:var(--amber2)"></p></form>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">A fictional festival of discovery, built as a website-development portfolio concept. Every film, filmmaker, juror and screening here is invented and labelled as demo. No tickets, no checkout — just finding films and building your days.</p></div>
+<div><h4>Discover</h4><a href="films.html">Film catalogue</a><a href="programme.html">Programme schedule</a><a href="my-programme.html">My programme builder</a><a href="journal.html">Festival journal</a></div>
+<div><h4>Festival</h4><a href="jury.html">Meet the jury (demo)</a><a href="awards.html">Awards &amp; shortlist (demo)</a><a href="submit.html">Submit a film</a><a href="contact.html">Contact</a></div>
+<div><h4>Dashboards</h4><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="films.html?section=Shorts%20%26%20Sparks">Shorts &amp; Sparks</a><a href="films.html?section=New%20Voices">New Voices</a></div>
+</div>
+<div class="foot-big" aria-hidden="true">Nocturne</div>
+<div class="foot-legal"><span>© 2027 NOCTURNE (fictional) · Portfolio concept — demo data only, stock imagery via Unsplash.</span>
+<span>Data you create here persists only in your browser (localStorage). A production build would connect a real CMS, submissions backend and mailing list.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

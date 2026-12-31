@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irrigation scheduler — LOAMLINE (portfolio concept)</title><meta name="description" content="Create and edit irrigation schedules with live water-use summary, saved locally.">
+<meta property="og:title" content="Irrigation scheduler — LOAMLINE"><meta property="og:description" content="Create and edit irrigation schedules with live water-use summary, saved locally."><meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><div id="progressBar"></div>
+<div class="demo-bar">Portfolio concept · Demo data throughout · Nothing here controls a real farm</div>
+<header class="site"><div class="wrap navrow">
+<a class="brand" href="index.html"><b>LOAM<i>LINE</i></b><small>Field intelligence</small></a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="crops.html">Crops</a><a href="irrigation.html" aria-current="page">Irrigation</a><a href="harvest.html">Harvest</a><a href="weather.html">Weather</a><a href="manager.html">Farm Manager</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></nav>
+<a class="btn small signal nav-cta" href="dashboard.html">Open demo dashboard</a>
+</div></header>
+<main id="main">
+<section class="page-hero contours"><div class="wrap"><p class="crumbs">Home / Irrigation</p><p class="eyebrow">Irrigation scheduler</p>
+<h1>Water, on a timetable.</h1><p class="lede">Build a schedule and watch estimated water use update live. Saving stores it only in this browser and gives you a reference — no real hardware is controlled.</p></div></section>
+<section class="tight"><div class="wrap split" style="align-items:start">
+<form id="schedForm" class="card" novalidate><h3 style="margin-top:0">Schedule details</h3>
+<label for="sField">Field name</label><input id="sField" placeholder="e.g. River Bend" autocomplete="off"><p class="err" id="err-sField"></p>
+<div class="row"><div><label for="sCrop">Crop</label><select id="sCrop"></select><p class="err" id="err-sCrop"></p></div>
+<div><label for="sMethod">Method</label><select id="sMethod"><option>Drip lines</option><option>Sprinkler</option><option>Boom irrigator</option><option>Hand watering</option></select></div></div>
+<div class="row"><div><label for="sStart">Start time</label><input id="sStart" type="time" value="06:30"><p class="err" id="err-sStart"></p></div>
+<div><label for="sDays">Days per week</label><input id="sDays" type="number" min="1" max="7" value="3"><p class="err" id="err-sDays"></p></div></div>
+<div class="row"><div><label for="sDur">Duration (minutes)</label><input id="sDur" type="number" min="5" max="480" value="45"><p class="err" id="err-sDur"></p></div>
+<div><label for="sFlow">Flow (litres / min)</label><input id="sFlow" type="number" min="1" max="500" value="20"><p class="err" id="err-sFlow"></p></div></div>
+<button class="btn signal" id="schedSubmit" type="submit" style="margin-top:1rem">Save schedule</button>
+<div id="schedDone"></div></form>
+<div><div class="card" id="schedSummary" aria-live="polite"></div>
+<div class="card" style="margin-top:1.2rem"><span class="num">FIELD NOTE</span><h3>Early beats midday</h3>
+<p>Watering in the cool of the morning generally loses less to evaporation and lets foliage dry before nightfall. Treat this concept's estimates as planning maths, not agronomy advice.</p>
+<img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1000&q=80" alt="Irrigation over green crop rows" style="border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%"></div></div>
+</div><div class="wrap" style="margin-top:3rem"><h2>Your schedules</h2><div id="schedList"></div></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><a class="brand" href="index.html" style="color:var(--paper)"><b>LOAM<i>LINE</i></b></a>
+<p style="color:#b9c2ab;max-width:38ch">A smart-farm platform concept: soil signals, irrigation planning and harvest coordination in one calm field notebook.</p>
+<p class="mono" style="font-size:.75rem;color:var(--signal)">PORTFOLIO CONCEPT — DEMO DATA ONLY</p></div>
+<div><h3 style="font-size:1.05rem">Platform</h3><a href="dashboard.html">Monitoring dashboard</a><a href="irrigation.html">Irrigation scheduler</a><a href="harvest.html">Harvest planner</a><a href="weather.html">Weather panel</a></div>
+<div><h3 style="font-size:1.05rem">Grow</h3><a href="crops.html">Crop catalogue</a><a href="manager.html">Farm manager</a><a href="insights.html">Insights journal</a><a href="article.html">Featured article</a></div>
+<div><h3 style="font-size:1.05rem">Concept notes</h3><a href="contact.html">Contact &amp; settings</a><a href="index.html#how-demo">How this demo works</a><a href="index.html#faq">FAQ</a></div>
+</div><div class="fine"><span>© LOAMLINE — invented brand for a website-development portfolio concept.</span><span>Your entries persist only in your browser (localStorage).</span><span>Stock imagery: Unsplash — license for commercial use.</span></div></div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/logic.js"></script><script src="assets/js/app.js"></script>
+</body></html>

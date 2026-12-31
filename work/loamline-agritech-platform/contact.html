@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact & settings — LOAMLINE (portfolio concept)</title><meta name="description" content="Validated contact form and persistent settings for the Loamline concept.">
+<meta property="og:title" content="Contact & settings — LOAMLINE"><meta property="og:description" content="Validated contact form and persistent settings for the Loamline concept."><meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><div id="progressBar"></div>
+<div class="demo-bar">Portfolio concept · Demo data throughout · Nothing here controls a real farm</div>
+<header class="site"><div class="wrap navrow">
+<a class="brand" href="index.html"><b>LOAM<i>LINE</i></b><small>Field intelligence</small></a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="crops.html">Crops</a><a href="irrigation.html">Irrigation</a><a href="harvest.html">Harvest</a><a href="weather.html">Weather</a><a href="manager.html">Farm Manager</a><a href="insights.html">Insights</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<a class="btn small signal nav-cta" href="dashboard.html">Open demo dashboard</a>
+</div></header>
+<main id="main">
+<section class="page-hero contours"><div class="wrap"><p class="crumbs">Home / Contact</p><p class="eyebrow">Contact &amp; settings</p>
+<h1>Talk to the concept.</h1><p class="lede">Messages and settings are validated and saved only in this browser — this portfolio concept has no inbox or account system.</p></div></section>
+<section class="tight"><div class="wrap split" style="align-items:start">
+<form id="contactForm" class="card" novalidate><h3 style="margin-top:0">Send a message (demo)</h3>
+<div class="row"><div><label for="cName">Your name</label><input id="cName" autocomplete="name"><p class="err" id="err-cName"></p></div>
+<div><label for="cEmail">Email</label><input id="cEmail" type="email" autocomplete="email"><p class="err" id="err-cEmail"></p></div></div>
+<label for="cTopic">Topic</label><select id="cTopic"><option>About this concept</option><option>Website development enquiry</option><option>Sensor integrations (production idea)</option><option>Something else</option></select>
+<label for="cMsg">Message</label><textarea id="cMsg" rows="5" placeholder="Tell us about your farm or project…"></textarea><p class="err" id="err-cMsg"></p>
+<button class="btn signal" type="submit" style="margin-top:.8rem">Save message</button><div id="contactDone"></div></form>
+<div><form id="settingsForm" class="card"><h3 style="margin-top:0">Your settings</h3>
+<label for="setName">Display name</label><input id="setName" placeholder="e.g. Emmy">
+<div class="row"><div><label for="setUnit">Temperature unit</label><select id="setUnit"><option value="C">°C Celsius</option><option value="F">°F Fahrenheit</option></select></div>
+<div><label for="setAlerts">Demo alert digest</label><select id="setAlerts"><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="off">Off</option></select></div></div>
+<button class="btn" type="submit" style="margin-top:1.1rem">Save settings</button><div id="settingsDone"></div>
+<p class="mono" style="font-size:.72rem;color:var(--muted)">STORED IN LOCALSTORAGE · APPLIES TO THE WEATHER PAGE UNIT.</p></form>
+<img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=1000&q=80" alt="Grower walking crop rows" style="border-radius:18px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-top:1.2rem"></div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><a class="brand" href="index.html" style="color:var(--paper)"><b>LOAM<i>LINE</i></b></a>
+<p style="color:#b9c2ab;max-width:38ch">A smart-farm platform concept: soil signals, irrigation planning and harvest coordination in one calm field notebook.</p>
+<p class="mono" style="font-size:.75rem;color:var(--signal)">PORTFOLIO CONCEPT — DEMO DATA ONLY</p></div>
+<div><h3 style="font-size:1.05rem">Platform</h3><a href="dashboard.html">Monitoring dashboard</a><a href="irrigation.html">Irrigation scheduler</a><a href="harvest.html">Harvest planner</a><a href="weather.html">Weather panel</a></div>
+<div><h3 style="font-size:1.05rem">Grow</h3><a href="crops.html">Crop catalogue</a><a href="manager.html">Farm manager</a><a href="insights.html">Insights journal</a><a href="article.html">Featured article</a></div>
+<div><h3 style="font-size:1.05rem">Concept notes</h3><a href="contact.html">Contact &amp; settings</a><a href="index.html#how-demo">How this demo works</a><a href="index.html#faq">FAQ</a></div>
+</div><div class="fine"><span>© LOAMLINE — invented brand for a website-development portfolio concept.</span><span>Your entries persist only in your browser (localStorage).</span><span>Stock imagery: Unsplash — license for commercial use.</span></div></div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/logic.js"></script><script src="assets/js/app.js"></script>
+</body></html>

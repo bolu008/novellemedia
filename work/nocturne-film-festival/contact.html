@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — NOCTURNE Independent Cinema Festival (Portfolio Concept)</title>
+<meta name="description" content="Contact the fictional NOCTURNE festival office via a validated demo form with references and local read-back.">
+<meta property="og:title" content="Contact — NOCTURNE (demo festival concept)">
+<meta property="og:description" content="Contact the fictional NOCTURNE festival office via a validated demo form with references and local read-back.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · Demo programme</b> — NOCTURNE is a fictional festival. All films, people &amp; screenings are invented; no tickets are sold.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="NOCTURNE home"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<nav class="main" aria-label="Main navigation"><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme<span class="badge" data-prog-count>0</span></a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a class="btn small" href="submit.html">Submit a film</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span><span></span><span></span><span></span></span></button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+<button class="close" aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme</a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a href="submit.html">Submit a film</a><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="contact.html">Contact</a>
+<p style="color:var(--muted);margin-top:1.4rem;font-size:.9rem">Demo festival concept. Your programme, submissions and messages are saved only in this browser (localStorage).</p></nav>
+<main id="main">
+<div class="page-hero" data-ghost="Contact"><div class="wrap">
+<p class="eyebrow">Contact · Demo inbox</p><h1>Write to the<br><em>festival office</em></h1><p class="lede">Questions about the demo programme, submissions or partnerships. Messages are validated, given a reference and saved only in this browser — nothing is emailed.</p></div></div><div class="perf" aria-hidden="true"></div>
+<section><div class="wrap form-grid">
+<div>
+<div class="okbox" id="contact-success" hidden role="status"></div>
+<form id="contact-form" novalidate>
+<div class="two">
+<div class="field" data-field="name"><label for="c-name">Your name *</label><input id="c-name" name="name" type="text" autocomplete="name" placeholder="Your name"><p class="err" role="alert"></p></div>
+<div class="field" data-field="email"><label for="c-email">Email *</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"><p class="err" role="alert"></p></div></div>
+<div class="field" data-field="topic"><label for="c-topic">Topic *</label><select id="c-topic" name="topic"><option value="">Choose a topic…</option><option>Programme &amp; screenings</option><option>Film submissions</option><option>Press &amp; partnerships</option><option>Accessibility</option><option>Something else</option></select><p class="err" role="alert"></p></div>
+<div class="field" data-field="message"><label for="c-message">Message *</label><textarea id="c-message" name="message" rows="6" placeholder="Tell us what's on your mind…"></textarea><p class="err" role="alert"></p></div>
+<button type="submit" class="btn">Save demo message ✦</button>
+</form>
+<div id="saved-wrap" hidden style="margin-top:2.6rem"><h3 style="font-size:1.6rem;margin-bottom:1rem">Saved on this device</h3><div id="saved-list"></div></div>
+</div>
+<aside>
+<div class="panel"><h3>Festival office <span class="tag red">Fictional</span></h3>
+<dl class="kv"><dt>Office</dt><dd>The Old Reel Building, 14 Marquee Lane (invented address)</dd>
+<dt>Email</dt><dd>hello@nocturne-festival.example</dd>
+<dt>Dates</dt><dd>Thu 14 – Sun 17 Oct 2027 (demo edition)</dd>
+<dt>Tickets</dt><dd>None sold here — discovery platform only</dd></dl>
+<img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="Red cinema seats facing a glowing screen (stock photo)" loading="lazy" style="border-radius:12px;margin-top:1.4rem;aspect-ratio:16/10;object-fit:cover;width:100%">
+</div>
+<div class="panel" style="margin-top:1.2rem"><h3>Accessibility</h3>
+<p style="color:var(--muted)">A production festival would publish step-free access, captioned and audio-described screenings, and relaxed performances per venue. This concept includes keyboard navigation, visible focus, labelled controls and reduced-motion support — try tabbing through it.</p></div>
+</aside>
+</div></section>
+<section style="padding-top:0"><div class="wrap" style="max-width:920px">
+<div class="sec-head"><div><p class="eyebrow">Quick answers</p><h2>Before you <em>write</em></h2></div></div>
+<div class="faq"><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-0">Where does my message go?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-0"><p>Nowhere — it is saved in your browser's localStorage with a demo reference, and you can delete it above. A production form would route to the festival inbox or CRM and email you a copy.</p></div></div><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-1">Can I ask about tickets?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-1"><p>You can, but the honest answer is built into the site: NOCTURNE is fictional and sells no tickets. The concept is deliberately discovery-only.</p></div></div><div class="faq-item"><button type="button" aria-expanded="false" aria-controls="faq-a-2">How do filmmakers get in touch?<span class="plus" aria-hidden="true">+</span></button><div class="ans" id="faq-a-2"><p>Through the submission flow first — it collects everything programmers need. This form is for everything else.</p></div></div></div></div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="news reveal">
+<p class="eyebrow" style="justify-content:center">The Late Screening Letter</p>
+<h2>One email, after the <em>lights come up</em></h2>
+<p class="lede" style="margin-inline:auto">Programme announcements, journal essays and submission deadlines — in a real edition. Here, the signup is a demo saved only in your browser.</p>
+<form class="js-newsletter" novalidate><label class="skip" for="nl-email">Email address</label>
+<input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn" type="submit">Join the demo list</button>
+<p class="form-msg" role="status" aria-live="polite" style="width:100%;color:var(--amber2)"></p></form>
+</div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">A fictional festival of discovery, built as a website-development portfolio concept. Every film, filmmaker, juror and screening here is invented and labelled as demo. No tickets, no checkout — just finding films and building your days.</p></div>
+<div><h4>Discover</h4><a href="films.html">Film catalogue</a><a href="programme.html">Programme schedule</a><a href="my-programme.html">My programme builder</a><a href="journal.html">Festival journal</a></div>
+<div><h4>Festival</h4><a href="jury.html">Meet the jury (demo)</a><a href="awards.html">Awards &amp; shortlist (demo)</a><a href="submit.html">Submit a film</a><a href="contact.html">Contact</a></div>
+<div><h4>Dashboards</h4><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="films.html?section=Shorts%20%26%20Sparks">Shorts &amp; Sparks</a><a href="films.html?section=New%20Voices">New Voices</a></div>
+</div>
+<div class="foot-big" aria-hidden="true">Nocturne</div>
+<div class="foot-legal"><span>© 2027 NOCTURNE (fictional) · Portfolio concept — demo data only, stock imagery via Unsplash.</span>
+<span>Data you create here persists only in your browser (localStorage). A production build would connect a real CMS, submissions backend and mailing list.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visit planner — PLINTH Museum (portfolio concept)</title><meta name="description" content="Plan a demo museum visit with live summary and confirmation reference.">
+<meta property="og:title" content="Visit planner — PLINTH (demo concept)"><meta property="og:description" content="Plan a demo museum visit with live summary and confirmation reference."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Archivo:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="planner"><a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · demo</b> — PLINTH is a fictional museum. Exhibitions, artworks &amp; artists are demo content; data saves in your browser only.</div>
+<header><div class="bar"><a class="word" href="index.html">PLINTH<small>Museum of Light &amp; Material</small></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="exhibitions.html">Exhibitions</a><a href="tour.html">Virtual tour</a><a href="collection.html">Collection</a><a href="journal.html">Journal</a><a href="contact.html">Visit & contact</a></nav>
+<div class="hact"><a class="btn ghost small" href="visit-list.html">Visit list <span class="count" data-saved-count>0</span></a><a class="btn small" href="planner.html">Plan a visit</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button></div></div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Visit planner</p>
+<p class="eyebrow">Visit planner · demo booking</p><h1>Plan the <em>slow hour</em></h1>
+<p class="lede">Date, slot, party and extras — with a live summary and a demo confirmation reference. Nothing is charged; the booking lives in your browser and the curator dashboard reads it back.</p>
+<div class="steps" style="margin-top:1.6rem"><span class="on">1 · When</span><span class="on">2 · Who</span><span class="on">3 · Extras</span><span class="on">4 · Confirm</span></div></div></section>
+<section><div class="wrap"><div class="plan-grid">
+<form class="panel" id="planner-form" novalidate>
+<h3>1 · When</h3><div class="row"><div><label for="date">Visit date</label><input id="date" type="date"><span class="err" id="err-date"></span></div></div>
+<label>Entry slot</label><div class="chips" id="slots" role="group" aria-label="Entry slots"></div><span class="err" id="err-slot"></span>
+<h3 style="margin-top:2rem">2 · Who</h3><div class="row">
+<div><label for="adults">Adults — demo £14</label><input id="adults" type="number" min="0" max="12" value="2"></div>
+<div><label for="concessions">Concessions — demo £9</label><input id="concessions" type="number" min="0" max="12" value="0"></div></div><span class="err" id="err-party"></span>
+<div class="row"><div><label for="name">Lead visitor name</label><input id="name" type="text" autocomplete="name" placeholder="Your name"><span class="err" id="err-name"></span></div>
+<div><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><span class="err" id="err-email"></span></div></div>
+<h3 style="margin-top:2rem">3 · Extras &amp; interests</h3>
+<label style="font-weight:400"><input type="checkbox" id="guided" style="width:auto"> Guided tour — demo +£6 per visitor</label>
+<label style="font-weight:400"><input type="checkbox" id="audio" style="width:auto"> Audio guide — demo +£4 per visitor</label>
+<label>I'm drawn to…</label><div class="chips" id="interests" role="group" aria-label="Interests"></div>
+<button class="btn" type="submit" style="margin-top:2rem">Confirm demo visit →</button>
+<p style="color:var(--mut);font-size:.88rem">Demo only: no payment, no real reservation. Draft auto-saves in this browser.</p></form>
+<aside class="panel summary" aria-live="polite"><p class="eyebrow">Live summary</p><h3 style="margin:.6rem 0 1rem">Your demo visit</h3>
+<div class="line"><span>Date</span><b id="sum-date">Not chosen</b></div>
+<div class="line"><span>Entry slot</span><b id="sum-slot">Not chosen</b></div>
+<div class="line"><span>Party</span><b id="sum-party"></b></div>
+<div class="line"><span>Extras</span><b id="sum-extras"></b></div>
+<div class="line"><span>Interests</span><b id="sum-interests"></b></div>
+<div class="line" style="border:0"><span>Demo total</span><b id="sum-total" style="font-family:var(--serif);font-size:1.4rem"></b></div>
+<p style="color:var(--mut);font-size:.85rem">Demo prices for a fictional museum. Production would connect real ticketing and payment.</p></aside>
+</div>
+<div class="notice" id="confirm" hidden style="margin-top:2rem"><h3>Demo visit confirmed ✓</h3>
+<p>Confirmation reference: <b id="confirm-ref" style="font-family:var(--mono)"></b></p><p id="confirm-text"></p>
+<p><a class="btn small" href="dashboard.html">See it in the curator dashboard</a> <a class="btn small ghost" href="visit-list.html">Review your visit list</a></p></div>
+</div></section></main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="word" href="index.html">PLINTH</a><p>A fictional museum of light, material and memory — built as a website-development portfolio concept. Every exhibition, artwork and artist here is demo content.</p></div>
+<div><h4>Explore</h4><a href="exhibitions.html">Exhibitions</a><a href="collection.html">Collection search</a><a href="tour.html">Guided virtual tour</a><a href="journal.html">Journal</a></div>
+<div><h4>Your visit</h4><a href="planner.html">Visit planner</a><a href="visit-list.html">Saved visit list</a><a href="dashboard.html">Curator dashboard</a><a href="contact.html">Contact</a></div>
+<div><h4>Demo notes</h4><p>Demo hours: Tue–Sun, 10:00–18:00.<br>Demo address: 1 Plinth Square (fictional).<br>Imagery: Unsplash stock — licence replacements needed for commercial use.</p></div>
+</div><div class="foot-note"><span>© 2026 PLINTH — portfolio concept, not a real museum.</span><span>Saved data persists in localStorage in this browser only.</span></div></div></footer>
+<script src="assets/data.js"></script><script src="assets/app.js"></script></body></html>

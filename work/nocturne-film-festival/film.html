@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film Detail — NOCTURNE Independent Cinema Festival (Portfolio Concept)</title>
+<meta name="description" content="Demo film page with a simulated trailer player, fictional synopsis and screenings you can add to your personal programme.">
+<meta property="og:title" content="Film Detail — NOCTURNE (demo festival concept)">
+<meta property="og:description" content="Demo film page with a simulated trailer player, fictional synopsis and screenings you can add to your personal programme.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="film">
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · Demo programme</b> — NOCTURNE is a fictional festival. All films, people &amp; screenings are invented; no tickets are sold.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="NOCTURNE home"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<nav class="main" aria-label="Main navigation"><a href="films.html" aria-current="page">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme<span class="badge" data-prog-count>0</span></a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a class="btn small" href="submit.html">Submit a film</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span><span></span><span></span><span></span></span></button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Mobile navigation" aria-hidden="true">
+<button class="close" aria-label="Close menu">✕</button><a href="index.html">Home</a><a href="films.html">Films</a><a href="programme.html">Programme</a><a href="my-programme.html">My Programme</a><a href="jury.html">Jury</a><a href="awards.html">Awards</a><a href="journal.html">Journal</a><a href="submit.html">Submit a film</a><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="contact.html">Contact</a>
+<p style="color:var(--muted);margin-top:1.4rem;font-size:.9rem">Demo festival concept. Your programme, submissions and messages are saved only in this browser (localStorage).</p></nav>
+<main id="main">
+<div class="page-hero" data-ghost="Film"><div class="wrap">
+<p class="eyebrow">Film detail · Demo film</p><h1><span id="film-title">Loading…</span></h1><p class="lede"><span id="film-kicker"></span> — <span id="film-logline"></span></p></div></div><div class="perf" aria-hidden="true"></div>
+<section><div class="wrap detail">
+<div>
+<div class="player" id="player">
+<img class="poster-img" id="player-img" src="" alt="">
+<div class="shade"></div>
+<span class="tag amber demo-flag">Demo player · No footage</span>
+<button type="button" class="big-play" id="big-play" aria-label="Play demo trailer">▶</button>
+<div class="controls">
+<label class="skip" for="seek">Seek demo trailer</label>
+<input type="range" id="seek" min="0" max="90" step="0.25" value="0">
+<div class="row"><button type="button" class="ctl" id="ctl-play">▶ Play</button>
+<span class="tc" id="player-tc">0:00 / 1:30</span>
+<span style="flex:1"></span>
+<button type="button" class="ctl" id="ctl-mute">🔊 Mute</button>
+<button type="button" class="ctl" id="ctl-fs">⛶ Fullscreen</button></div>
+</div></div>
+<p style="color:var(--muted);font-size:.9rem;margin-top:.8rem">Simulated trailer player: play/pause, seek, mute and fullscreen work, but no video file exists — the “trailer” is a timer over poster art, so no copyrighted footage is used. A production page would embed the filmmaker's cleared trailer.</p>
+<div class="prose" style="margin-top:2.2rem"><h3>About the film</h3><div id="film-synopsis"></div></div>
+<h3 style="font-size:1.7rem;margin:2.4rem 0 .6rem">Demo screenings</h3>
+<p style="color:var(--muted)">Add a screening to your personal programme — overlaps are flagged in the builder. Discovery only: no tickets are sold.</p>
+<div class="sched" id="film-screenings" style="margin-top:1rem"></div>
+</div>
+<aside>
+<div class="panel"><h3>Film facts <span class="tag amber">Demo</span></h3><dl class="kv" id="film-meta"></dl>
+<div style="display:grid;gap:.7rem;margin-top:1.6rem">
+<button type="button" class="btn" id="film-watch" data-watch="" aria-pressed="false">☆</button>
+<a class="btn ghost" href="my-programme.html">Open my programme</a>
+<a class="btn ghost" href="films.html">Back to catalogue</a></div>
+<p style="color:var(--muted);font-size:.88rem;margin-top:1.2rem">The star button saves this film to your watchlist in this browser (localStorage). Nothing leaves your device.</p></div>
+<div class="panel" style="margin-top:1.2rem"><h3>How to watch</h3>
+<p style="color:var(--muted)">In this fictional edition: pick a screening, add it to your programme, and show up early for the good seats. In a production build, this panel would link to the venue box office — ticketing itself stays with the venue.</p></div>
+</aside>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head"><div><p class="eyebrow">Keep wandering</p><h2>More from <em>the dark</em></h2></div></div>
+<div class="grid-films" id="related-films"></div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="reel" aria-hidden="true"></span><span><span class="word">NOCTURNE</span><br><span class="sub">Independent Cinema Festival</span></span></a>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">A fictional festival of discovery, built as a website-development portfolio concept. Every film, filmmaker, juror and screening here is invented and labelled as demo. No tickets, no checkout — just finding films and building your days.</p></div>
+<div><h4>Discover</h4><a href="films.html">Film catalogue</a><a href="programme.html">Programme schedule</a><a href="my-programme.html">My programme builder</a><a href="journal.html">Festival journal</a></div>
+<div><h4>Festival</h4><a href="jury.html">Meet the jury (demo)</a><a href="awards.html">Awards &amp; shortlist (demo)</a><a href="submit.html">Submit a film</a><a href="contact.html">Contact</a></div>
+<div><h4>Dashboards</h4><a href="filmmaker-dashboard.html">Filmmaker dashboard</a><a href="organiser.html">Organiser dashboard</a><a href="films.html?section=Shorts%20%26%20Sparks">Shorts &amp; Sparks</a><a href="films.html?section=New%20Voices">New Voices</a></div>
+</div>
+<div class="foot-big" aria-hidden="true">Nocturne</div>
+<div class="foot-legal"><span>© 2027 NOCTURNE (fictional) · Portfolio concept — demo data only, stock imagery via Unsplash.</span>
+<span>Data you create here persists only in your browser (localStorage). A production build would connect a real CMS, submissions backend and mailing list.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

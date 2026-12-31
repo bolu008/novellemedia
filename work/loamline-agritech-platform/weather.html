@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weather panel (demo) — LOAMLINE (portfolio concept)</title><meta name="description" content="Clearly-labelled demo weather forecast with unit toggle.">
+<meta property="og:title" content="Weather panel (demo) — LOAMLINE"><meta property="og:description" content="Clearly-labelled demo weather forecast with unit toggle."><meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><div id="progressBar"></div>
+<div class="demo-bar">Portfolio concept · Demo data throughout · Nothing here controls a real farm</div>
+<header class="site"><div class="wrap navrow">
+<a class="brand" href="index.html"><b>LOAM<i>LINE</i></b><small>Field intelligence</small></a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="crops.html">Crops</a><a href="irrigation.html">Irrigation</a><a href="harvest.html">Harvest</a><a href="weather.html" aria-current="page">Weather</a><a href="manager.html">Farm Manager</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a></nav>
+<a class="btn small signal nav-cta" href="dashboard.html">Open demo dashboard</a>
+</div></header>
+<main id="main">
+<section class="page-hero contours"><div class="wrap"><p class="crumbs">Home / Weather</p><p class="eyebrow">Weather panel · demo forecast</p>
+<h1>Seven sample days.</h1><p class="lede">This is an invented demo forecast for the concept — not live meteorology. Toggle units; your preference is remembered.</p>
+<p><button class="btn ghost" id="unitBtn" aria-pressed="false">Show °F</button></p></div></section>
+<section class="tight"><div class="wrap"><div class="grid" id="forecast" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+<div class="grid g2" style="margin-top:2rem">
+<div class="card reveal"><span class="num">DEMO INTERPRETATION</span><h3>What the sample week suggests</h3>
+<p>Tuesday–Wednesday form a dry window in this demo data — the natural slot for fieldwork. Thursday's sample rain band argues for pausing irrigation and checking drainage at River Bend.</p>
+<a class="more" href="irrigation.html">Adjust irrigation →</a></div>
+<img class="reveal d1" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80" alt="Sunset over a wheat field" style="border-radius:18px;aspect-ratio:16/10;object-fit:cover;width:100%"></div>
+<p class="mono" style="font-size:.72rem;color:var(--muted);margin-top:1.4rem">DEMO FORECAST — A PRODUCTION BUILD WOULD CALL A REAL WEATHER API FOR YOUR LOCATION.</p></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><a class="brand" href="index.html" style="color:var(--paper)"><b>LOAM<i>LINE</i></b></a>
+<p style="color:#b9c2ab;max-width:38ch">A smart-farm platform concept: soil signals, irrigation planning and harvest coordination in one calm field notebook.</p>
+<p class="mono" style="font-size:.75rem;color:var(--signal)">PORTFOLIO CONCEPT — DEMO DATA ONLY</p></div>
+<div><h3 style="font-size:1.05rem">Platform</h3><a href="dashboard.html">Monitoring dashboard</a><a href="irrigation.html">Irrigation scheduler</a><a href="harvest.html">Harvest planner</a><a href="weather.html">Weather panel</a></div>
+<div><h3 style="font-size:1.05rem">Grow</h3><a href="crops.html">Crop catalogue</a><a href="manager.html">Farm manager</a><a href="insights.html">Insights journal</a><a href="article.html">Featured article</a></div>
+<div><h3 style="font-size:1.05rem">Concept notes</h3><a href="contact.html">Contact &amp; settings</a><a href="index.html#how-demo">How this demo works</a><a href="index.html#faq">FAQ</a></div>
+</div><div class="fine"><span>© LOAMLINE — invented brand for a website-development portfolio concept.</span><span>Your entries persist only in your browser (localStorage).</span><span>Stock imagery: Unsplash — license for commercial use.</span></div></div></footer>
+<script src="assets/js/data.js"></script><script src="assets/js/logic.js"></script><script src="assets/js/app.js"></script>
+</body></html>

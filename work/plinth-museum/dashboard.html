@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Curator dashboard — PLINTH Museum (portfolio concept)</title><meta name="description" content="Demo curator dashboard: CRUD for exhibitions and artworks, booking read-back.">
+<meta property="og:title" content="Curator dashboard — PLINTH (demo concept)"><meta property="og:description" content="Demo curator dashboard: CRUD for exhibitions and artworks, booking read-back."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Archivo:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="dashboard"><a class="skip" href="#main">Skip to content</a>
+<div class="demo-bar"><b>Portfolio concept · demo</b> — PLINTH is a fictional museum. Exhibitions, artworks &amp; artists are demo content; data saves in your browser only.</div>
+<header><div class="bar"><a class="word" href="index.html">PLINTH<small>Museum of Light &amp; Material</small></a>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="exhibitions.html">Exhibitions</a><a href="tour.html">Virtual tour</a><a href="collection.html">Collection</a><a href="journal.html">Journal</a><a href="contact.html">Visit & contact</a></nav>
+<div class="hact"><a class="btn ghost small" href="visit-list.html">Visit list <span class="count" data-saved-count>0</span></a><a class="btn small" href="planner.html">Plan a visit</a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button></div></div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Curator dashboard</p>
+<p class="eyebrow">Curator dashboard · demo, localStorage</p><h1>Run the <em>hang</em></h1>
+<p class="lede">Add, edit and delete demo exhibitions and artworks — changes persist in this browser and flow through to the catalogue, collection and detail pages. Read back the latest demo visit, cancel it, or reset everything to seed.</p></div></section>
+<section><div class="wrap">
+<div class="kpis"><div><b id="kpi-ex">–</b><span>Demo exhibitions</span></div><div><b id="kpi-aw">–</b><span>Demo artworks</span></div><div><b id="kpi-saved">–</b><span>Saved visit items</span></div><div><b id="kpi-visit">–</b><span>Demo visit booked</span></div></div>
+<div class="tabs" role="tablist" aria-label="Catalogue type"><button role="tab" aria-selected="true" data-tab="exhibitions">Exhibitions</button><button role="tab" aria-selected="false" data-tab="artworks">Artworks</button></div>
+<div class="plan-grid"><div class="panel" style="overflow-x:auto"><table><thead><tr><th>Title</th><th>Room</th><th>Medium</th><th id="col-status">Status</th><th>Actions</th></tr></thead><tbody id="dash-rows"></tbody></table></div>
+<div><form class="panel" id="crud-form" novalidate><h3 id="form-title">Add demo exhibition</h3><input type="hidden" id="f-id">
+<label for="f-title">Title</label><input id="f-title" type="text" placeholder="e.g. Winter Light"><span class="err" id="err-title"></span>
+<div class="row"><div><label for="f-room">Room</label><select id="f-room"><option>Room I</option><option>Room II</option><option>Room III</option><option>Room IV</option><option>Room V</option></select></div>
+<div><label for="f-medium">Medium</label><select id="f-medium"><option>Painting</option><option>Sculpture</option><option>Photography</option><option>Works on paper</option><option>Installation</option></select></div></div>
+<label for="f-extra">Status (exhibitions) / Artist (artworks)</label><input id="f-extra" type="text" placeholder="Now showing · or Demo artist — … (fictional)">
+<button class="btn" type="submit" style="margin-top:1.2rem">Save (demo)</button>
+<p style="color:var(--mut);font-size:.85rem">Persisted in localStorage only. Production would use an authenticated CMS/API.</p></form>
+<div class="panel" id="visit-panel" style="margin-top:1.4rem"></div>
+<div class="panel" style="margin-top:1.4rem"><h3>Housekeeping</h3><p style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="save-btn" id="reset-catalogue">Reset catalogue to demo seed</button><button class="save-btn" id="clear-saved">Clear saved visit list</button></p></div>
+</div></div></div></section></main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="word" href="index.html">PLINTH</a><p>A fictional museum of light, material and memory — built as a website-development portfolio concept. Every exhibition, artwork and artist here is demo content.</p></div>
+<div><h4>Explore</h4><a href="exhibitions.html">Exhibitions</a><a href="collection.html">Collection search</a><a href="tour.html">Guided virtual tour</a><a href="journal.html">Journal</a></div>
+<div><h4>Your visit</h4><a href="planner.html">Visit planner</a><a href="visit-list.html">Saved visit list</a><a href="dashboard.html">Curator dashboard</a><a href="contact.html">Contact</a></div>
+<div><h4>Demo notes</h4><p>Demo hours: Tue–Sun, 10:00–18:00.<br>Demo address: 1 Plinth Square (fictional).<br>Imagery: Unsplash stock — licence replacements needed for commercial use.</p></div>
+</div><div class="foot-note"><span>© 2026 PLINTH — portfolio concept, not a real museum.</span><span>Saved data persists in localStorage in this browser only.</span></div></div></footer>
+<script src="assets/data.js"></script><script src="assets/app.js"></script></body></html>
