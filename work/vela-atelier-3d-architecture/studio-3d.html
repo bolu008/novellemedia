@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Studio — Vela Atelier (Portfolio Concept)</title>
+<meta name="description" content="Orbit, relight and restyle a procedural Three.js concept room: wall and floor materials, furniture palettes, layers and saved configurations.">
+<meta property="og:title" content="3D Studio — Vela Atelier (Portfolio Concept)">
+<meta property="og:description" content="Orbit, relight and restyle a procedural Three.js concept room: wall and floor materials, furniture palettes, layers and saved configurations.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='none' stroke='%231d1a16' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-style='italic' font-size='32' text-anchor='middle' fill='%239d5636'%3EV%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Portfolio concept</b> · Vela Atelier is a fictional studio · projects are concept studies · demo data only</div>
+<aside class="rail" aria-hidden="true">
+  <span class="mark">V</span>
+  <span class="vert">Vela Atelier — Spatial Architecture</span>
+  <span class="rail-no">EST. DEMO</span>
+</aside>
+<div class="shell">
+<header class="site">
+  <div class="bar">
+    <a class="wordmark" href="index.html" aria-label="Vela Atelier home">
+      <span class="name">VELA</span><span class="sub">Atelier · Spatial<br>Architecture</span>
+    </a>
+    <nav class="main" aria-label="Primary"><a href="projects.html"><span class="no">01</span>Projects</a><a href="studio-3d.html" aria-current="page"><span class="no">02</span>3D Studio</a><a href="services.html"><span class="no">03</span>Services</a><a href="process.html"><span class="no">04</span>Process</a><a href="materials.html"><span class="no">05</span>Materials</a><a href="journal.html"><span class="no">06</span>Journal</a><a href="contact.html"><span class="no">07</span>Contact</a></nav>
+    <a class="head-cta" href="consultation.html">Book a consultation</a>
+    <button class="burger" type="button" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile"><a href="projects.html">Projects<span class="no">01</span></a><a href="studio-3d.html">3D Studio<span class="no">02</span></a><a href="services.html">Services<span class="no">03</span></a><a href="process.html">Process<span class="no">04</span></a><a href="materials.html">Materials<span class="no">05</span></a><a href="journal.html">Journal<span class="no">06</span></a><a href="contact.html">Contact<span class="no">07</span></a><a href="consultation.html">Book a consultation<span class="no">08</span></a><a href="dashboard.html">Dashboard<span class="no">09</span></a></nav>
+</header>
+<main id="main">
+
+<div class="page-hero wrap" style="padding-bottom:34px">
+  <p class="crumbs"><a href="index.html">Home</a> / 3D Studio</p>
+  <h1>The 3D <em>studio</em></h1>
+  <p class="lede">A concept living space modelled entirely in code — window wall, columns, staircase, sofa, dining set and lamps. Orbit it, relight it, restyle it, save it.</p>
+</div>
+<section class="wrap" style="padding-top:6px">
+  <div class="studio-layout" data-scene-root>
+    <div><div class="stage" data-scene>
+  <div class="stage-frame">
+    <div class="stage-hud">
+      <span class="hud-chip"><span class="dot"></span>Concept room · live 3D</span>
+      <span class="hud-chip" data-hud-lighting>Day light</span>
+    </div>
+    <div class="stage-fallback">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80&auto=format&fit=crop" alt="Still image of a calm concept living room, shown when the interactive 3D model cannot load">
+      <div class="msg"><b>The 3D model could not start</b><span data-fallback-reason>Your browser could not load the interactive model. This still shows the same concept room.</span></div>
+    </div>
+  </div>
+  <div class="stage-bar">
+    <div class="ctl-group"><span class="ctl-label">View</span>
+      <div class="seg" role="group" aria-label="Preset camera views">
+        <button type="button" data-view="entry" aria-pressed="true">Entry</button>
+        <button type="button" data-view="aerial" aria-pressed="false">Aerial</button>
+        <button type="button" data-view="detail" aria-pressed="false">Detail</button>
+      </div>
+    </div>
+    <div class="ctl-group"><span class="ctl-label">Light</span>
+      <div class="seg" role="group" aria-label="Lighting mode">
+        <button type="button" data-lighting="day" aria-pressed="true">Day</button>
+        <button type="button" data-lighting="sunset" aria-pressed="false">Sunset</button>
+        <button type="button" data-lighting="night" aria-pressed="false">Night</button>
+      </div>
+    </div>
+    <div class="spacer">
+      <span class="drag-hint">Drag to orbit · Scroll to zoom</span>
+      <button type="button" class="mini-btn" data-auto-rotate aria-pressed="true">Slow orbit</button>
+      <button type="button" class="mini-btn" data-reset-scene>Reset scene</button>
+    </div>
+  </div>
+</div>
+      <p class="caption"><span>Procedural Three.js model · no external files</span><span>Drag · Scroll · Pinch</span></p>
+    </div>
+    
+<aside class="panel" aria-label="Restyle controls">
+  <h3>Restyle the room</h3>
+  <p class="sub">Every control rebuilds the model instantly. Save the version that feels like yours — it is stored only in this browser.</p>
+  <div class="ctl-block"><h4>Wall finish</h4>
+    <div class="swatches">
+      <button type="button" class="swatch" data-wall="plaster" aria-pressed="true" aria-label="Warm plaster" title="Warm plaster" style="background:#ece4d4"></button>
+      <button type="button" class="swatch" data-wall="stone" aria-pressed="false" aria-label="Stone grey" title="Stone grey" style="background:#b9b2a4"></button>
+      <button type="button" class="swatch" data-wall="clay" aria-pressed="false" aria-label="Clay wash" title="Clay wash" style="background:#bf8663"></button>
+      <button type="button" class="swatch" data-wall="sage" aria-pressed="false" aria-label="Sage" title="Sage" style="background:#9aa184"></button>
+      <button type="button" class="swatch" data-wall="ink" aria-pressed="false" aria-label="Ink" title="Ink" style="background:#35312c"></button>
+    </div><p class="swatch-name" data-wall-name>Wall · <b>Warm plaster</b></p>
+  </div>
+  <div class="ctl-block"><h4>Floor material</h4>
+    <div class="swatches">
+      <button type="button" class="swatch" data-floor="oak" aria-pressed="true" aria-label="Pale oak" title="Pale oak" style="background:repeating-linear-gradient(0deg,#c8a97e 0 6px,#b99568 6px 7px)"></button>
+      <button type="button" class="swatch" data-floor="walnut" aria-pressed="false" aria-label="Walnut" title="Walnut" style="background:repeating-linear-gradient(0deg,#6b4a33 0 6px,#573b29 6px 7px)"></button>
+      <button type="button" class="swatch" data-floor="travertine" aria-pressed="false" aria-label="Travertine" title="Travertine" style="background:linear-gradient(135deg,#e2d4ba,#cdbb98)"></button>
+      <button type="button" class="swatch" data-floor="concrete" aria-pressed="false" aria-label="Polished concrete" title="Polished concrete" style="background:linear-gradient(135deg,#b5b0a6,#97928a)"></button>
+    </div><p class="swatch-name" data-floor-name>Floor · <b>Pale oak</b></p>
+  </div>
+  <div class="ctl-block"><h4>Furniture palette</h4>
+    <div class="swatches">
+      <button type="button" class="swatch" data-palette="linen" aria-pressed="true" aria-label="Linen and oak" title="Linen and oak" style="background:linear-gradient(135deg,#ddd2bd 55%,#a15c3b 55%)"></button>
+      <button type="button" class="swatch" data-palette="terracotta" aria-pressed="false" aria-label="Terracotta" title="Terracotta" style="background:linear-gradient(135deg,#b06a45 55%,#e8dcc4 55%)"></button>
+      <button type="button" class="swatch" data-palette="olive" aria-pressed="false" aria-label="Olive and brass" title="Olive and brass" style="background:linear-gradient(135deg,#6a7052 55%,#a8824f 55%)"></button>
+      <button type="button" class="swatch" data-palette="charcoal" aria-pressed="false" aria-label="Charcoal" title="Charcoal" style="background:linear-gradient(135deg,#3c3a37 55%,#c9b48f 55%)"></button>
+    </div><p class="swatch-name" data-palette-name>Palette · <b>Linen &amp; oak</b></p>
+  </div>
+  <div class="ctl-block"><h4>Furniture layers</h4>
+    <div class="switch-row"><span>Seating</span><button type="button" class="switch" role="switch" aria-checked="true" data-layer="seating" aria-label="Toggle seating layer"></button></div>
+    <div class="switch-row"><span>Dining &amp; island</span><button type="button" class="switch" role="switch" aria-checked="true" data-layer="dining" aria-label="Toggle dining layer"></button></div>
+    <div class="switch-row"><span>Lamps &amp; pendants</span><button type="button" class="switch" role="switch" aria-checked="true" data-layer="lighting" aria-label="Toggle lighting fixtures layer"></button></div>
+    <div class="switch-row"><span>Decor &amp; plants</span><button type="button" class="switch" role="switch" aria-checked="true" data-layer="decor" aria-label="Toggle decor layer"></button></div>
+  </div>
+  <div class="ctl-block"><h4>Save this configuration</h4>
+    <div class="save-row">
+      <label class="skip" for="cfg-name" style="position:absolute">Configuration name</label>
+      <input type="text" id="cfg-name" data-config-name placeholder="Name it — e.g. Evening in clay" maxlength="48">
+    </div>
+    <button type="button" class="btn solid" data-save-config>Save to dashboard</button>
+    <p class="feedback" data-save-feedback role="status"></p>
+    <p class="small muted" style="margin-top:14px">Saved configurations appear in your <a class="textlink" href="dashboard.html">dashboard</a>, where they can be reopened here or deleted.</p>
+  </div>
+</aside>
+  </div>
+</section>
+<section class="wrap" style="padding-top:10px">
+  <div class="sec-head rv"><span class="no">01</span><h2>How to <em>read</em> the room</h2><p class="aside">Three habits from the studio's process, rehearsed on this model.</p></div>
+  <div class="principles rv">
+    <div class="principle"><span class="glyph">i.</span><h3>Start at the entry view</h3><p>Judge the first three steps: what the window wall promises, where the eye lands, how the staircase pulls you deeper.</p></div>
+    <div class="principle"><span class="glyph">ii.</span><h3>Check the aerial plan</h3><p>From above, zoning should read without walls — seating held by the rug, dining by the pendants, work at the island.</p></div>
+    <div class="principle"><span class="glyph">iii.</span><h3>Finish at night</h3><p>Switch the lamps on and the hour to night. If the room still composes itself in pools of light, the scheme is honest.</p></div>
+  </div>
+  <p style="margin-top:44px;display:flex;gap:14px;flex-wrap:wrap" class="rv">
+    <a class="btn solid" href="consultation.html">Discuss a real room <span class="arr">→</span></a>
+    <a class="btn" href="dashboard.html">Your saved configurations</a>
+  </p>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="name">VELA ATELIER</span>
+        <p>A fictional spatial architecture studio, created as a portfolio concept. Every project shown is a concept study — no clients, testimonials or results are claimed.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="projects.html">Concept projects</a></li>
+        <li><a href="studio-3d.html">Interactive 3D studio</a></li>
+        <li><a href="materials.html">Materials library</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul></div>
+      <div><h4>Studio</h4><ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="consultation.html">Book a consultation</a></li>
+        <li><a href="dashboard.html">Your dashboard</a></li>
+      </ul></div>
+      <div><h4>Demo notes</h4><ul>
+        <li>Saved rooms &amp; bookings live in your browser (localStorage)</li>
+        <li>Stock imagery via Unsplash — license before commercial use</li>
+        <li><a href="contact.html">Contact (demo form)</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Vela Atelier — portfolio concept</span>
+      <span>Concept studies · Demo data · No real commissions</span>
+    </div>
+  </div>
+</footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+<script src="assets/scene3d.js"></script>
+</body>
+</html>

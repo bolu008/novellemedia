@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a Shoe from Pure Geometry — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="How the KYNETIC VOLT-01 is built procedurally in the browser with Three.js geometry.">
+<meta property="og:title" content="Building a Shoe from Pure Geometry — KYNETIC">
+<meta property="og:description" content="How the KYNETIC VOLT-01 is built procedurally in the browser with Three.js geometry.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html" aria-current="page">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / <a href="lookbook.html">Journal</a> / Geometry story</p>
+<p class="mono volt">Journal · Design · 4 min read</p>
+<h1 style="max-width:14ch">Building a shoe from <span class="outline">pure geometry</span></h1>
+</div></section>
+<section class="block" style="padding-top:2rem"><div class="wrap">
+<figure style="margin-bottom:3rem;clip-path:polygon(0 0,100% 3%,100% 100%,0 97%)">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1600&q=80&auto=format&fit=crop" alt="Concept runner sneaker in motion (stock photo)" style="width:100%;aspect-ratio:21/9;object-fit:cover">
+</figure>
+<article class="article">
+<p>Most product pages show you a photograph and ask you to imagine the rest. The KYNETIC concept flips that: the hero shoe is a small piece of software. When you drag the VOLT-01, you are rotating geometry that your browser assembled a second earlier — no model file, no video, no trick.</p>
+<h2>Profiles first</h2>
+<p>Every major volume starts as a flat side profile, the way a footwear designer sketches a last. The outsole profile carries the toe spring; the midsole stripe sits proud so its accent colour reads from across the room; the upper profile climbs from the toe box to the ankle collar in one confident sweep. Extrude those profiles with generous bevels and the slab edges melt into something that reads as foam and knit.</p>
+<blockquote>A colourway is just a material swap — so why not let people swap it?</blockquote>
+<h2>The blade and the laces</h2>
+<p>The signature side blade is a single swept shape mirrored onto both flanks, which is why it recolours instantly with the accent material. Laces are tubes threaded between eyelet points along the tongue slope, crossing the way real laces cross. Small details — the heel air units, the pull tab, the tongue label — sell the scale.</p>
+<h2>Honest by design</h2>
+<p>KYNETIC is a portfolio concept, and the site says so on every page. Prices are demo prices, checkout issues a demo reference, and the photography is stock standing in for a production shoot. The point is to prove the interaction: configure in 3D, price in real time, bag the exact build, check out, and read the order back from a dashboard.</p>
+<p>If WebGL or the Three.js CDN is unavailable, the studio degrades to a product photo with a clear message — and the configurator, pricing and bag keep working. Good product design is what happens when the fancy part fails.</p>
+<p style="margin-top:2.4rem"><a class="btn" href="studio.html"><span>Try the 3D Studio →</span></a></p>
+</article>
+<div class="sec-head" style="margin-top:4.6rem"><div><span class="sec-num">More stories</span><h2>Keep <span class="outline">reading</span></h2></div></div>
+<div class="grid c3">
+<article class="jcard"><img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80&auto=format&fit=crop" alt="Colourful sneaker wall (stock photo)"><div class="jb"><p class="mono volt">Colour</p><h3>Colourway psychology, volt edition</h3><p>How one electric accent carries an identity.</p><p style="margin-top:1rem"><a class="mono volt" href="lookbook.html">All stories →</a></p></div></article>
+<article class="jcard"><img src="https://images.unsplash.com/photo-1449505278894-297fdb3edbc1?w=800&q=80&auto=format&fit=crop" alt="Runner preparing for a run (stock photo)"><div class="jb"><p class="mono volt">Fit</p><h3>The 10-second fit check</h3><p>Thumb width, heel slip and when to size up.</p><p style="margin-top:1rem"><a class="mono volt" href="size-guide.html">Check your size →</a></p></div></article>
+<article class="jcard"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop" alt="Sneakers styled with streetwear (stock photo)"><div class="jb"><p class="mono volt">Process</p><h3>From spin to bag in 30 seconds</h3><p>Designing a configurator people finish.</p><p style="margin-top:1rem"><a class="mono volt" href="studio.html">Try the studio →</a></p></div></article>
+</div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+
+</body></html>

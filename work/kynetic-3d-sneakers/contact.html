@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact & FAQ — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="Contact the KYNETIC concept lab and read honest answers about the 3D studio and demo store.">
+<meta property="og:title" content="Contact & FAQ — KYNETIC">
+<meta property="og:description" content="Contact the KYNETIC concept lab and read honest answers about the 3D studio and demo store.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / Contact &amp; FAQ</p>
+<h1>Talk to <span class="outline">the Lab</span></h1>
+<p>Questions about the concept, the 3D studio or building something like this for a real brand? Send the demo form — it validates and issues a reference, but nothing leaves your browser.</p>
+</div></section>
+<section class="block" style="padding-top:2.6rem"><div class="wrap split" style="align-items:start">
+<div class="reveal">
+<form id="contact-form" novalidate>
+<div class="form-row">
+<div class="field"><label for="ct-name">Name</label><input id="ct-name" name="name" autocomplete="name" required><p class="err">Tell us your name.</p></div>
+<div class="field"><label for="ct-email">Email</label><input id="ct-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><p class="err">Enter a valid email address.</p></div>
+</div>
+<div class="field"><label for="ct-topic">Topic</label>
+<select id="ct-topic" name="topic" required>
+<option value="">Choose a topic…</option>
+<option>3D studio question</option><option>Demo order help</option>
+<option>Sizing advice</option><option>Build me a site like this</option><option>Something else</option>
+</select><p class="err">Pick a topic so we can route it (in this demo, nowhere).</p></div>
+<div class="field"><label for="ct-msg">Message</label>
+<textarea id="ct-msg" name="message" rows="5" data-min="12" placeholder="Tell us what you are thinking…" required></textarea>
+<p class="err">Give us at least a sentence (12+ characters).</p></div>
+<button class="btn" type="submit"><span>Send demo message →</span></button>
+</form>
+<div id="contact-done" hidden style="margin-top:1.6rem"></div>
+<div class="panel" style="margin-top:2.2rem">
+<p class="mono volt">Concept contact details</p>
+<p style="margin-top:.8rem">hello@kynetic.example<br>Studio hours: whenever the render finishes<br>Response time: demo-immediate, real-never</p>
+</div>
+</div>
+<div class="reveal d1">
+<h2 style="font-family:var(--disp);font-size:2.4rem;text-transform:uppercase;margin-bottom:1.2rem">Frequently asked</h2>
+<div class="faq">
+<details open><summary>Is KYNETIC real?</summary><p class="fa">No — it is a fictional brand and a portfolio concept demonstrating 3D configuration and e-commerce development. Every page is labelled, prices are demo prices, and no orders can be placed for real.</p></details>
+<details><summary>How does the 3D configurator work?</summary><p class="fa">The VOLT-01 is assembled in your browser from Three.js geometry: extruded sole and upper profiles, blade side panels, tube laces, collar and air units. Colourways and finishes swap materials live; pricing updates with every choice.</p></details>
+<details><summary>What happens at checkout?</summary><p class="fa">A three-step demo: validated details, delivery choice, demo card fields (never enter a real card), promo codes like VOLT10, live totals and a confirmation reference saved to the orders dashboard in your browser.</p></details>
+<details><summary>Where is my data stored?</summary><p class="fa">Only in your browser's localStorage — bag, wishlist and demo orders. Clear them any time from the orders page or your browser settings. A production version would use a real backend, payments provider and order system.</p></details>
+<details><summary>What if 3D fails to load?</summary><p class="fa">You will see a product photo and an honest message instead. Configuration, pricing, cart and checkout keep working without WebGL or the CDN.</p></details>
+<details><summary>Can I get a site like this?</summary><p class="fa">That is exactly what this concept is for. Use the form topic “Build me a site like this” in a production version — here it simply proves the form works.</p></details>
+</div>
+</div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!KY.validateForm(e.target)) return;
+    var data = Object.fromEntries(new FormData(e.target).entries());
+    var ref = 'MSG-' + Math.random().toString(36).slice(2, 8).toUpperCase();
+    var done = document.getElementById('contact-done');
+    done.hidden = false;
+    done.innerHTML = '<div class="success"><p class="mono volt">Demo message received</p>' +
+      '<p class="ref" style="font-size:1.8rem">' + ref + '</p>' +
+      '<p style="color:var(--mut)">Thanks, ' + KY.esc(data.name) + ' — topic “' + KY.esc(data.topic) +
+      '”. Nothing was sent anywhere; this reference proves the form flow end to end.</p></div>';
+    e.target.reset();
+    done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+});
+</script>
+</body></html>

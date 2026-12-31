@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Sneaker Lab — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="KYNETIC portfolio concept: configure the VOLT-01 sneaker in live 3D and shop a fully working demo store.">
+<meta property="og:title" content="3D Sneaker Lab — KYNETIC">
+<meta property="og:description" content="KYNETIC portfolio concept: configure the VOLT-01 sneaker in live 3D and shop a fully working demo store.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="hero"><div class="ghost-word" aria-hidden="true">VOLT-01</div>
+<div class="wrap hero-grid" id="hero-config">
+<div>
+<p class="kicker mono"><i></i> SS27 Concept Drop · Built in 3D, live in your browser</p>
+<h1 class="display">Spin it.<br><span class="outline">Style it.</span><br>Ship<span class="slash">/</span>it.</h1>
+<p class="lede">KYNETIC is a fictional sneaker lab with one very real trick: the VOLT-01 on the right is not a photo or a video. It is a 3D model built from geometry, rendered live. Drag it, recolour it, change the finish — then add your build to the demo bag.</p>
+<div class="hero-ctas">
+<a class="btn" href="studio.html"><span>Open 3D Studio →</span></a>
+<a class="btn ghost" href="shop.html"><span>Shop the drop</span></a>
+</div>
+<div class="hero-meta">
+<div><b>6</b><span>Colourways</span></div>
+<div><b>3</b><span>Finishes</span></div>
+<div><b>360°</b><span>Real-time 3D</span></div>
+<div><b>Demo</b><span>Prices &amp; checkout</span></div>
+</div>
+</div>
+<div>
+<div class="stage" id="stage">
+<span class="drag-hint">Drag to rotate · Scroll / pinch to zoom</span>
+<span class="live-tag">LIVE 3D</span>
+<div class="viewer" id="viewer">
+<div class="fallback"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80&auto=format&fit=crop" alt="KYNETIC VOLT-01 concept sneaker (stock photo fallback)">
+<div class="fb-card"><p class="mono volt">3D viewer loading…</p>
+<p data-fallback-msg style="color:var(--mut);margin-top:.5rem">Building the VOLT-01 from geometry in your browser. If WebGL or the CDN is unavailable, this photo stands in and the configurator still works.</p></div></div>
+</div>
+<div class="stage-bar">
+<div class="price"><small>VOLT-01 CUSTOM · DEMO</small><span data-out="price">$189</span></div>
+<div>
+<p class="config-label" style="margin:0 0 .45rem">Colourway <output data-out="cw">Volt Strike</output></p>
+<div class="swatches" role="group" aria-label="Choose a colourway"><button type="button" class="swatch" data-cw aria-pressed="true" aria-label="Colourway Volt Strike"><span style="background:#c6f135"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Crimson Rush"><span style="background:#d7263d"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Cobalt Surge"><span style="background:#2451e6"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Bone White"><span style="background:#ede6da"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Triple Black"><span style="background:#1b1b20"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Sunset Fade"><span style="background:#ff7a1a"></span></button></div>
+</div>
+<div style="margin-left:auto;display:flex;gap:.6rem;flex-wrap:wrap">
+<button type="button" class="opt" data-autorotate aria-pressed="true">Auto-rotate</button>
+<button type="button" class="btn sm" data-add-config><span>Add my build +</span></button>
+</div>
+</div></div>
+</div>
+</div></section>
+<div class="marquee" aria-hidden="true"><div class="track"><span>New drop: VOLT-01 <i aria-hidden="true">◆</i></span><span>Configure in 3D <i aria-hidden="true">◆</i></span><span>Demo store — no real orders <i aria-hidden="true">◆</i></span><span>Free demo shipping over $150 <i aria-hidden="true">◆</i></span><span>SS27 concept <i aria-hidden="true">◆</i></span><span>New drop: VOLT-01 <i aria-hidden="true">◆</i></span><span>Configure in 3D <i aria-hidden="true">◆</i></span><span>Demo store — no real orders <i aria-hidden="true">◆</i></span><span>Free demo shipping over $150 <i aria-hidden="true">◆</i></span><span>SS27 concept <i aria-hidden="true">◆</i></span></div></div>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">01 / Featured drops</span><h2>This week's<br><span class="outline">heat</span></h2></div>
+<a class="btn ghost sm" href="shop.html"><span>View all 12 →</span></a></div>
+<div class="grid c3">
+<article class="drop reveal"><span class="num">01</span><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1100&q=80&auto=format&fit=crop" alt="Red concept runner sneaker in motion (stock photo)">
+<div class="db"><p class="mono volt">Runner · Configurable in 3D</p><h3>VOLT-01 Kinetic</h3>
+<p style="color:#d8d8de;margin:.5rem 0 1.1rem">The flagship. Six colourways, three finishes, your call.</p>
+<a class="btn sm" href="studio.html"><span>Build yours</span></a></div></article>
+<article class="drop reveal d1"><span class="num">02</span><img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=1100&q=80&auto=format&fit=crop" alt="Crimson high-top court sneaker (stock photo)">
+<div class="db"><p class="mono volt">Court · Limited concept</p><h3>Crimson Rush</h3>
+<p style="color:#d8d8de;margin:.5rem 0 1.1rem">Low-cut court energy in full-volume red.</p>
+<a class="btn sm" href="product.html?id=crimson-rush"><span>View shoe</span></a></div></article>
+<article class="drop reveal d2"><span class="num">03</span><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=1100&q=80&auto=format&fit=crop" alt="Solar yellow trail sneaker on a bright background (stock photo)">
+<div class="db"><p class="mono volt">Trail · New concept</p><h3>Solar Flare GTX</h3>
+<p style="color:#d8d8de;margin:.5rem 0 1.1rem">Lugged, loud and weather-shell ready.</p>
+<a class="btn sm" href="product.html?id=solar-flare"><span>View shoe</span></a></div></article>
+</div></div></section>
+<section class="block light" style="padding-top:4.4rem"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">02 / Collections</span><h2>Pick your<br><span class="outline">lane</span></h2></div>
+<a class="btn dark sm" href="collections.html"><span>All collections →</span></a></div>
+<div class="grid c4">
+<a class="tile reveal" href="shop.html?cat=Runner"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop" alt="Runner sneakers collection (stock photo)"><div class="tb"><p class="go">Shop Runner →</p><h3>Runner</h3></div></a>
+<a class="tile reveal d1" href="shop.html?cat=Court"><img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?w=800&q=80&auto=format&fit=crop" alt="Court sneakers collection (stock photo)"><div class="tb"><p class="go">Shop Court →</p><h3>Court</h3></div></a>
+<a class="tile reveal d2" href="shop.html?cat=Street"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop" alt="Street sneakers collection (stock photo)"><div class="tb"><p class="go">Shop Street →</p><h3>Street</h3></div></a>
+<a class="tile reveal d3" href="shop.html?cat=Trail"><img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80&auto=format&fit=crop" alt="Trail sneakers collection (stock photo)"><div class="tb"><p class="go">Shop Trail →</p><h3>Trail</h3></div></a>
+</div></div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">03 / Bestsellers</span><h2>Most wanted<br><span class="outline">(demo)</span></h2></div>
+<p class="muted" style="max-width:34ch">Quick-add drops a US 9 in your bag. Open a shoe for sizes, gallery and details.</p></div>
+<div class="grid c4" id="bestsellers"></div>
+</div></section>
+<section class="block light"><div class="wrap split">
+<div class="media reveal"><img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=1200&q=80&auto=format&fit=crop" alt="Sneaker worn on foot, side profile (stock photo)"></div>
+<div class="reveal d1"><span class="sec-num">04 / The tech story</span>
+<h2 style="font-family:var(--disp);font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:.95;text-transform:uppercase">Engineered<br><span style="color:transparent;-webkit-text-stroke:1.6px var(--ink)">like a concept,</span><br>finished like a product</h2>
+<p class="muted" style="margin-top:1.1rem;max-width:52ch">Every KYNETIC silhouette starts as geometry — sole profile, upper volume, blade panel, lace path — before it ever becomes a render. The same model you spin in the studio is the design system behind the whole range.</p>
+<ul class="spec-list">
+<li><b>Kinetic Foam</b><span>Sculpted midsole geometry with a visible heel air unit.</span></li>
+<li><b>Blade Panel</b><span>The signature side sweep, recoloured live in 3D.</span></li>
+<li><b>Knit Shell</b><span>Matte, gloss or metallic finish — priced as you build.</span></li>
+<li><b>Lock Lacing</b><span>Crossed-tube lace path over a padded tongue.</span></li>
+</ul>
+<p style="margin-top:1.6rem"><a class="btn dark" href="article.html"><span>Read the design story</span></a></p>
+</div></div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">05 / 3D Studio</span><h2>How the<br><span class="outline">studio works</span></h2></div>
+<a class="btn sm" href="studio.html"><span>Launch studio →</span></a></div>
+<div class="steps">
+<div class="step reveal"><span class="n">01</span><h3>Spin the shoe</h3><p>Drag to rotate, scroll or pinch to zoom. Toggle auto-rotate, reset the camera, or save a PNG snapshot of your build.</p></div>
+<div class="step reveal d1"><span class="n">02</span><h3>Make it yours</h3><p>Six colourways, three material finishes and five lace options update the 3D materials and the demo price in real time.</p></div>
+<div class="step reveal d2"><span class="n">03</span><h3>Bag the build</h3><p>Pick a size and quantity, add your exact configuration to the bag, and run the full demo checkout with a confirmation reference.</p></div>
+</div></div></section>
+<div class="marquee rev" aria-hidden="true"><div class="track"><span>Lookbook SS27 <i aria-hidden="true">◆</i></span><span>Shot on the street <i aria-hidden="true">◆</i></span><span>Concept editorial <i aria-hidden="true">◆</i></span><span>No real shoes were sold <i aria-hidden="true">◆</i></span><span>Lookbook SS27 <i aria-hidden="true">◆</i></span><span>Shot on the street <i aria-hidden="true">◆</i></span><span>Concept editorial <i aria-hidden="true">◆</i></span><span>No real shoes were sold <i aria-hidden="true">◆</i></span></div></div>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">06 / Lookbook</span><h2>On feet,<br><span class="outline">in the wild</span></h2></div>
+<a class="btn ghost sm" href="lookbook.html"><span>Full lookbook →</span></a></div>
+<div class="strip">
+<figure><img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=900&q=80&auto=format&fit=crop" alt="White sneakers walking on pavement (stock photo)"><figcaption>Look 01 — Retro Wave '84</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=900&q=80&auto=format&fit=crop" alt="Cobalt blue high-top sneaker (stock photo)"><figcaption>Look 02 — Cobalt Surge</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=900&q=80&auto=format&fit=crop" alt="Row of colourful sneakers (stock photo)"><figcaption>Look 03 — Pulse Knit wall</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=900&q=80&auto=format&fit=crop" alt="Minimal white sneakers from above (stock photo)"><figcaption>Look 04 — Studio White</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=900&q=80&auto=format&fit=crop" alt="Black sneaker in low light (stock photo)"><figcaption>Look 05 — Triple Black</figcaption></figure>
+</div></div></section>
+<section class="block light"><div class="wrap split">
+<div class="reveal"><span class="sec-num">07 / Size &amp; fit</span>
+<h2 style="font-family:var(--disp);font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:.95;text-transform:uppercase">Between sizes?<br><span style="color:transparent;-webkit-text-stroke:1.6px var(--ink)">Size up.</span></h2>
+<p class="muted" style="margin:1.1rem 0 1.6rem;max-width:50ch">KYNETIC runners run snug through the midfoot. Convert US / UK / EU / centimetres in seconds and check the full chart before you bag a build.</p>
+<a class="btn dark" href="size-guide.html"><span>Open size guide</span></a></div>
+<div class="media reveal d1"><img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=1200&q=80&auto=format&fit=crop" alt="White court sneaker product shot (stock photo)"></div>
+</div></section>
+<section class="block"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">08 / Journal</span><h2>Notes from<br><span class="outline">the lab</span></h2></div>
+<a class="btn ghost sm" href="lookbook.html"><span>All stories →</span></a></div>
+<div class="grid c3">
+<article class="jcard reveal"><img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=800&q=80&auto=format&fit=crop" alt="Crimson court sneaker editorial shot (stock photo)"><div class="jb"><p class="mono volt">Design · 4 min</p><h3>Building a shoe from pure geometry</h3><p>Why the VOLT-01 exists as code first and footwear second.</p><p style="margin-top:1rem"><a class="mono volt" href="article.html">Read story →</a></p></div></article>
+<article class="jcard reveal d1"><img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&q=80&auto=format&fit=crop" alt="Sneakers styled with streetwear (stock photo)"><div class="jb"><p class="mono volt">Culture · 3 min</p><h3>Colourway psychology, volt edition</h3><p>How one electric accent carries an entire identity.</p><p style="margin-top:1rem"><a class="mono volt" href="article.html">Read story →</a></p></div></article>
+<article class="jcard reveal d2"><img src="https://images.unsplash.com/photo-1449505278894-297fdb3edbc1?w=800&q=80&auto=format&fit=crop" alt="Runner tying laces before a run (stock photo)"><div class="jb"><p class="mono volt">Fit · 3 min</p><h3>The 10-second fit check</h3><p>Thumb width, heel slip and when to size up.</p><p style="margin-top:1rem"><a class="mono volt" href="size-guide.html">Check your size →</a></p></div></article>
+</div></div></section>
+<section class="block light"><div class="wrap split" style="align-items:start">
+<div class="reveal"><span class="sec-num">09 / FAQ</span>
+<h2 style="font-family:var(--disp);font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:.95;text-transform:uppercase">Quick<br><span style="color:transparent;-webkit-text-stroke:1.6px var(--ink)">answers</span></h2>
+<p class="muted" style="margin-top:1rem;max-width:42ch">Straight answers about the concept, the 3D studio and the demo checkout.</p>
+<p style="margin-top:1.4rem"><a class="btn dark sm" href="contact.html"><span>Contact &amp; full FAQ</span></a></p></div>
+<div class="faq reveal d1">
+<details><summary>Is KYNETIC a real brand?</summary><p class="fa">No. KYNETIC is a fictional brand created as a portfolio concept to demonstrate 3D product configuration and e-commerce development. No shoes exist and nothing can be bought here.</p></details>
+<details><summary>Is the 3D shoe a real model file?</summary><p class="fa">It is built procedurally in your browser from geometry — extruded sole and upper profiles, blade side panels, tube laces, collar and air units — rendered with Three.js. No external model files are loaded.</p></details>
+<details><summary>Does checkout take payment?</summary><p class="fa">Never. Checkout is a labelled demo: it validates the form, applies promo codes, totals your bag and issues a demo confirmation reference stored only in your browser.</p></details>
+<details><summary>What if 3D does not load?</summary><p class="fa">You get a product photo and a clear message instead. Colourways, finishes, pricing, cart and checkout all keep working without WebGL.</p></details>
+</div></div></section>
+<section class="block"><div class="wrap" style="text-align:center">
+<span class="sec-num reveal">10 / Drop list</span>
+<h2 class="reveal" style="font-family:var(--disp);font-size:clamp(2.6rem,6vw,5rem);line-height:.93;text-transform:uppercase">First to know.<br><span class="outline" style="color:transparent;-webkit-text-stroke:2px var(--paper)">Never spammed.</span></h2>
+<p class="muted reveal" style="margin:1.2rem auto 2rem;max-width:48ch">Join the demo drop list for concept releases and studio experiments. No email is actually sent or stored on a server.</p>
+<form class="newsletter reveal" data-newsletter style="max-width:620px;margin-inline:auto" novalidate>
+<label class="mono" for="nl-email" style="position:absolute;left:-999px">Email address</label>
+<input id="nl-email" type="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn" type="submit"><span>Join drop list</span></button>
+</form></div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/config.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  KY_CONFIG.init(document.getElementById('hero-config'));
+  var picks = ['volt-01','bone-court','pulse-knit','airborne'];
+  document.getElementById('bestsellers').innerHTML = picks.map(function (id) { return KY.cardHTML(KY.byId(id)); }).join('');
+  KY.bindCards(document.getElementById('bestsellers'));
+});
+</script>
+<script type="module">
+import { initViewer } from './assets/viewer.js';
+try {
+  const v = initViewer(document.getElementById('viewer'));
+  window.KY_VIEWER = v;
+  document.getElementById('stage').classList.add('ready');
+  const apply = () => {
+    const c = window.KY_CURRENT_CONFIG;
+    if (c) { v.setColorway(c.cw); v.setFinish(c.finish); v.setLace(c.laceHex); }
+    const t = document.querySelector('[data-autorotate]');
+    if (t) v.setAutoRotate(t.getAttribute('aria-pressed') === 'true');
+  };
+  apply();
+  document.addEventListener('ky:config', apply);
+} catch (e) {
+  document.querySelectorAll('[data-fallback-msg]').forEach(el => {
+    el.textContent = 'The live 3D viewer could not start (WebGL unavailable). You can still configure colours, finish, laces and size — pricing and the bag work as normal.';
+  });
+}
+</script>
+</body></html>

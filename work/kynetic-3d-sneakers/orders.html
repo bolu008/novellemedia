@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orders Dashboard — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="Read back, cancel or clear KYNETIC demo orders stored in your browser.">
+<meta property="og:title" content="Orders Dashboard — KYNETIC">
+<meta property="og:description" content="Read back, cancel or clear KYNETIC demo orders stored in your browser.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / Orders</p>
+<h1>Orders <span class="outline">Dashboard</span></h1>
+<p>Demo orders saved in this browser, read back live. Cancel an order, clear the history, or head to the studio to place another.</p>
+</div></section>
+<section class="block" style="padding-top:2.4rem"><div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem">
+<p class="mono" id="orders-count" role="status" style="color:var(--mut)"></p>
+<button class="btn ghost sm" type="button" id="clear-orders"><span>Clear all demo orders</span></button>
+</div>
+<div id="orders-list"></div>
+<div class="empty" id="orders-empty" hidden><span class="big">No demo orders yet</span>
+<p>Configure a VOLT-01 in 3D, run the demo checkout, and your confirmation will land here.</p>
+<p style="margin-top:1.2rem"><a class="btn sm" href="studio.html"><span>Open 3D Studio</span></a>
+<a class="btn ghost sm" href="shop.html"><span>Shop the drop</span></a></p></div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function render() {
+    var orders = KY.load(KY.KEYS.orders, []);
+    var list = document.getElementById('orders-list');
+    document.getElementById('orders-empty').hidden = orders.length > 0;
+    document.getElementById('clear-orders').style.display = orders.length ? '' : 'none';
+    document.getElementById('orders-count').textContent = orders.length
+      ? orders.length + ' demo order(s) stored in this browser' : 'Nothing stored yet';
+    list.innerHTML = orders.map(function (o, idx) {
+      var cancelled = o.status === 'Cancelled (demo)';
+      var items = o.items.map(function (i) {
+        return '<div class="sum-item"><span>' + KY.esc(i.name) + '<br><span class="mono" style="color:var(--mut)">' +
+          KY.esc(i.meta || '') + ' · US ' + KY.esc(i.size) + ' × ' + i.qty + '</span></span><strong>' + KY.money(i.price * i.qty) + '</strong></div>';
+      }).join('');
+      return '<article class="order"><div class="head"><div>' +
+        '<h2 style="font-family:var(--disp);font-size:1.6rem;letter-spacing:.04em">' + KY.esc(o.ref) + '</h2>' +
+        '<p class="mono" style="color:var(--mut)">' + new Date(o.date).toLocaleString() + (o.name ? ' · ' + KY.esc(o.name) : '') + '</p></div>' +
+        '<span class="status' + (cancelled ? ' cancelled' : '') + '">' + KY.esc(o.status) + '</span></div>' +
+        '<div style="margin:1.1rem 0">' + items + '</div>' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">' +
+        '<p class="muted">' + KY.esc(o.shipping || 'standard') + ' demo shipping' + (o.promo ? ' · promo ' + KY.esc(o.promo) : '') +
+        ' · Total <strong style="color:var(--paper)">' + KY.money(o.total) + '</strong> (demo)</p>' +
+        (cancelled ? '' : '<button type="button" class="opt" data-cancel="' + idx + '">Cancel demo order</button>') +
+        '</div></article>';
+    }).join('');
+    list.querySelectorAll('[data-cancel]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var orders = KY.load(KY.KEYS.orders, []);
+        orders[Number(b.dataset.cancel)].status = 'Cancelled (demo)';
+        KY.save(KY.KEYS.orders, orders);
+        KY.toast('Demo order cancelled.');
+        render();
+      });
+    });
+  }
+  document.getElementById('clear-orders').addEventListener('click', function () {
+    KY.save(KY.KEYS.orders, []);
+    KY.toast('Demo order history cleared from this browser.');
+    render();
+  });
+  render();
+});
+</script>
+</body></html>

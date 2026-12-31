@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoe Detail — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="KYNETIC concept sneaker detail: gallery, size selection, wishlist and demo add-to-bag.">
+<meta property="og:title" content="Shoe Detail — KYNETIC">
+<meta property="og:description" content="KYNETIC concept sneaker detail: gallery, size selection, wishlist and demo add-to-bag.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html" aria-current="page">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="page-hero" style="padding-bottom:1.6rem"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span id="crumb-name">Shoe</span></p>
+</div></section>
+<section class="block" style="padding-top:1rem"><div class="wrap">
+<div class="product-grid">
+<div class="gallery">
+<div class="main"><img id="g-main" src="" alt=""></div>
+<div class="thumbs" id="g-thumbs" role="group" aria-label="Product gallery"></div>
+<p class="mono" style="color:var(--mut);margin-top:1rem">Stock photography for concept presentation — final product imagery would be shot for production.</p>
+</div>
+<div>
+<p class="mono volt" id="p-cat"></p>
+<h1 id="p-name" style="font-family:var(--disp);font-size:clamp(2.4rem,5vw,4rem);line-height:.95;text-transform:uppercase;margin:.5rem 0"></h1>
+<p class="price-tag" style="font-size:2rem"><span id="p-price"></span> <small>DEMO PRICE</small></p>
+<p class="muted" id="p-blurb" style="margin:1.1rem 0 1.6rem;max-width:52ch"></p>
+<p class="config-label">Select size (US) <output id="size-out">Not selected</output></p>
+<div class="size-grid" id="size-grid" role="group" aria-label="Choose a size"></div>
+<p class="err" id="size-err" role="alert" style="display:none;color:#ff7a6e;margin-top:.6rem">Pick a size first — or check the <a href="size-guide.html" style="text-decoration:underline">size guide</a>.</p>
+<div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:1.7rem">
+<span class="qty"><button type="button" id="q-dec" aria-label="Decrease quantity">−</button><output id="q-out">1</output><button type="button" id="q-inc" aria-label="Increase quantity">+</button></span>
+<button class="btn" type="button" id="p-add"><span>Add to bag +</span></button>
+<button class="opt" type="button" id="p-wish" aria-pressed="false">♥ Wishlist</button>
+</div>
+<p style="margin-top:1.3rem"><a class="mono volt" href="studio.html">Prefer it custom? Configure the VOLT-01 in 3D →</a></p>
+<div class="faq" style="margin-top:2.2rem">
+<details open><summary>Details</summary><p class="fa" id="p-details"></p></details>
+<details><summary>Demo shipping &amp; returns</summary><p class="fa">This is a portfolio concept: no orders ship and no payment is taken. In a production store this section would carry real delivery windows, returns policy and carrier tracking.</p></details>
+<details><summary>Materials (concept)</summary><p class="fa">Knit-look upper, sculpted foam midsole, rubber-look outsole. Material callouts are part of the fictional product story for presentation.</p></details>
+</div>
+</div></div>
+<div class="sec-head" style="margin-top:4.6rem"><div><span class="sec-num">Keep looking</span><h2>Related <span class="outline">heat</span></h2></div></div>
+<div class="grid c4" id="related"></div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var id = new URLSearchParams(location.search).get('id') || 'volt-01';
+  var p = KY.byId(id) || KY.PRODUCTS[0];
+  document.title = p.name + ' — KYNETIC (Portfolio Concept)';
+  document.getElementById('crumb-name').textContent = p.name;
+  document.getElementById('p-cat').textContent = p.cat + ' · ' + p.colour + (p.tag ? ' · ' + p.tag : '');
+  document.getElementById('p-name').textContent = p.name;
+  document.getElementById('p-price').textContent = KY.money(p.price);
+  document.getElementById('p-blurb').textContent = p.blurb;
+  document.getElementById('p-details').textContent = p.blurb + ' Sizes US ' + p.sizes.join(', ') + '. Concept SKU KY-' + p.id.toUpperCase() + '.';
+  var gallery = [p.img, 'photo-1600185365483-26d7a4cc7519', 'photo-1460353581641-37baddab0fa2', 'photo-1552346154-21d32810aba3']
+    .filter(function (v, i, a) { return a.indexOf(v) === i; }).slice(0, 4);
+  var main = document.getElementById('g-main');
+  function setImg(imgId, btn) {
+    main.src = KY.IMG(imgId, 1200);
+    main.alt = p.name + ' sneaker (stock photo)';
+    document.querySelectorAll('#g-thumbs button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+  }
+  var thumbs = document.getElementById('g-thumbs');
+  thumbs.innerHTML = gallery.map(function (g, i) {
+    return '<button type="button" aria-pressed="' + (i === 0) + '" aria-label="View photo ' + (i + 1) + ' of ' + p.name + '"><img src="' + KY.IMG(g, 300) + '" alt=""></button>';
+  }).join('');
+  thumbs.querySelectorAll('button').forEach(function (b, i) { b.addEventListener('click', function () { setImg(gallery[i], b); }); });
+  setImg(gallery[0], thumbs.querySelector('button'));
+
+  var size = null, qty = 1;
+  var sg = document.getElementById('size-grid');
+  sg.innerHTML = [7,8,9,10,11,12,13].map(function (s) {
+    var ok = p.sizes.indexOf(s) > -1;
+    return '<button type="button" class="size-btn" data-s="' + s + '" aria-pressed="false" ' + (ok ? '' : 'disabled aria-label="US ' + s + ' unavailable in this concept"') + '>US ' + s + '</button>';
+  }).join('');
+  sg.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-s]'); if (!b || b.disabled) return;
+    size = Number(b.dataset.s);
+    sg.querySelectorAll('[data-s]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    document.getElementById('size-out').textContent = 'US ' + size;
+    document.getElementById('size-err').style.display = 'none';
+  });
+  document.getElementById('q-dec').addEventListener('click', function () { qty = Math.max(1, qty - 1); document.getElementById('q-out').textContent = qty; });
+  document.getElementById('q-inc').addEventListener('click', function () { qty = Math.min(9, qty + 1); document.getElementById('q-out').textContent = qty; });
+  document.getElementById('p-add').addEventListener('click', function () {
+    if (!size) { document.getElementById('size-err').style.display = 'block'; sg.querySelector('[data-s]:not([disabled])').focus(); return; }
+    KY.addToCart({ key: p.id + '-' + size, id: p.id, name: p.name, price: p.price, size: size, qty: qty,
+      img: KY.IMG(p.img, 300), meta: p.cat + ' · ' + p.colour });
+    KY.openDrawer();
+  });
+  var wish = document.getElementById('p-wish');
+  wish.setAttribute('aria-pressed', String(KY.inWish(p.id)));
+  wish.addEventListener('click', function () { wish.setAttribute('aria-pressed', String(KY.toggleWish(p.id))); });
+  var rel = KY.PRODUCTS.filter(function (x) { return x.id !== p.id && x.cat === p.cat; })
+    .concat(KY.PRODUCTS.filter(function (x) { return x.id !== p.id && x.cat !== p.cat; })).slice(0, 4);
+  document.getElementById('related').innerHTML = rel.map(KY.cardHTML).join('');
+  KY.bindCards(document.getElementById('related'));
+});
+</script>
+</body></html>

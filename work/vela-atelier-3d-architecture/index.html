@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vela Atelier — Spatial Architecture (Portfolio Concept)</title>
+<meta name="description" content="A fictional spatial architecture studio presented as a portfolio concept, with an interactive Three.js 3D room you can orbit, relight and restyle.">
+<meta property="og:title" content="Vela Atelier — Spatial Architecture (Portfolio Concept)">
+<meta property="og:description" content="A fictional spatial architecture studio presented as a portfolio concept, with an interactive Three.js 3D room you can orbit, relight and restyle.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='none' stroke='%231d1a16' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-style='italic' font-size='32' text-anchor='middle' fill='%239d5636'%3EV%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Portfolio concept</b> · Vela Atelier is a fictional studio · projects are concept studies · demo data only</div>
+<aside class="rail" aria-hidden="true">
+  <span class="mark">V</span>
+  <span class="vert">Vela Atelier — Spatial Architecture</span>
+  <span class="rail-no">EST. DEMO</span>
+</aside>
+<div class="shell">
+<header class="site">
+  <div class="bar">
+    <a class="wordmark" href="index.html" aria-label="Vela Atelier home">
+      <span class="name">VELA</span><span class="sub">Atelier · Spatial<br>Architecture</span>
+    </a>
+    <nav class="main" aria-label="Primary"><a href="projects.html"><span class="no">01</span>Projects</a><a href="studio-3d.html"><span class="no">02</span>3D Studio</a><a href="services.html"><span class="no">03</span>Services</a><a href="process.html"><span class="no">04</span>Process</a><a href="materials.html"><span class="no">05</span>Materials</a><a href="journal.html"><span class="no">06</span>Journal</a><a href="contact.html"><span class="no">07</span>Contact</a></nav>
+    <a class="head-cta" href="consultation.html">Book a consultation</a>
+    <button class="burger" type="button" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile"><a href="projects.html">Projects<span class="no">01</span></a><a href="studio-3d.html">3D Studio<span class="no">02</span></a><a href="services.html">Services<span class="no">03</span></a><a href="process.html">Process<span class="no">04</span></a><a href="materials.html">Materials<span class="no">05</span></a><a href="journal.html">Journal<span class="no">06</span></a><a href="contact.html">Contact<span class="no">07</span></a><a href="consultation.html">Book a consultation<span class="no">08</span></a><a href="dashboard.html">Dashboard<span class="no">09</span></a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap" style="padding-top:clamp(40px,5vw,72px)">
+  <div class="hero-top">
+    <div class="rv in">
+      <p class="eyebrow">Spatial architecture · Interior composition</p>
+      <h1>Space, composed<br>in <em>light.</em><span class="thin">— rooms you can walk through before they exist</span></h1>
+    </div>
+    <div class="hero-side rv in d1">
+      <p>Vela Atelier is a concept studio for architecture and interiors, presented as a portfolio piece. Below is a real, interactive 3D room: drag to orbit it, change the light, then restyle the walls, floor and furniture in the full studio.</p>
+      <a class="btn solid" href="studio-3d.html">Enter the 3D studio <span class="arr">→</span></a>
+      <div class="hero-meta"><span><b>09</b> concept studies</span><span><b>03</b> lighting scenes</span><span><b>01</b> room, restyled by you</span></div>
+    </div>
+  </div>
+  <div data-scene-root class="rv in d1"><div class="stage" data-scene>
+  <div class="stage-frame">
+    <div class="stage-hud">
+      <span class="hud-chip"><span class="dot"></span>Concept room · live 3D</span>
+      <span class="hud-chip" data-hud-lighting>Day light</span>
+    </div>
+    <div class="stage-fallback">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80&auto=format&fit=crop" alt="Still image of a calm concept living room, shown when the interactive 3D model cannot load">
+      <div class="msg"><b>The 3D model could not start</b><span data-fallback-reason>Your browser could not load the interactive model. This still shows the same concept room.</span></div>
+    </div>
+  </div>
+  <div class="stage-bar">
+    <div class="ctl-group"><span class="ctl-label">View</span>
+      <div class="seg" role="group" aria-label="Preset camera views">
+        <button type="button" data-view="entry" aria-pressed="true">Entry</button>
+        <button type="button" data-view="aerial" aria-pressed="false">Aerial</button>
+        <button type="button" data-view="detail" aria-pressed="false">Detail</button>
+      </div>
+    </div>
+    <div class="ctl-group"><span class="ctl-label">Light</span>
+      <div class="seg" role="group" aria-label="Lighting mode">
+        <button type="button" data-lighting="day" aria-pressed="true">Day</button>
+        <button type="button" data-lighting="sunset" aria-pressed="false">Sunset</button>
+        <button type="button" data-lighting="night" aria-pressed="false">Night</button>
+      </div>
+    </div>
+    <div class="spacer">
+      <span class="drag-hint">Drag to orbit · Scroll to zoom</span>
+      <button type="button" class="mini-btn" data-auto-rotate aria-pressed="true">Slow orbit</button>
+      <a class="mini-btn" href="studio-3d.html">Open full 3D studio →</a>
+    </div>
+  </div>
+</div></div>
+  <p class="caption"><span>Fig. 01 — The concept room, modelled procedurally in Three.js</span><span>Portfolio concept · demo</span></p>
+</section>
+
+<section class="wrap" style="padding-top:30px">
+  <div class="sec-head rv"><span class="no">01</span><h2>Selected <em>concept</em> works</h2><p class="aside">Unbuilt studies, honestly labelled. Each explores one spatial idea — a courtyard, a pavilion roof, a desert horizon.</p></div>
+  <div class="works" id="home-works"></div>
+  <p style="margin-top:56px" class="rv"><a class="btn" href="projects.html">Browse all nine concept studies <span class="arr">→</span></a></p>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">02</span><h2>A quieter kind of <em>architecture</em></h2></div>
+  <div class="philo">
+    <div class="rv">
+      <p class="statement">We believe a room should be judged at three moments — <em>morning, dusk and lamplight</em> — and that most decoration is a substitute for getting those moments right.</p>
+      <div class="philo-cols">
+        <div><h4>Light before furniture</h4><p>Plans begin with the sun: where it lands, how deep shade falls, which wall holds the last of the day. Furniture follows the light, never the other way round.</p></div>
+        <div><h4>Fewer, honest materials</h4><p>Lime plaster, oak, travertine, wool, clay. A short palette used deeply ages gracefully and repairs invisibly — no printed imitations, no feature walls.</p></div>
+        <div><h4>Thresholds matter</h4><p>The few steps between street and hall, hall and garden, set the emotional key of a home. We compose those in-between metres with disproportionate care.</p></div>
+        <div><h4>Models, not renderings</h4><p>Instead of asking you to trust a picture, we hand you the room. Orbit it, restyle it, save the version that feels like yours.</p></div>
+      </div>
+    </div>
+    <div class="rv d1">
+      <div class="imgzoom philo-img"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1100&q=80&auto=format&fit=crop" alt="Concept interior with sunlight falling across a pale floor and low furniture" loading="lazy"></div>
+      <p class="caption"><span>Stock imagery · concept presentation</span><span>Fig. 02</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">03</span><h2>What the studio <em>does</em></h2><p class="aside">Four services, one way of working: atmosphere first, then the plan that produces it. Demo fee guidance is labelled as such.</p></div>
+  <div class="svc-rows rv">
+    <a class="svc-row" href="services.html#architecture"><span class="no">/ 01</span><h3>Architecture</h3><p>New-build and deep-retrofit homes composed around daylight, courtyards and calm thresholds.</p><span class="go" aria-hidden="true">→</span></a>
+    <a class="svc-row" href="services.html#interiors"><span class="no">/ 02</span><h3>Interior architecture</h3><p>Re-planned apartments, workplaces and hospitality interiors with a short, honest material palette.</p><span class="go" aria-hidden="true">→</span></a>
+    <a class="svc-row" href="services.html#spatial"><span class="no">/ 03</span><h3>Spatial concept &amp; 3D</h3><p>Interactive models you can orbit and restyle before committing — the workflow demonstrated on this site.</p><span class="go" aria-hidden="true">→</span></a>
+    <a class="svc-row" href="services.html#styling"><span class="no">/ 04</span><h3>Settling &amp; styling</h3><p>Furniture, art and textiles placed against the light studies, finished with a pass of subtraction.</p><span class="go" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">04</span><h2>From first sketch to <em>settled room</em></h2></div>
+  <div class="steps rv">
+    <div class="step"><span class="no">i.</span><h3>Listen &amp; measure</h3><p>Routines, survey and a daylight audit become the brief every decision answers to.</p><span class="dur">Weeks 1–2 · demo</span></div>
+    <div class="step"><span class="no">ii.</span><h3>Concept &amp; 3D</h3><p>The plan is built as an interactive model, judged in space at three times of day.</p><span class="dur">Weeks 3–6 · demo</span></div>
+    <div class="step"><span class="no">iii.</span><h3>Materials &amp; detail</h3><p>A short palette specified to the junction, sampled in the site's real light.</p><span class="dur">Weeks 7–12 · demo</span></div>
+    <div class="step"><span class="no">iv.</span><h3>Build &amp; site care</h3><p>Weekly reviews and detail sketches where reality disagrees with drawings.</p><span class="dur">Programme varies</span></div>
+    <div class="step"><span class="no">v.</span><h3>Settle &amp; style</h3><p>Furniture placed against the light studies; the last pass is subtraction.</p><span class="dur">Final weeks · demo</span></div>
+  </div>
+  <p style="margin-top:34px" class="rv"><a class="textlink" href="process.html">Read the process in full →</a></p>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">05</span><h2>The materials <em>library</em></h2><p class="aside">Eight materials, used deeply. Select one to preview it; the full library explains where each belongs.</p></div>
+  <div class="mat-teaser">
+    <div class="rv"><div class="mat-preview imgzoom" id="mat-preview"></div>
+      <p class="caption"><span>Preview · stock imagery</span><span>MAT-01 → MAT-05</span></p></div>
+    <div class="rv d1"><div class="mat-list" id="mat-teaser-list"></div>
+      <p style="margin-top:26px"><a class="btn" href="materials.html">Open the full library <span class="arr">→</span></a></p></div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="no">06</span><h2>Restyle the room <em>yourself</em></h2><p class="aside">The dedicated 3D studio adds material, palette and layer controls — and saves your version to the dashboard.</p></div>
+    <div class="studio-teaser">
+      <div class="rv"><div class="imgzoom"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1300&q=80&auto=format&fit=crop" alt="Concept living room in warm neutrals, echoing the interactive 3D room" loading="lazy"></div>
+        <p class="caption" style="color:#7d7462"><span>Still of the concept room's mood</span><span>Fig. 03</span></p></div>
+      <div class="rv d1">
+        <p class="lede" style="color:#d8d0bf">One procedural room — window wall, staircase, columns, sofa, dining set, lamps — rebuilt by your choices in real time.</p>
+        <ul class="feat-list">
+          <li><span class="no">A</span><span><b>Orbit freely</b> — drag, pinch or scroll, or jump to entry, aerial and detail views.</span></li>
+          <li><span class="no">B</span><span><b>Restyle surfaces</b> — five wall finishes, four floors, four furniture palettes.</span></li>
+          <li><span class="no">C</span><span><b>Change the hour</b> — day, sunset and night relight the whole scene.</span></li>
+          <li><span class="no">D</span><span><b>Save your version</b> — stored in your browser and listed in the dashboard.</span></li>
+        </ul>
+        <a class="btn light" href="studio-3d.html">Open the 3D studio <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">07</span><h2>Principles we <em>design by</em></h2></div>
+  <div class="principles rv">
+    <div class="principle"><span class="glyph">§1</span><h3>Judge at three hours</h3><p>If a room only works at noon, it is not finished. Morning clarity, evening warmth and low lamplight are designed as three scenes sharing one plan.</p></div>
+    <div class="principle"><span class="glyph">§2</span><h3>Subtract last</h3><p>The final design pass removes rather than adds. What remains earns its place; the room breathes; the eye rests.</p></div>
+    <div class="principle"><span class="glyph">§3</span><h3>Label honestly</h3><p>Concept studies are called concept studies. Demo data is called demo data. Trust is a material too, and we specify it everywhere.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">08</span><h2>From the <em>journal</em></h2><p class="aside">Demo editorial notes on light, materials and small rooms — written to show how the studio thinks.</p></div>
+  <div class="journal-grid" id="home-journal"></div>
+  <p style="margin-top:44px" class="rv"><a class="btn" href="journal.html">All journal notes <span class="arr">→</span></a></p>
+</section>
+
+<section class="wrap">
+  <div class="sec-head rv"><span class="no">09</span><h2>Questions, <em>answered plainly</em></h2></div>
+  <div class="faq rv">
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Is Vela Atelier a real studio?<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>No — it is a fictional studio created as a portfolio concept to demonstrate premium website development: an interactive 3D model, a filterable catalogue, booking flow and dashboard. Projects are concept studies; there are no clients or testimonials.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">How does the 3D room work?<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>It is built procedurally with Three.js — floor, window wall, columns, staircase and furniture are all geometry generated in code, with no external model files. Drag to orbit, scroll or pinch to zoom, and use the controls to restyle it. If WebGL is unavailable, a still image and explanation appear instead.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Where do my saved rooms and bookings go?<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>Only into your own browser's localStorage. Nothing is sent to a server, no email is dispatched and no real appointment is made. You can review, cancel or clear everything from the dashboard.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">What would a production version need?<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>A real backend for bookings and enquiries, licensed or commissioned photography in place of stock imagery, and verified project information. The interface, flows and 3D workflow you see here are built to carry over.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Can I try a consultation booking?<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>Yes — the three-step demo flow validates your entries, summarises them live and issues a reference. It saves to your dashboard so you can see the full loop working end to end.</p></div></div>
+  </div>
+</section>
+
+<section class="cta-band wrap">
+  <p class="eyebrow rv" style="justify-content:center">Begin with a conversation</p>
+  <h2 class="rv d1">Imagine your room<br>at <em>golden hour.</em></h2>
+  <p class="rv d2">Book a demo consultation, or spend ten minutes restyling the concept room first. Either way, you will leave knowing how the studio thinks.</p>
+  <p class="rv d3" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <a class="btn solid" href="consultation.html">Book a consultation <span class="arr">→</span></a>
+    <a class="btn" href="studio-3d.html">Style the 3D room</a>
+  </p>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="name">VELA ATELIER</span>
+        <p>A fictional spatial architecture studio, created as a portfolio concept. Every project shown is a concept study — no clients, testimonials or results are claimed.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="projects.html">Concept projects</a></li>
+        <li><a href="studio-3d.html">Interactive 3D studio</a></li>
+        <li><a href="materials.html">Materials library</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul></div>
+      <div><h4>Studio</h4><ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="consultation.html">Book a consultation</a></li>
+        <li><a href="dashboard.html">Your dashboard</a></li>
+      </ul></div>
+      <div><h4>Demo notes</h4><ul>
+        <li>Saved rooms &amp; bookings live in your browser (localStorage)</li>
+        <li>Stock imagery via Unsplash — license before commercial use</li>
+        <li><a href="contact.html">Contact (demo form)</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Vela Atelier — portfolio concept</span>
+      <span>Concept studies · Demo data · No real commissions</span>
+    </div>
+  </div>
+</footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+<script src="assets/scene3d.js"></script>
+</body>
+</html>

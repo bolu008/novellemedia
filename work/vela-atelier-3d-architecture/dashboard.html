@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — Vela Atelier (Portfolio Concept)</title>
+<meta name="description" content="Your saved 3D room configurations and demo consultations, stored only in your browser, with reopen, cancel and clear controls.">
+<meta property="og:title" content="Dashboard — Vela Atelier (Portfolio Concept)">
+<meta property="og:description" content="Your saved 3D room configurations and demo consultations, stored only in your browser, with reopen, cancel and clear controls.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='none' stroke='%231d1a16' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-style='italic' font-size='32' text-anchor='middle' fill='%239d5636'%3EV%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ribbon"><b>Portfolio concept</b> · Vela Atelier is a fictional studio · projects are concept studies · demo data only</div>
+<aside class="rail" aria-hidden="true">
+  <span class="mark">V</span>
+  <span class="vert">Vela Atelier — Spatial Architecture</span>
+  <span class="rail-no">EST. DEMO</span>
+</aside>
+<div class="shell">
+<header class="site">
+  <div class="bar">
+    <a class="wordmark" href="index.html" aria-label="Vela Atelier home">
+      <span class="name">VELA</span><span class="sub">Atelier · Spatial<br>Architecture</span>
+    </a>
+    <nav class="main" aria-label="Primary"><a href="projects.html"><span class="no">01</span>Projects</a><a href="studio-3d.html"><span class="no">02</span>3D Studio</a><a href="services.html"><span class="no">03</span>Services</a><a href="process.html"><span class="no">04</span>Process</a><a href="materials.html"><span class="no">05</span>Materials</a><a href="journal.html"><span class="no">06</span>Journal</a><a href="contact.html"><span class="no">07</span>Contact</a></nav>
+    <a class="head-cta" href="consultation.html">Book a consultation</a>
+    <button class="burger" type="button" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile"><a href="projects.html">Projects<span class="no">01</span></a><a href="studio-3d.html">3D Studio<span class="no">02</span></a><a href="services.html">Services<span class="no">03</span></a><a href="process.html">Process<span class="no">04</span></a><a href="materials.html">Materials<span class="no">05</span></a><a href="journal.html">Journal<span class="no">06</span></a><a href="contact.html">Contact<span class="no">07</span></a><a href="consultation.html">Book a consultation<span class="no">08</span></a><a href="dashboard.html">Dashboard<span class="no">09</span></a></nav>
+</header>
+<main id="main">
+
+<div class="page-hero wrap">
+  <p class="crumbs"><a href="index.html">Home</a> / Dashboard</p>
+  <h1>Your <em>dashboard</em></h1>
+  <p class="lede">Everything you have saved on this concept site — restyled rooms and demo consultations — read back from your browser's localStorage. Nothing here leaves your device.</p>
+</div>
+<section class="wrap" style="padding-top:16px">
+  <div id="dashboard">
+    <div class="dash-grid">
+      <div class="dash-col">
+        <h2>Saved room configurations <span class="count" id="cfg-count">0 saved</span></h2>
+        <div id="dash-configs"></div>
+      </div>
+      <div class="dash-col">
+        <h2>Demo consultations <span class="count" id="book-count">0 saved</span></h2>
+        <div id="dash-bookings"></div>
+      </div>
+    </div>
+    <div style="border-top:1px solid var(--line);margin-top:56px;padding-top:30px;display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+      <p class="muted small" style="max-width:560px">Clearing removes saved configurations, demo bookings and contact messages from this browser only. There is no server copy to delete — this is a portfolio concept.</p>
+      <button type="button" class="btn danger" id="clear-all">Clear all demo data</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="name">VELA ATELIER</span>
+        <p>A fictional spatial architecture studio, created as a portfolio concept. Every project shown is a concept study — no clients, testimonials or results are claimed.</p>
+      </div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="projects.html">Concept projects</a></li>
+        <li><a href="studio-3d.html">Interactive 3D studio</a></li>
+        <li><a href="materials.html">Materials library</a></li>
+        <li><a href="journal.html">Journal</a></li>
+      </ul></div>
+      <div><h4>Studio</h4><ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="consultation.html">Book a consultation</a></li>
+        <li><a href="dashboard.html">Your dashboard</a></li>
+      </ul></div>
+      <div><h4>Demo notes</h4><ul>
+        <li>Saved rooms &amp; bookings live in your browser (localStorage)</li>
+        <li>Stock imagery via Unsplash — license before commercial use</li>
+        <li><a href="contact.html">Contact (demo form)</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Vela Atelier — portfolio concept</span>
+      <span>Concept studies · Demo data · No real commissions</span>
+    </div>
+  </div>
+</footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+<script src="assets/scene3d.js"></script>
+</body>
+</html>

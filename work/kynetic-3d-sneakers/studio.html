@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Studio Configurator — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="Configure the KYNETIC VOLT-01 in live 3D: colourway, finish, laces, size and demo price.">
+<meta property="og:title" content="3D Studio Configurator — KYNETIC">
+<meta property="og:description" content="Configure the KYNETIC VOLT-01 in live 3D: colourway, finish, laces, size and demo price.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html">Shop</a><a href="studio.html" aria-current="page">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / 3D Studio</p>
+<h1>3D <span class="outline">Studio</span></h1>
+<p>Build your VOLT-01 in real time. The shoe is procedural geometry rendered with Three.js — drag to rotate, scroll or pinch to zoom. Every choice reprices the demo build instantly.</p>
+</div></section>
+<section class="block" style="padding-top:2.2rem"><div class="wrap studio-grid" id="studio-config">
+<div>
+<div class="stage" id="stage">
+<span class="drag-hint">Drag to rotate · Scroll / pinch to zoom</span>
+<span class="live-tag">LIVE 3D</span>
+<div class="viewer" id="viewer">
+<div class="fallback"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200&q=80&auto=format&fit=crop" alt="KYNETIC VOLT-01 concept sneaker (stock photo fallback)">
+<div class="fb-card"><p class="mono volt">3D viewer loading…</p>
+<p data-fallback-msg style="color:var(--mut);margin-top:.5rem">Building the VOLT-01 from geometry in your browser. If WebGL or the CDN is unavailable, this photo stands in and the configurator still works.</p></div></div>
+</div>
+<div class="stage-bar">
+<button type="button" class="opt" data-autorotate aria-pressed="true">Auto-rotate</button>
+<button type="button" class="opt" data-reset-view>Reset view</button>
+<button type="button" class="opt" data-snapshot>Save PNG snapshot</button>
+<span class="mono" style="color:var(--mut);margin-left:auto">Procedural model · No model files</span>
+</div></div>
+</div>
+<aside class="panel" aria-label="Configure your VOLT-01">
+<p class="mono volt">VOLT-01 · Custom build</p>
+<h2 style="font-family:var(--disp);font-size:2.2rem;text-transform:uppercase;line-height:1;margin:.4rem 0">Your build</h2>
+<p class="config-label">01 · Colourway <output data-out="cw">Volt Strike</output></p>
+<div class="swatches" role="group" aria-label="Choose a colourway"><button type="button" class="swatch" data-cw aria-pressed="true" aria-label="Colourway Volt Strike"><span style="background:#c6f135"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Crimson Rush"><span style="background:#d7263d"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Cobalt Surge"><span style="background:#2451e6"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Bone White"><span style="background:#ede6da"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Triple Black"><span style="background:#1b1b20"></span></button><button type="button" class="swatch" data-cw aria-pressed="false" aria-label="Colourway Sunset Fade"><span style="background:#ff7a1a"></span></button></div>
+<p class="config-label">02 · Material finish <output data-out="finish">Matte knit</output></p>
+<div class="opt-row" role="group" aria-label="Choose a material finish">
+<button type="button" class="opt" data-finish aria-pressed="true">Matte knit</button>
+<button type="button" class="opt" data-finish aria-pressed="false">Gloss coat +$12</button>
+<button type="button" class="opt" data-finish aria-pressed="false">Metallic +$28</button>
+</div>
+<p class="config-label">03 · Laces <output data-out="lace">Match colourway</output></p>
+<div class="opt-row" role="group" aria-label="Choose lace colour">
+<button type="button" class="opt" data-lace aria-pressed="true">Match</button>
+<button type="button" class="opt" data-lace aria-pressed="false">Volt</button>
+<button type="button" class="opt" data-lace aria-pressed="false">White</button>
+<button type="button" class="opt" data-lace aria-pressed="false">Black</button>
+<button type="button" class="opt" data-lace aria-pressed="false">Gold +$6</button>
+</div>
+<p class="config-label">04 · Size <output data-out="size">US 9</output></p>
+<div class="size-grid" role="group" aria-label="Choose a size"><button type="button" class="size-btn" data-size="7" aria-pressed="false">US 7</button><button type="button" class="size-btn" data-size="8" aria-pressed="false">US 8</button><button type="button" class="size-btn" data-size="9" aria-pressed="true">US 9</button><button type="button" class="size-btn" data-size="10" aria-pressed="false">US 10</button><button type="button" class="size-btn" data-size="11" aria-pressed="false">US 11</button><button type="button" class="size-btn" data-size="12" aria-pressed="false">US 12</button><button type="button" class="size-btn" data-size="13" aria-pressed="false">US 13</button></div>
+<p class="config-label">05 · Quantity <output data-out="qty">1</output></p>
+<span class="qty"><button type="button" data-qty-dec aria-label="Decrease quantity">−</button><output data-out="qty">1</output><button type="button" data-qty-inc aria-label="Increase quantity">+</button></span>
+<div class="price-lines" data-out="breakdown" aria-live="polite"></div>
+<button class="btn" type="button" data-add-config style="width:100%;justify-content:center;margin-top:1.4rem"><span>Add build to bag — <span data-out="price">$189</span></span></button>
+<p class="mono" style="color:var(--mut);margin-top:1rem;text-align:center">Demo price · No real order is placed</p>
+<div class="faq" style="margin-top:1.6rem">
+<details><summary>How is this built?</summary><p class="fa">Sole, midsole, upper, toe cap and heel counter are extruded side profiles; the blade panel is a swept shape on both flanks; laces are tubes threaded between eyelets. Materials swap live when you change colourway or finish.</p></details>
+<details><summary>Reduced motion?</summary><p class="fa">If your system prefers reduced motion, auto-rotate and the idle float stay off. You can still drag the shoe yourself.</p></details>
+</div>
+</aside>
+</div></section>
+<section class="block light"><div class="wrap">
+<div class="sec-head reveal"><div><span class="sec-num">Presets</span><h2>Start from<br><span class="outline">a classic</span></h2></div></div>
+<div class="grid c4" id="preset-grid"></div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/config.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  KY_CONFIG.init(document.getElementById('studio-config'));
+  var picks = ['crimson-rush','cobalt-surge','bone-court','triple-black'];
+  document.getElementById('preset-grid').innerHTML = picks.map(function (id) { return KY.cardHTML(KY.byId(id)); }).join('');
+  KY.bindCards(document.getElementById('preset-grid'));
+});
+</script>
+<script type="module">
+import { initViewer } from './assets/viewer.js';
+try {
+  const v = initViewer(document.getElementById('viewer'));
+  window.KY_VIEWER = v;
+  document.getElementById('stage').classList.add('ready');
+  const apply = () => {
+    const c = window.KY_CURRENT_CONFIG;
+    if (c) { v.setColorway(c.cw); v.setFinish(c.finish); v.setLace(c.laceHex); }
+    const t = document.querySelector('[data-autorotate]');
+    if (t) v.setAutoRotate(t.getAttribute('aria-pressed') === 'true');
+  };
+  apply();
+  document.addEventListener('ky:config', apply);
+} catch (e) {
+  document.querySelectorAll('[data-fallback-msg]').forEach(el => {
+    el.textContent = 'The live 3D viewer could not start (WebGL unavailable). You can still configure colours, finish, laces and size — pricing and the bag work as normal.';
+  });
+}
+</script>
+</body></html>

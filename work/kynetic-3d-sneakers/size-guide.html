@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Size Guide — KYNETIC (Portfolio Concept)</title>
+<meta name="description" content="KYNETIC size converter and chart: US, UK, EU and centimetres with fit notes per collection.">
+<meta property="og:title" content="Size Guide — KYNETIC">
+<meta property="og:description" content="KYNETIC size converter and chart: US, UK, EU and centimetres with fit notes per collection.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Portfolio concept — KYNETIC is a fictional brand. Demo prices, demo checkout, no real orders.</div>
+<header class="site"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="KYNETIC home"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<nav class="main" aria-label="Primary"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html" aria-current="page">Size Guide</a><a href="contact.html">Contact</a></nav>
+<div class="head-actions">
+<a class="icon-btn" href="shop.html" aria-label="Search the shop">⌕</a>
+<a class="icon-btn" href="wishlist.html" aria-label="Wishlist">♥<span class="count-badge" data-wish-count style="display:none">0</span></a>
+<button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">▣<span class="count-badge" data-cart-count style="display:none">0</span></button>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div></div></header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="shop.html">Shop</a><a href="studio.html">3D Studio</a><a href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a href="size-guide.html">Size Guide</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a><a href="orders.html">Orders</a></nav>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+<header><h2>Your Bag</h2><button class="icon-btn" id="drawer-close" type="button" aria-label="Close bag">✕</button></header>
+<div class="items" id="drawer-items"></div>
+<footer><div class="sub"><span>Subtotal</span><span id="drawer-subtotal">$0</span></div>
+<p class="mono" id="drawer-note" style="color:var(--mut)">Demo store — no real payment is taken.</p>
+<a class="btn" href="checkout.html" style="justify-content:center"><span>Demo Checkout →</span></a>
+<a class="btn ghost sm" href="shop.html" style="justify-content:center"><span>Keep shopping</span></a></footer></aside>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> / Size Guide</p>
+<h1>Size <span class="outline">Guide</span></h1>
+<p>KYNETIC runners run snug through the midfoot; court and street styles fit true. Convert your size instantly, then check the chart. Between sizes? Size up.</p>
+</div></section>
+<section class="block light" style="padding-top:3rem"><div class="wrap">
+<div class="split" style="align-items:start">
+<div class="reveal"><span class="sec-num">Converter</span>
+<h2 style="font-family:var(--disp);font-size:2.6rem;text-transform:uppercase;line-height:.95;margin-bottom:1.4rem">Find your size</h2>
+<form id="converter" novalidate>
+<div class="form-row">
+<div class="field"><label for="conv-from">I know my</label>
+<select id="conv-from"><option value="us">US size</option><option value="uk">UK size</option><option value="eu">EU size</option><option value="cm">Foot length (cm)</option></select></div>
+<div class="field"><label for="conv-val">Value</label>
+<input id="conv-val" type="number" step="0.5" min="1" value="9" required>
+<p class="err">Enter a size value to convert.</p></div>
+</div>
+<button class="btn dark" type="submit"><span>Convert</span></button>
+</form>
+<div id="conv-out" role="status" style="margin-top:1.6rem;border:1px solid var(--line-d);background:#fff;padding:1.4rem"></div>
+<ul class="spec-list" style="margin-top:2rem">
+<li><b>Step 01</b><span>Stand on paper in the evening, heel against a wall.</span></li>
+<li><b>Step 02</b><span>Mark the longest toe and measure heel-to-toe in cm.</span></li>
+<li><b>Step 03</b><span>Add 0.5 cm of wiggle room, then convert above.</span></li>
+</ul></div>
+<div class="reveal d1"><span class="sec-num">Chart</span>
+<h2 style="font-family:var(--disp);font-size:2.6rem;text-transform:uppercase;line-height:.95;margin-bottom:1.4rem">Full chart</h2>
+<div style="overflow-x:auto"><table class="size">
+<thead><tr><th scope="col">US</th><th scope="col">UK</th><th scope="col">EU</th><th scope="col">Foot length</th></tr></thead>
+<tbody><tr><td>US 7</td><td>UK 6.5</td><td>EU 40.5</td><td>25.0 cm</td></tr><tr><td>US 8</td><td>UK 7.5</td><td>EU 42</td><td>26.0 cm</td></tr><tr><td>US 9</td><td>UK 8.5</td><td>EU 43</td><td>27.1 cm</td></tr><tr><td>US 10</td><td>UK 9.5</td><td>EU 44.5</td><td>28.0 cm</td></tr><tr><td>US 11</td><td>UK 10.5</td><td>EU 46</td><td>29.0 cm</td></tr><tr><td>US 12</td><td>UK 11.5</td><td>EU 47.5</td><td>30.0 cm</td></tr><tr><td>US 13</td><td>UK 12.5</td><td>EU 49</td><td>31.0 cm</td></tr></tbody></table></div>
+<p class="muted" style="margin-top:1rem">Concept sizing for presentation. A production store would validate this chart against lasted samples per style.</p>
+<div class="faq" style="margin-top:2rem">
+<details open><summary>Runner fit</summary><p class="fa">Snug midfoot, roomy toe box. Wide feet: go half a size up from your usual runner.</p></details>
+<details><summary>Court &amp; street fit</summary><p class="fa">True to size with a padded collar. If you wear thick socks, consider sizing up.</p></details>
+<details><summary>Trail fit</summary><p class="fa">Locked heel, protected toe. Leave a thumb width in front for descents.</p></details>
+</div>
+<p style="margin-top:1.8rem"><a class="btn dark" href="shop.html"><span>Shop with your size →</span></a></p>
+</div></div>
+</div></section>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="bolt" aria-hidden="true">K</span><span>KYNETIC<small>3D SNEAKER LAB</small></span></a>
+<p style="color:var(--mut);margin-top:1.1rem;max-width:34ch">A fictional sneaker brand built as a portfolio concept: real 3D configuration, a working demo store, zero real shoes.</p></div>
+<div><h4>Shop</h4><ul><li><a href="shop.html">All sneakers</a></li><li><a href="shop.html?cat=Runner">Runners</a></li><li><a href="shop.html?cat=Court">Court</a></li><li><a href="shop.html?cat=Street">Street</a></li><li><a href="shop.html?cat=Trail">Trail</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">3D Configurator</a></li><li><a href="collections.html">Collections</a></li><li><a href="lookbook.html">Lookbook &amp; Journal</a></li><li><a href="size-guide.html">Size Guide</a></li></ul></div>
+<div><h4>Demo account</h4><ul><li><a href="wishlist.html">Wishlist</a></li><li><a href="orders.html">Orders</a></li><li><a href="checkout.html">Checkout</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+</div>
+<div class="foot-word" aria-hidden="true">KYNETIC</div>
+<div class="foot-base"><span>© <span id="year">2026</span> KYNETIC — portfolio concept for design demonstration.</span>
+<span>Demo data lives in your browser (localStorage). Stock photos via Unsplash; license before commercial use.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var TABLE = [
+    { us:7, uk:6.5, eu:40.5, cm:25.0 }, { us:8, uk:7.5, eu:42, cm:26.0 },
+    { us:9, uk:8.5, eu:43, cm:27.1 }, { us:10, uk:9.5, eu:44.5, cm:28.0 },
+    { us:11, uk:10.5, eu:46, cm:29.0 }, { us:12, uk:11.5, eu:47.5, cm:30.0 },
+    { us:13, uk:12.5, eu:49, cm:31.0 }
+  ];
+  function convert() {
+    var from = document.getElementById('conv-from').value;
+    var val = parseFloat(document.getElementById('conv-val').value);
+    var out = document.getElementById('conv-out');
+    if (isNaN(val)) { out.innerHTML = '<p>Enter a value above to see your KYNETIC size.</p>'; return; }
+    var best = TABLE.reduce(function (a, r) {
+      return Math.abs(r[from] - val) < Math.abs(a[from] - val) ? r : a;
+    });
+    out.innerHTML = '<p class="mono" style="color:#6d8a12">Closest KYNETIC size</p>' +
+      '<p style="font-family:var(--disp);font-size:2.4rem;line-height:1.1">US ' + best.us + '</p>' +
+      '<p>UK ' + best.uk + ' · EU ' + best.eu + ' · ' + best.cm.toFixed(1) + ' cm foot length</p>' +
+      '<p style="margin-top:.8rem"><a class="mono" style="color:#6d8a12" href="shop.html">Shop US ' + best.us + ' styles →</a></p>';
+  }
+  document.getElementById('converter').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (KY.validateForm(e.target)) convert();
+  });
+  document.getElementById('conv-from').addEventListener('change', convert);
+  convert();
+});
+</script>
+</body></html>
