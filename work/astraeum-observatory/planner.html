@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observation Planner — Astraeum Observatory (Concept)</title>
+<meta name="description" content="Four-step validated observation planner: date, target, equipment and conditions, with live summary, conditions score and confirmation reference.">
+<meta property="og:title" content="Observation Planner — Astraeum Observatory (Concept)">
+<meta property="og:description" content="Four-step validated observation planner: date, target, equipment and conditions, with live summary, conditions score and confirmation reference.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1600&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='6' fill='%23dcb46e'/%3E%3Cellipse cx='24' cy='24' rx='21' ry='9' fill='none' stroke='%237ee0e6' stroke-width='2' transform='rotate(-24 24 24)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="datastrip"><div class="wrap">
+  <span>✦ <b id="utc-clock">--:--:-- UTC</b></span>
+  <span class="moonwidget"><span class="moon-dot" id="moon-dot" aria-hidden="true"><i></i></span><span><b id="moon-name">Moon</b> · <span id="moon-illum">—</span> <span class="hide-s">(computed demo)</span></span></span>
+  <span class="hide-s">Concept observatory · demo data throughout</span>
+  <span class="sp"></span>
+  <a href="saved.html" style="color:var(--gold2)">★ My Observations</a>
+</div></div>
+<header class="site"><div class="wrap"><div class="bar">
+  <a class="logo" href="index.html" aria-label="Astraeum home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="#dcb46e"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="#7ee0e6" stroke-width="1.4" transform="rotate(-24 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="rgba(220,180,110,.65)" stroke-width="1.2" transform="rotate(38 24 24)"/><circle cx="41" cy="15" r="2.6" fill="#7ee0e6"/><circle cx="9" cy="34" r="2" fill="#f0d29a"/></svg><span><span class="word">ASTRAEUM</span><span class="sub" style="display:block">Observatory · Planetarium</span></span></a>
+  <nav class="main" aria-label="Main navigation"><a href="star-map.html">Star Map</a><a href="calendar.html">Sky Calendar</a><a href="planets.html">Planets</a><a href="planner.html" aria-current="page">Planner</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Visit & Contact</a><a class="btn btn-gold btn-sm" href="planner.html">Plan a night ✦</a></nav>
+  <button class="burger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"><a href="star-map.html">Star Map</a><a href="calendar.html">Sky Calendar</a><a href="planets.html">Planets</a><a href="planner.html" aria-current="page">Planner</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Visit & Contact</a><a href="saved.html">★ My Observations</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+<p class="crumbs"><a href="index.html">Astraeum</a> / Observation Planner</p>
+<p class="eyebrow">Validated 4-step flow · saved in your browser</p>
+<h1 style="margin-top:1rem">Plan your <em class="it">night</em></h1>
+<p class="lede">Four short steps, a live summary and an honest conditions score that folds in moonlight, cloud and seeing. Confirming saves the plan in this browser only — no booking or payment is made.</p>
+</div></section>
+<section class="block" style="padding-top:1rem"><div class="wrap">
+<div id="planner-wrap">
+<div class="planner-layout">
+  <div>
+    <p class="mono" id="step-label" style="color:var(--cyan);margin-bottom:.8rem" aria-live="polite">Step 1 of 4</p>
+    <div class="progress" aria-hidden="true"><span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span></div>
+    <form id="planner-form" novalidate>
+      <fieldset class="step-panel" data-step="1" style="border:0">
+        <h3>When &amp; where</h3>
+        <div class="form-grid" style="margin-top:1.4rem">
+          <div class="field"><label for="f-date">Observation date</label><input type="date" id="f-date" required><p class="err" id="err-date" role="alert"></p></div>
+          <div class="field"><label for="f-time">Start time</label><input type="time" id="f-time" value="21:30" required><p class="err" id="err-startTime" role="alert"></p></div>
+          <div class="field"><label for="f-location">Observing location</label><input type="text" id="f-location" placeholder="e.g. South Terrace, or your garden" required><p class="err" id="err-location" role="alert"></p></div>
+          <div class="field"><label for="f-sky">Sky brightness</label>
+            <select id="f-sky" required><option value="">Choose…</option>
+              <option>Dark rural sky</option><option>Suburban sky</option><option>City sky</option><option>Observatory terrace (demo)</option></select>
+            <p class="err" id="err-sky" role="alert"></p></div>
+        </div>
+      </fieldset>
+      <fieldset class="step-panel" data-step="2" style="border:0">
+        <h3>Choose your target</h3>
+        <div class="form-grid" style="margin-top:1.4rem">
+          <div class="field"><label for="f-target">Target</label><select id="f-target" required></select><p class="err" id="err-target" role="alert"></p></div>
+          <div class="field"><label for="f-objective">Objective</label>
+            <select id="f-objective" required><option value="">Choose…</option>
+              <option>First look — just enjoy it</option><option>Sketching at the eyepiece</option>
+              <option>Astrophotography</option><option>Show someone else the sky</option><option>Serious observing log</option></select>
+            <p class="err" id="err-objective" role="alert"></p></div>
+        </div>
+        <p class="small">Tip: arriving from a planet, constellation or event page pre-fills the target for you.</p>
+      </fieldset>
+      <fieldset class="step-panel" data-step="3" style="border:0">
+        <h3>Equipment</h3>
+        <div class="choice-grid" style="margin-top:1.4rem" role="group" aria-label="Choose your telescope">
+          <button type="button" class="choice" data-telescope="Refractor" aria-pressed="false"><span class="t">Refractor</span><span class="s">Lens telescope — crisp Moon &amp; planets</span></button>
+          <button type="button" class="choice" data-telescope="Reflector" aria-pressed="false"><span class="t">Reflector</span><span class="s">Mirror telescope — faint galaxies &amp; nebulae</span></button>
+          <button type="button" class="choice" data-telescope="Catadioptric" aria-pressed="false"><span class="t">Catadioptric</span><span class="s">Compact all-rounder, long focal length</span></button>
+          <button type="button" class="choice" data-telescope="Binoculars" aria-pressed="false"><span class="t">Binoculars</span><span class="s">Wide fields, Milky Way sweeping</span></button>
+          <button type="button" class="choice" data-telescope="Naked eye" aria-pressed="false"><span class="t">Naked eye</span><span class="s">Constellations &amp; meteor showers</span></button>
+          <button type="button" class="choice" data-telescope="Observatory scope (demo)" aria-pressed="false"><span class="t">Observatory scope</span><span class="s">Borrow the 14-inch reflector (demo)</span></button>
+        </div>
+        <p class="err" id="err-telescope" role="alert"></p>
+        <div class="form-grid" style="margin-top:1.4rem">
+          <div class="field"><label for="f-experience">Experience level</label>
+            <select id="f-experience" required><option value="">Choose…</option>
+              <option>Complete beginner</option><option>A few sessions in</option><option>Confident observer</option><option>Seasoned astronomer</option></select>
+            <p class="err" id="err-experience" role="alert"></p></div>
+          <div class="field"><span class="mono" style="color:var(--muted);display:block;margin-bottom:.5rem">Accessories</span>
+            <label class="switch" style="margin-right:1rem"><input type="checkbox" name="accessory" value="Red torch"><span class="tr"></span>Red torch</label>
+            <label class="switch" style="margin-right:1rem"><input type="checkbox" name="accessory" value="Star chart"><span class="tr"></span>Star chart</label>
+            <label class="switch"><input type="checkbox" name="accessory" value="Camera"><span class="tr"></span>Camera</label>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset class="step-panel" data-step="4" style="border:0">
+        <h3>Conditions &amp; confirm</h3>
+        <div class="form-grid" style="margin-top:1.4rem">
+          <div class="field"><label for="f-seeing">Expected seeing (1–5) · <span class="range-out" id="seeing-out">3</span></label>
+            <input type="range" id="f-seeing" min="1" max="5" step="1" value="3" oninput="document.getElementById('seeing-out').textContent=this.value"></div>
+          <div class="field"><label for="f-cloud">Cloud cover guess (%) · <span class="range-out" id="cloud-out">20</span></label>
+            <input type="range" id="f-cloud" min="0" max="100" step="5" value="20" oninput="document.getElementById('cloud-out').textContent=this.value"></div>
+          <div class="field"><label for="f-name">Your name</label><input type="text" id="f-name" autocomplete="name" placeholder="For the plan record"><p class="err" id="err-name" role="alert"></p></div>
+          <div class="field"><label for="f-email">Email</label><input type="email" id="f-email" autocomplete="email" placeholder="you@example.com"><p class="err" id="err-email" role="alert"></p></div>
+        </div>
+        <label class="switch" style="align-items:flex-start"><input type="checkbox" id="f-agree"><span class="tr"></span>
+          <span>I understand this is a demo plan saved only in my browser — no booking, email or payment is made.</span></label>
+        <p class="err" id="err-agree" role="alert"></p>
+      </fieldset>
+      <div class="planner-nav">
+        <button type="button" class="btn btn-ghost" id="btn-back">← Back</button>
+        <button type="button" class="btn btn-gold" id="btn-next">Continue →</button>
+      </div>
+    </form>
+  </div>
+  <aside class="summary-card" aria-live="polite">
+    <span class="demo-tag">Live summary</span>
+    <h3 style="margin:.9rem 0 .4rem">Your night so far</h3>
+    <dl class="kv" id="plan-summary"></dl>
+    <div class="k mono" style="color:var(--muted)">Conditions score</div>
+    <div style="font-family:var(--serif);font-size:2.4rem;color:#fff" id="plan-score">—</div>
+    <div style="height:6px;border-radius:99px;background:var(--panel2);overflow:hidden;margin:.6rem 0 1rem">
+      <div id="score-bar" style="height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--gold));transition:width .7s var(--ease)"></div></div>
+    <p class="small">Score folds in seeing, cloud, sky darkness and that night's moonlight. Plans persist in this browser (localStorage) and can be cancelled from My Observations or the dashboard.</p>
+  </aside>
+</div>
+</div>
+</div></section>
+</main>
+<div class="concept-banner">Portfolio concept by Novelle Media · Astraeum is a fictional observatory · All listings, prices &amp; data are labelled demo content</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="logo" href="index.html" aria-label="Astraeum home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="#dcb46e"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="#7ee0e6" stroke-width="1.4" transform="rotate(-24 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="rgba(220,180,110,.65)" stroke-width="1.2" transform="rotate(38 24 24)"/><circle cx="41" cy="15" r="2.6" fill="#7ee0e6"/><circle cx="9" cy="34" r="2" fill="#f0d29a"/></svg><span><span class="word">ASTRAEUM</span><span class="sub" style="display:block">Observatory · Planetarium</span></span></a>
+      <p class="small" style="margin-top:1.2rem;max-width:38ch">A concept platform for a space observatory and planetarium: interactive star map, sky-events calendar, observation planner and astronomer dashboard — built as a website-development portfolio piece.</p>
+      <p style="margin-top:1.1rem"><span class="demo-tag">Demo · data stays in your browser</span></p>
+    </div>
+    <nav aria-label="Explore"><h4>Explore</h4>
+      <a href="star-map.html">Interactive star map</a><a href="calendar.html">Sky events calendar</a>
+      <a href="planets.html">Planet explorer</a><a href="journal.html">Observatory journal</a></nav>
+    <nav aria-label="Plan"><h4>Plan</h4>
+      <a href="planner.html">Observation planner</a><a href="saved.html">My observations</a>
+      <a href="dashboard.html">Astronomer dashboard</a><a href="contact.html">Visit &amp; contact</a></nav>
+    <div><h4>Tonight</h4>
+      <p class="small">Moon: <span data-moon-name>—</span> · <span data-moon-illum>—</span> illuminated<br>
+      <span class="mono" style="color:var(--cyan)">Computed in your browser</span></p>
+      <p class="small" style="margin-top:1rem">Demo opening hours<br>Wed–Sun · 10:00–23:00<br>South Terrace &amp; Main Dome</p></div>
+  </div>
+  <div class="legal">
+    <span>© Astraeum — fictional concept. No real tickets, bookings or payments.</span>
+    <span>Imagery: Unsplash stock · Saved data: browser localStorage only</span>
+  </div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/ui.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){window.ASTRA_UI.initPlanner();});</script>
+</body>
+</html>

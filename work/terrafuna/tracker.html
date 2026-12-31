@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracker map — TERRAFAUNA (portfolio concept)</title>
+<meta name="description" content="Animated demo animal tracker with selectable collars, route playback and scrubbing. Illustrative movement only.">
+<meta property="og:title" content="Tracker map — TERRAFAUNA">
+<meta property="og:description" content="Animated demo animal tracker with selectable collars, route playback and scrubbing. Illustrative movement only.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="tracker">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><a class="brand" href="index.html">TERRA<em>FAUNA</em></a>
+<button class="burger" aria-expanded="false" aria-controls="rail">☰ Menu</button></header>
+<div class="scrim" aria-hidden="true"></div>
+<aside class="rail" id="rail" aria-label="Primary">
+<a class="brand" href="index.html">TERRA<em>FAUNA</em></a>
+<p class="brand-sub">Wildlife conservation platform</p>
+<nav><a href="index.html"><span class="n">01</span>Home</a>
+<a href="species.html"><span class="n">02</span>Species</a>
+<a href="tracker.html" aria-current="page"><span class="n">03</span>Tracker map</a>
+<a href="habitats.html"><span class="n">04</span>Habitats</a>
+<a href="projects.html"><span class="n">05</span>Projects</a>
+<a href="report.html"><span class="n">06</span>Report a sighting</a>
+<a href="my-sightings.html"><span class="n">07</span>My sightings</a>
+<a href="ranger.html"><span class="n">08</span>Ranger desk</a>
+<a href="journal.html"><span class="n">09</span>Field journal</a></nav>
+<a class="btn ochre small rail-cta" href="report.html">Report a sighting</a>
+<p class="rail-foot">Portfolio concept by Novelle Media. Demo data only — saved in your browser (localStorage), nothing is sent anywhere.</p>
+</aside>
+<div class="main" id="main">
+<p class="concept-bar">Portfolio concept · Demo <span>— illustrative data, not a live conservation service. Sightings &amp; saves persist only in this browser (localStorage).</span></p>
+<section style="padding-bottom:1rem"><div class="wrap">
+<p class="eyebrow rv">Tracker map · illustrative movement</p><h1 class="rv" style="font-size:clamp(2.6rem,6vw,4.6rem)">Follow four<br>demo collars.</h1>
+<p class="lede rv d1" style="margin-top:1rem">Select an animal, press play, or scrub the route yourself. Every path is invented demo movement on a stylised map — not real telemetry.</p></div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="tracker-layout">
+<div class="animal-list" id="animal-list" role="group" aria-label="Tracked demo animals"></div>
+<div>
+<div class="map-box">
+<svg viewBox="0 0 900 460" role="img" aria-label="Stylised demo map with an animated animal movement route" style="width:100%;height:auto">
+<defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="rgba(23,61,42,.12)"/></pattern></defs>
+<rect width="900" height="460" fill="url(#grid)"/>
+<g fill="none" stroke="rgba(23,61,42,.28)"><ellipse cx="170" cy="350" rx="150" ry="75"/><ellipse cx="170" cy="350" rx="95" ry="46"/><ellipse cx="170" cy="350" rx="45" ry="22"/><ellipse cx="730" cy="130" rx="170" ry="85"/><ellipse cx="730" cy="130" rx="105" ry="52"/><ellipse cx="460" cy="230" rx="130" ry="64"/></g>
+<path d="M0,420 C220,380 340,440 560,395 C720,362 820,400 900,375" fill="none" stroke="#7fa8a0" stroke-width="14" stroke-linecap="round" opacity=".55"/>
+<text x="36" y="52" style="font:800 14px Archivo;letter-spacing:.2em;fill:#3d6b4f">DEMO RESERVE — STYLISED MAP</text>
+<text x="700" y="448" style="font:700 13px Archivo;letter-spacing:.14em;fill:#4d7a72">SEASONAL RIVER</text>
+<path id="track-ghost" fill="none" stroke="rgba(23,61,42,.35)" stroke-width="2.5" stroke-dasharray="3 8"/>
+<path id="track-path" fill="none" stroke="#b5522f" stroke-width="4" stroke-linecap="round"/>
+<circle id="track-dot" r="12" cx="60" cy="360" fill="#fff" stroke="#b5522f" stroke-width="5"/>
+</svg>
+<div class="map-controls">
+<button class="btn small" id="track-play">▶ Play route</button>
+<button class="btn small ghost" id="track-reset">Reset</button>
+<label for="track-slider" style="font-weight:700;font-size:.85rem">Scrub route</label>
+<input type="range" id="track-slider" min="0" max="1000" value="0" aria-label="Scrub along the demo route">
+</div>
+<p id="track-readout" aria-live="polite" style="font-weight:700;margin-top:.8rem"></p>
+</div>
+<div class="panel" id="track-info" style="margin-top:1.2rem"></div>
+</div></div></div></section>
+<footer><div class="wrap"><div class="cols">
+<div><p class="eyebrow" style="color:var(--ochre)">Terrafauna</p>
+<p>A wildlife conservation platform concept: species catalogue, demo animal tracker, habitat explorer, sighting reports and a ranger verification desk.</p></div>
+<div><h4>Explore</h4><a href="species.html">Species catalogue</a><a href="tracker.html">Tracker map</a><a href="habitats.html">Habitats</a><a href="projects.html">Projects</a></div>
+<div><h4>Take part</h4><a href="report.html">Report a sighting</a><a href="my-sightings.html">My sightings</a><a href="ranger.html">Ranger desk</a><a href="journal.html">Field journal</a></div>
+<div><h4>About this demo</h4><a href="journal.html#contact">Contact (demo form)</a><a href="index.html#faq">FAQ</a></div>
+</div>
+<p class="foot-note">TERRAFAUNA is a portfolio concept created for demonstration. Species statuses, tracker routes and project figures are illustrative demo data — not real conservation statistics, telemetry or fundraising. Photography via Unsplash (see README for licensing notes). Data you enter is stored only in your browser via localStorage; a production build would connect to a real sightings database, ranger accounts and verified telemetry feeds.</p>
+</div></footer>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field journal — TERRAFAUNA (portfolio concept)</title>
+<meta name="description" content="Demo field-journal article and contact form for the TERRAFAUNA portfolio concept.">
+<meta property="og:title" content="Field journal — TERRAFAUNA">
+<meta property="og:description" content="Demo field-journal article and contact form for the TERRAFAUNA portfolio concept.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="journal">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><a class="brand" href="index.html">TERRA<em>FAUNA</em></a>
+<button class="burger" aria-expanded="false" aria-controls="rail">☰ Menu</button></header>
+<div class="scrim" aria-hidden="true"></div>
+<aside class="rail" id="rail" aria-label="Primary">
+<a class="brand" href="index.html">TERRA<em>FAUNA</em></a>
+<p class="brand-sub">Wildlife conservation platform</p>
+<nav><a href="index.html"><span class="n">01</span>Home</a>
+<a href="species.html"><span class="n">02</span>Species</a>
+<a href="tracker.html"><span class="n">03</span>Tracker map</a>
+<a href="habitats.html"><span class="n">04</span>Habitats</a>
+<a href="projects.html"><span class="n">05</span>Projects</a>
+<a href="report.html"><span class="n">06</span>Report a sighting</a>
+<a href="my-sightings.html"><span class="n">07</span>My sightings</a>
+<a href="ranger.html"><span class="n">08</span>Ranger desk</a>
+<a href="journal.html" aria-current="page"><span class="n">09</span>Field journal</a></nav>
+<a class="btn ochre small rail-cta" href="report.html">Report a sighting</a>
+<p class="rail-foot">Portfolio concept by Novelle Media. Demo data only — saved in your browser (localStorage), nothing is sent anywhere.</p>
+</aside>
+<div class="main" id="main">
+<p class="concept-bar">Portfolio concept · Demo <span>— illustrative data, not a live conservation service. Sightings &amp; saves persist only in this browser (localStorage).</span></p>
+
+<section style="padding-bottom:1rem"><div class="wrap">
+<div class="journal-hero rv"><img src="https://images.unsplash.com/photo-1497206365907-f5e630693df0?w=1600&q=80&auto=format&fit=crop" alt="Flamingos feeding in a shallow lagoon at dawn (stock photo)">
+<div class="cap"><p class="eyebrow" style="color:#ffe9c9">Field journal · demo article</p>
+<h1 style="color:#fff;font-size:clamp(2.4rem,5.5vw,4.2rem)">Reading a lagoon<br>by its pink shoreline</h1>
+<p>Demo editorial · 5-minute read · Written for this portfolio concept</p></div></div>
+</div></section>
+<section style="padding-top:1rem"><div class="wrap"><div class="prose rv">
+<p class="lede">At first light the lagoon looks empty. Then the shoreline moves — a slow pink tide of flamingos filter-feeding through the shallows, heads down, feet stirring the sediment into clouds of food.</p>
+<p>Community monitors on this (fictional, demo) wetland start their counts before the heat shimmer rises. They are not just counting birds. A flamingo flock is a water-quality report written in feathers: the algae and brine shrimp the birds filter only thrive within a narrow band of salinity and nutrient levels. When the pink tide thins, something upstream has changed.</p>
+<h3 style="margin:1.6rem 0 .6rem">What a count actually records</h3>
+<p>Each dawn survey logs flock size, behaviour and water level — the same three fields our sighting report asks for. Over a season, those simple records sketch the lagoon's rhythm: where birds gather after rain, which pans dry first, when the young fledge. Rangers verify the reports, and the verified pattern — not any single sighting — is what guides protection work.</p>
+<h3 style="margin:1.6rem 0 .6rem">Why demo data stays labelled</h3>
+<p>This article is editorial dressing for a portfolio concept, so it invents no statistics and quotes no real rangers. The platform it demonstrates is real development, though: try the report flow, then verify your own sighting in the ranger desk.</p>
+<div class="hero-actions"><a class="btn" href="report.html">Report a sighting</a><a class="btn ghost" href="habitat-detail.html?id=wetland">Explore wetlands</a></div>
+</div></div></section>
+<section id="contact" style="background:var(--sand)"><div class="wrap">
+<div class="detail-hero" style="padding-top:0">
+<div class="rv"><p class="eyebrow">Contact · demo form</p><h2>Write to the<br>field station.</h2>
+<p class="lede">Validated in your browser and stored only in localStorage with a reference number — nothing is emailed in this concept. A production build would route this to a real inbox or CRM.</p></div>
+<form id="contact-form" class="panel rv d1" novalidate>
+<div class="field"><label for="c-name">Your name</label><input id="c-name" type="text" autocomplete="name"></div>
+<div class="field" style="margin-top:1rem"><label for="c-email">Email</label><input id="c-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field" style="margin-top:1rem"><label for="c-msg">Message</label><textarea id="c-msg" rows="4" placeholder="Tell us about your reserve, project or question…"></textarea></div>
+<p class="err" id="c-err" role="alert"></p>
+<button class="btn" type="submit">Send demo message</button>
+</form></div></div></section>
+
+<footer><div class="wrap"><div class="cols">
+<div><p class="eyebrow" style="color:var(--ochre)">Terrafauna</p>
+<p>A wildlife conservation platform concept: species catalogue, demo animal tracker, habitat explorer, sighting reports and a ranger verification desk.</p></div>
+<div><h4>Explore</h4><a href="species.html">Species catalogue</a><a href="tracker.html">Tracker map</a><a href="habitats.html">Habitats</a><a href="projects.html">Projects</a></div>
+<div><h4>Take part</h4><a href="report.html">Report a sighting</a><a href="my-sightings.html">My sightings</a><a href="ranger.html">Ranger desk</a><a href="journal.html">Field journal</a></div>
+<div><h4>About this demo</h4><a href="journal.html#contact">Contact (demo form)</a><a href="index.html#faq">FAQ</a></div>
+</div>
+<p class="foot-note">TERRAFAUNA is a portfolio concept created for demonstration. Species statuses, tracker routes and project figures are illustrative demo data — not real conservation statistics, telemetry or fundraising. Photography via Unsplash (see README for licensing notes). Data you enter is stored only in your browser via localStorage; a production build would connect to a real sightings database, ranger accounts and verified telemetry feeds.</p>
+</div></footer>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

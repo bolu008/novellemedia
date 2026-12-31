@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astraeum — Observatory & Planetarium (Portfolio Concept)</title>
+<meta name="description" content="Astraeum is a fictional observatory and planetarium concept: interactive star map, sky-events calendar, planet explorer and observation planner. Demo data throughout.">
+<meta property="og:title" content="Astraeum — Observatory & Planetarium (Portfolio Concept)">
+<meta property="og:description" content="Astraeum is a fictional observatory and planetarium concept: interactive star map, sky-events calendar, planet explorer and observation planner. Demo data throughout.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1600&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='6' fill='%23dcb46e'/%3E%3Cellipse cx='24' cy='24' rx='21' ry='9' fill='none' stroke='%237ee0e6' stroke-width='2' transform='rotate(-24 24 24)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="datastrip"><div class="wrap">
+  <span>✦ <b id="utc-clock">--:--:-- UTC</b></span>
+  <span class="moonwidget"><span class="moon-dot" id="moon-dot" aria-hidden="true"><i></i></span><span><b id="moon-name">Moon</b> · <span id="moon-illum">—</span> <span class="hide-s">(computed demo)</span></span></span>
+  <span class="hide-s">Concept observatory · demo data throughout</span>
+  <span class="sp"></span>
+  <a href="saved.html" style="color:var(--gold2)">★ My Observations</a>
+</div></div>
+<header class="site"><div class="wrap"><div class="bar">
+  <a class="logo" href="index.html" aria-label="Astraeum home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="#dcb46e"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="#7ee0e6" stroke-width="1.4" transform="rotate(-24 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="rgba(220,180,110,.65)" stroke-width="1.2" transform="rotate(38 24 24)"/><circle cx="41" cy="15" r="2.6" fill="#7ee0e6"/><circle cx="9" cy="34" r="2" fill="#f0d29a"/></svg><span><span class="word">ASTRAEUM</span><span class="sub" style="display:block">Observatory · Planetarium</span></span></a>
+  <nav class="main" aria-label="Main navigation"><a href="star-map.html">Star Map</a><a href="calendar.html">Sky Calendar</a><a href="planets.html">Planets</a><a href="planner.html">Planner</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Visit & Contact</a><a class="btn btn-gold btn-sm" href="planner.html">Plan a night ✦</a></nav>
+  <button class="burger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"><a href="star-map.html">Star Map</a><a href="calendar.html">Sky Calendar</a><a href="planets.html">Planets</a><a href="planner.html">Planner</a><a href="journal.html">Journal</a><a href="dashboard.html">Dashboard</a><a href="contact.html">Visit & Contact</a><a href="saved.html">★ My Observations</a></nav>
+</div></header>
+<main id="main">
+
+<!-- 1 · HERO -->
+<section class="hero">
+<canvas id="starfield" aria-hidden="true"></canvas>
+<div class="wrap"><div class="hero-grid">
+  <div>
+    <p class="eyebrow fade-up">Observatory · Planetarium · Dark-sky terrace</p>
+    <h1 style="margin-top:1.3rem">
+      <span class="line"><span>The night sky,</span></span>
+      <span class="line"><span><em class="it">brought</em> within</span></span>
+      <span class="line"><span>reach.</span></span>
+    </h1>
+    <p class="lede fade-up" style="margin-top:1.6rem;animation-delay:.35s">Chart the constellations on a living star map, follow meteor showers and conjunctions on the sky calendar, then plan your own night at the eyepiece — telescope, target, conditions and all.</p>
+    <div class="cta-row fade-up" style="animation-delay:.5s">
+      <a class="btn btn-gold" href="planner.html">Plan an observation ✦</a>
+      <a class="btn btn-ghost" href="star-map.html">Open the star map</a>
+    </div>
+    <div class="hero-stats fade-up" style="animation-delay:.65s">
+      <div><div class="n">6</div><div class="l">Charted constellations</div></div>
+      <div><div class="n">8</div><div class="l">Planets to explore</div></div>
+      <div><div class="n">12</div><div class="l">Pages in this concept</div></div>
+    </div>
+    <p class="scroll-hint mono"><span class="track" aria-hidden="true"></span> Scroll — the sky unfolds</p>
+  </div>
+  <div class="orbit-stage" role="img" aria-label="Earth seen from orbit, encircled by animated orbital rings">
+    <div class="ring r3 spin-slow"><span class="sat"></span></div>
+    <div class="ring r2 spin-rev"><span class="sat"></span></div>
+    <div class="ring r1 spin"><span class="sat"></span></div>
+    <div class="core"><img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=1600&auto=format&fit=crop" alt="Earth's full disc against black space (stock imagery)"></div>
+    <div class="orbit-chip chip-a">Moon tonight<b><span data-moon-name>—</span></b></div>
+    <div class="orbit-chip chip-b">Illumination<b><span data-moon-illum>—</span></b></div>
+  </div>
+</div></div>
+</section>
+
+<!-- 2 · TONIGHT STRIP -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Tonight at Astraeum</p>
+    <h2 style="margin-top:.9rem">Conditions for <em class="it">this evening</em></h2>
+  </div><span class="demo-tag">Moon computed live · conditions are demo</span></div>
+  <div class="tonight reveal">
+    <div class="cell"><div class="k">Moon phase</div><div class="v" id="tonight-moon">—</div><div class="s" id="tonight-illum">Computed from today's date</div></div>
+    <div class="cell"><div class="k">Astronomical darkness</div><div class="v">21:47</div><div class="s">Demo time — a production site would compute this for your location</div></div>
+    <div class="cell"><div class="k">Seeing forecast</div><div class="v" id="tonight-seeing">III — steady</div><div class="s">Demo Antoniadi scale estimate for the terrace</div></div>
+    <div class="cell"><div class="k">Terrace status</div><div class="v">Open</div><div class="s">Demo status · red torches provided at the door</div></div>
+  </div>
+</div></section>
+
+<!-- 3 · TONIGHT / FEATURED EXPERIENCES -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Under the dome &amp; on the terrace</p>
+    <h2 style="margin-top:.9rem">Three ways to <em class="it">meet the sky</em></h2>
+  </div><a class="arrow-link" href="calendar.html">Full sky calendar <span class="arr">→</span></a></div>
+  <div class="grid3">
+    <article class="card reveal"><div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600&auto=format&fit=crop" alt="Earth at night traced with city lights (stock photo)" loading="lazy"><span class="badge">Main Dome</span></div>
+      <div class="body"><span class="meta">Planetarium shows · demo listings</span><h3>Tonight's Sky, Live</h3>
+      <p>A presenter flies you from tonight's actual sky to the edge of the observable universe — no two shows are ever the same.</p>
+      <div class="foot"><a class="arrow-link" href="calendar.html">See show times <span class="arr">→</span></a></div></div></article>
+    <article class="card reveal d1"><div class="thumb"><img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?q=80&w=1600&auto=format&fit=crop" alt="A dense field of stars (stock photo)" loading="lazy"><span class="badge">South Terrace</span></div>
+      <div class="body"><span class="meta">Public observing · demo listings</span><h3>At the Eyepiece</h3>
+      <p>Saturn's rings, lunar crater shadows and double stars through the big reflector, with astronomers on hand to guide you.</p>
+      <div class="foot"><a class="arrow-link" href="planner.html">Plan your session <span class="arr">→</span></a></div></div></article>
+    <article class="card reveal d2"><div class="thumb"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=1600&auto=format&fit=crop" alt="The Milky Way over a dark mountain horizon (stock photo)" loading="lazy"><span class="badge">Dark Field</span></div>
+      <div class="body"><span class="meta">Meteor watches · demo listings</span><h3>Recliner Astronomy</h3>
+      <p>Blankets, hot drinks and a whole sky of falling stars. The most democratic event in astronomy — no equipment needed.</p>
+      <div class="foot"><a class="arrow-link" href="calendar.html">Find a shower peak <span class="arr">→</span></a></div></div></article>
+  </div>
+</div></section>
+
+<!-- 4 · SIGNATURE: SCROLL-DRAWN CONSTELLATION -->
+<section class="block constellation-sec"><div class="wrap">
+  <div class="constel-wrap">
+    <div class="reveal">
+      <p class="eyebrow">Signature · drawn as you scroll</p>
+      <h2 style="margin:1rem 0 1.1rem">Constellations, <em class="it">line by line</em></h2>
+      <div id="constel-info" aria-live="polite"></div>
+      <div class="constel-picker" id="constel-picker" role="group" aria-label="Choose a constellation to draw"></div>
+      <p class="small" style="margin-top:1.2rem">Stylised chart positions for demonstration — the full interactive map lets you toggle labels, grid and connecting lines.</p>
+    </div>
+    <svg class="constel-svg reveal d1" id="home-constel" viewBox="0 0 1000 640" role="img" aria-label="Stylised constellation line drawing"></svg>
+  </div>
+</div></section>
+
+<!-- 5 · PLANETARIUM SHOWS RAIL -->
+<section class="block"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Planetarium programme</p>
+    <h2 style="margin-top:.9rem">Shows under the <em class="it">great dome</em></h2>
+    <p class="lede">Demo programme titles — in production these would carry real dates, runtimes and seat booking.</p>
+  </div><a class="arrow-link" href="calendar.html">Calendar &amp; times <span class="arr">→</span></a></div>
+  <div class="rail reveal" aria-label="Planetarium shows, scroll horizontally">
+    <article class="show-card"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1600&auto=format&fit=crop" alt="A glowing nebula bubble in deep space (stock imagery)" loading="lazy"><div class="veil"></div>
+      <div class="info"><span class="dur">45 min · demo show</span><h3>Voyager: The Farthest Shore</h3><p>Follow two 1977 spacecraft beyond the Sun's bubble into interstellar space.</p></div></article>
+    <article class="show-card"><img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?q=80&w=1600&auto=format&fit=crop" alt="A spiral galaxy in deep space (stock photo)" loading="lazy"><div class="veil"></div>
+      <div class="info"><span class="dur">40 min · demo show</span><h3>Black Holes: Event Horizon</h3><p>Falling past the point of no return, visualised in full dome.</p></div></article>
+    <article class="show-card"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=1600&auto=format&fit=crop" alt="The Milky Way arching over a dark landscape (stock photo)" loading="lazy"><div class="veil"></div>
+      <div class="info"><span class="dur">35 min · demo show</span><h3>Tonight's Sky, Live</h3><p>Exactly what is overhead this evening, narrated by a working astronomer.</p></div></article>
+    <article class="show-card"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop" alt="Stars over alpine peaks (stock photo)" loading="lazy"><div class="veil"></div>
+      <div class="info"><span class="dur">40 min · demo show</span><h3>Aurora: Lights of the North</h3><p>The physics and folklore of the northern lights, filmed in full dome.</p></div></article>
+    <article class="show-card"><img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?q=80&w=1600&auto=format&fit=crop" alt="The red planet Mars (stock imagery)" loading="lazy"><div class="veil"></div>
+      <div class="info"><span class="dur">45 min · demo show</span><h3>Standing on Mars</h3><p>Blue sunsets, dust devils and the tallest volcano in the solar system.</p></div></article>
+  </div>
+</div></section>
+
+<!-- 6 · PLANET ORBIT LAB -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Planet explorer</p>
+    <h2 style="margin-top:.9rem">Eight worlds, <em class="it">one orbit map</em></h2>
+    <p class="lede">Tap a planet on its orbit. Figures are a labelled demo dataset of rounded public values.</p>
+  </div><a class="arrow-link" href="planets.html">All eight planets <span class="arr">→</span></a></div>
+  <div class="planet-lab">
+    <div class="orbit-map reveal" id="orbit-map" role="group" aria-label="Interactive orbit map — choose a planet"><div class="sun" aria-hidden="true"></div></div>
+    <div class="planet-readout reveal d1" id="planet-readout" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- 7 · STAR MAP TEASER BAND -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="newsletter reveal">
+    <img class="bg" src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?q=80&w=1600&auto=format&fit=crop" alt="" loading="lazy">
+    <div class="inner">
+      <p class="eyebrow" style="justify-content:center">Interactive star map</p>
+      <h2 style="margin:1rem 0">Every star has a <em class="it">story</em></h2>
+      <p class="lede" style="margin:0 auto">Six charted constellations with clickable figures, mythology, best-seen seasons and save-for-later — plus label, grid and line toggles for learning the sky your way.</p>
+      <p style="margin-top:1.8rem"><a class="btn btn-gold" href="star-map.html">Explore the star map ✦</a></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 8 · STORY / THE OBSERVATORY -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="split">
+    <div class="visual reveal">
+      <div class="ring-deco" aria-hidden="true"></div>
+      <img class="main-img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop" alt="The Milky Way over snowy alpine peaks (stock photo)" loading="lazy">
+      <img class="float-img" src="https://images.unsplash.com/photo-1447433589675-4aaa569f3e05?q=80&w=1600&auto=format&fit=crop" alt="Lunar craters in raking light (stock photo)" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <p class="eyebrow">The observatory</p>
+      <h2 style="margin:1rem 0 1.1rem">Built for the <em class="it">dark hours</em></h2>
+      <p class="lede">Astraeum is a fictional hilltop observatory imagined for this concept: a 14-inch reflector under a rotating dome, a 120-seat planetarium, and a south terrace that faces the ecliptic — the highway the Moon and planets travel.</p>
+      <ul class="tick-list">
+        <li>Shielded, warm-coloured lighting so the Milky Way survives the car park.</li>
+        <li>Red-light discipline everywhere after dusk to protect night vision.</li>
+        <li>Step-free terrace access and seated eyepiece positions (concept specification).</li>
+        <li>A working astronomer on every public night — never a recording.</li>
+      </ul>
+      <p style="margin-top:1.8rem"><a class="arrow-link" href="contact.html">About &amp; visiting <span class="arr">→</span></a></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 9 · INSTRUMENTS -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Instruments</p>
+    <h2 style="margin-top:.9rem">Glass, mirrors &amp; <em class="it">patience</em></h2>
+  </div><span class="demo-tag">Concept specification</span></div>
+  <div class="instruments">
+    <div class="inst reveal"><span class="no">01 / MAIN DOME</span><h3>The 14-inch Reflector</h3>
+      <p>Our light bucket for galaxies and nebulae. At 355mm of aperture it gathers roughly 2,000 times the light of the dark-adapted eye.</p>
+      <p class="spec-line">355mm · f/10 · equatorial fork</p></div>
+    <div class="inst reveal d1"><span class="no">02 / TERRACE</span><h3>The 120mm Refractor</h3>
+      <p>A sealed lens telescope for razor-sharp lunar and planetary views — the instrument that splits double stars and shows Saturn's Cassini division.</p>
+      <p class="spec-line">120mm · f/7.5 · apochromatic</p></div>
+    <div class="inst reveal d2"><span class="no">03 / DARK FIELD</span><h3>Binocular Bank</h3>
+      <p>Mounted 15×70 binoculars for sweeping the Milky Way's star clouds — often the view visitors remember longest.</p>
+      <p class="spec-line">15×70 · parallelogram mounts</p></div>
+  </div>
+</div></section>
+
+<!-- 10 · HOW THE PLANNER WORKS -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Observation planner</p>
+    <h2 style="margin-top:.9rem">From “clear tonight?” to <em class="it">a real plan</em></h2>
+    <p class="lede">A validated four-step flow with a live summary and conditions score. Your plan is saved in this browser and read back on your observations page.</p>
+  </div><a class="btn btn-gold" href="planner.html">Start planning</a></div>
+  <div class="steps">
+    <div class="step reveal"><div class="big">1</div><h3>When &amp; where</h3><p>Date, start time, location and how dark your sky really is — validated so you cannot book last Tuesday.</p></div>
+    <div class="step reveal d1"><div class="big">2</div><h3>Choose a target</h3><p>A constellation, a planet, the Moon or a meteor radiant, plus what you want from the session.</p></div>
+    <div class="step reveal d2"><div class="big">3</div><h3>Equipment</h3><p>Refractor, reflector, catadioptric or naked eye — guidance matched to your experience level.</p></div>
+    <div class="step reveal d3"><div class="big">4</div><h3>Confirm</h3><p>Seeing, cloud and moonlight combine into a conditions score, then a reference for your saved plan.</p></div>
+  </div>
+</div></section>
+
+<!-- 11 · UPCOMING SKY EVENTS -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Sky events calendar</p>
+    <h2 style="margin-top:.9rem">Coming up <em class="it">overhead</em></h2>
+    <p class="lede">Demo listings seeded relative to today — add your own from the astronomer dashboard and they flow straight into this list and the calendar.</p>
+  </div><a class="arrow-link" href="calendar.html">Open the calendar <span class="arr">→</span></a></div>
+  <div class="event-rows reveal" id="home-events" aria-live="polite"></div>
+</div></section>
+
+<!-- 12 · JOURNAL TEASER -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Observatory journal</p>
+    <h2 style="margin-top:.9rem">Notes from the <em class="it">night shift</em></h2>
+  </div><a class="arrow-link" href="journal.html">All articles <span class="arr">→</span></a></div>
+  <div class="grid3">
+    <article class="card reveal"><div class="thumb"><img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=1600&auto=format&fit=crop" alt="The Milky Way over a dark mountain horizon (stock photo)" loading="lazy"><span class="badge">Field Guide</span></div>
+      <div class="body"><span class="meta">Demo article · 6 min</span><h3>How to Read a Dark Sky</h3><p>Dark adaptation, averted vision and the twenty minutes that change everything you can see.</p>
+      <div class="foot"><a class="arrow-link" href="article.html?id=dark-sky-etiquette">Read <span class="arr">→</span></a></div></div></article>
+    <article class="card reveal d1"><div class="thumb"><img src="https://images.unsplash.com/photo-1447433589675-4aaa569f3e05?q=80&w=1600&auto=format&fit=crop" alt="Lunar craters in raking light (stock photo)" loading="lazy"><span class="badge">Lunar Notes</span></div>
+      <div class="body"><span class="meta">Demo article · 5 min</span><h3>The Moon, Phase by Phase</h3><p>Why the terminator line is the best place on the Moon to point a telescope.</p>
+      <div class="foot"><a class="arrow-link" href="article.html?id=moon-phases">Read <span class="arr">→</span></a></div></div></article>
+    <article class="card reveal d2"><div class="thumb"><img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?q=80&w=1600&auto=format&fit=crop" alt="A dense field of stars (stock photo)" loading="lazy"><span class="badge">Instruments</span></div>
+      <div class="body"><span class="meta">Demo article · 7 min</span><h3>Refractor, Reflector, or Something Else?</h3><p>A plain-language tour of the three telescope families in our planner.</p>
+      <div class="foot"><a class="arrow-link" href="article.html?id=telescope-types">Read <span class="arr">→</span></a></div></div></article>
+  </div>
+</div></section>
+
+<!-- 13 · VISIT / DEMO PRICING -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div>
+    <p class="eyebrow">Visit</p>
+    <h2 style="margin-top:.9rem">Demo admission, <em class="it">honestly labelled</em></h2>
+    <p class="lede">Illustrative prices for the concept only — nothing here can be bought, and no payment is taken anywhere on this site.</p>
+  </div><span class="demo-tag">Demo prices</span></div>
+  <div class="visit-grid">
+    <div class="price-card reveal"><span class="mono" style="color:var(--cyan)">Planetarium</span><div class="amt">£9</div><p class="small">per person · demo price</p>
+      <ul><li>One full-dome show</li><li>Live presenter Q&amp;A</li><li>Exhibition gallery access</li></ul>
+      <a class="btn btn-ghost" href="calendar.html">See show listings</a></div>
+    <div class="price-card featured reveal d1"><span class="mono" style="color:var(--gold)">Observing Night</span><div class="amt">£16</div><p class="small">per person · demo price</p>
+      <ul><li>Terrace telescopes with astronomers</li><li>Planetarium show included</li><li>Red torch &amp; star chart to keep</li><li>Weather rebooking (concept policy)</li></ul>
+      <a class="btn btn-gold" href="planner.html">Plan your night</a></div>
+    <div class="price-card reveal d2"><span class="mono" style="color:var(--cyan)">Membership</span><div class="amt">£48</div><p class="small">per year · demo price</p>
+      <ul><li>Unlimited planetarium shows</li><li>Members' dark-sky nights</li><li>Telescope clinic priority</li></ul>
+      <a class="btn btn-ghost" href="contact.html">Ask about membership</a></div>
+  </div>
+</div></section>
+
+<!-- 14 · FAQ + NEWSLETTER -->
+<section class="block" style="padding-top:0"><div class="wrap">
+  <div class="split" style="align-items:start">
+    <div class="reveal">
+      <p class="eyebrow">Questions</p>
+      <h2 style="margin:1rem 0 1.6rem">Before you <em class="it">look up</em></h2>
+      <div class="faq">
+        <details><summary>What happens if it is cloudy?</summary><p class="a">The planetarium programme runs in all weathers. In this concept, outdoor observing would be rebooked free of charge — a production site would state its real policy here.</p></details>
+        <details><summary>Do I need my own telescope?</summary><p class="a">No. Terrace instruments and binoculars are provided in the concept specification, and the planner happily plans naked-eye sessions too.</p></details>
+        <details><summary>Is any of this real?</summary><p class="a">Astraeum is a fictional observatory created as a website-development portfolio concept. Listings, prices and conditions are labelled demo content; the moon-phase and clock widgets compute real values in your browser, and anything you save stays in your browser's localStorage.</p></details>
+        <details><summary>Can I add my own events?</summary><p class="a">Yes — the astronomer dashboard lets you create, edit and delete events, and they appear immediately on the sky calendar and homepage list. It all persists only in this browser.</p></details>
+      </div>
+    </div>
+    <div class="newsletter reveal d1">
+      <img class="bg" src="https://images.unsplash.com/photo-1447433589675-4aaa569f3e05?q=80&w=1600&auto=format&fit=crop" alt="" loading="lazy">
+      <div class="inner">
+        <p class="eyebrow" style="justify-content:center">The Dark Sky Letter</p>
+        <h3 style="font-size:2.1rem;margin:.9rem 0">One email per lunation</h3>
+        <p class="small">Meteor peaks, planet pairings and the best night of the month — a demo signup saved only in this browser.</p>
+        <form class="inline-form" data-newsletter novalidate>
+          <label class="mono" for="news-email" style="position:absolute;left:-9999px">Email address</label>
+          <input type="email" id="news-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn-gold" type="submit">Subscribe ✦</button>
+        </form>
+        <p class="form-msg" role="status"></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+<div class="concept-banner">Portfolio concept by Novelle Media · Astraeum is a fictional observatory · All listings, prices &amp; data are labelled demo content</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="logo" href="index.html" aria-label="Astraeum home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="#dcb46e"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="#7ee0e6" stroke-width="1.4" transform="rotate(-24 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="rgba(220,180,110,.65)" stroke-width="1.2" transform="rotate(38 24 24)"/><circle cx="41" cy="15" r="2.6" fill="#7ee0e6"/><circle cx="9" cy="34" r="2" fill="#f0d29a"/></svg><span><span class="word">ASTRAEUM</span><span class="sub" style="display:block">Observatory · Planetarium</span></span></a>
+      <p class="small" style="margin-top:1.2rem;max-width:38ch">A concept platform for a space observatory and planetarium: interactive star map, sky-events calendar, observation planner and astronomer dashboard — built as a website-development portfolio piece.</p>
+      <p style="margin-top:1.1rem"><span class="demo-tag">Demo · data stays in your browser</span></p>
+    </div>
+    <nav aria-label="Explore"><h4>Explore</h4>
+      <a href="star-map.html">Interactive star map</a><a href="calendar.html">Sky events calendar</a>
+      <a href="planets.html">Planet explorer</a><a href="journal.html">Observatory journal</a></nav>
+    <nav aria-label="Plan"><h4>Plan</h4>
+      <a href="planner.html">Observation planner</a><a href="saved.html">My observations</a>
+      <a href="dashboard.html">Astronomer dashboard</a><a href="contact.html">Visit &amp; contact</a></nav>
+    <div><h4>Tonight</h4>
+      <p class="small">Moon: <span data-moon-name>—</span> · <span data-moon-illum>—</span> illuminated<br>
+      <span class="mono" style="color:var(--cyan)">Computed in your browser</span></p>
+      <p class="small" style="margin-top:1rem">Demo opening hours<br>Wed–Sun · 10:00–23:00<br>South Terrace &amp; Main Dome</p></div>
+  </div>
+  <div class="legal">
+    <span>© Astraeum — fictional concept. No real tickets, bookings or payments.</span>
+    <span>Imagery: Unsplash stock · Saved data: browser localStorage only</span>
+  </div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/ui.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){window.ASTRA_UI.initHome();});</script>
+</body>
+</html>

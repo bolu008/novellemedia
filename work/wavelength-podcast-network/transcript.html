@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transcript reader — WAVELENGTH Podcast Network (portfolio concept)</title>
+<meta name="description" content="Searchable demo transcript with highlighted matches and click-to-seek timestamps.">
+<meta property="og:title" content="Transcript reader — WAVELENGTH (portfolio concept)">
+<meta property="og:description" content="Searchable demo transcript with highlighted matches and click-to-seek timestamps.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='12' width='5' height='14' fill='%23ff4b33'/%3E%3Crect x='13' y='4' width='5' height='24' fill='%236c3bff'/%3E%3Crect x='22' y='9' width='5' height='18' fill='%23ffc531'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="transcript">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">PORTFOLIO CONCEPT — WAVELENGTH is a fictional podcast network built to demonstrate website development. Shows, hosts and analytics are demo content; audio is a generated tone loop.</div>
+<header class="site" id="site-header"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="WAVELENGTH home"><span class="logo-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Wavelength</a>
+<span class="onair"><i></i>ON AIR · DEMO</span>
+<button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+<nav class="main" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shows.html" aria-current="page">Shows</a><a href="discover.html">Discover</a><a href="hosts.html">Hosts</a><a href="playlists.html">My Queue</a><a href="dashboard.html">Creator Studio</a><a href="contact.html">About & Contact</a></nav>
+<a class="btn small primary" href="upload.html">＋ Upload episode</a>
+</div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap"><span class="eyebrow">Transcript reader</span>
+<h1 id="t-title" style="font-size:clamp(2.2rem,5.5vw,4rem)">Transcript</h1>
+<p class="lede" id="t-sub"></p>
+<div class="hero-actions"><button class="btn primary" id="t-play">▶ Play demo audio</button>
+<a class="btn" href="shows.html">Back to shows</a></div></div></section>
+<section class="section"><div class="wrap transcript">
+<div class="toolbar"><div class="field" style="flex:2"><label for="t-q">Search this transcript</label>
+<input id="t-q" type="search" placeholder="Try “quiet”, “clear”, “room”…"></div>
+<button class="btn" id="t-prev">↑ Prev match</button><button class="btn" id="t-next">↓ Next match</button></div>
+<p class="meta" id="t-count" aria-live="polite"></p>
+<div id="t-lines"></div>
+<p class="notice" style="margin-top:2rem">Demo transcript for a fictional episode. Click any timestamp to seek the demo audio; the active line highlights as it plays.</p>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Wavelength</a>
+<p>A fictional podcast network — a portfolio concept demonstrating a full listening, queueing, transcript and creator-studio platform.</p>
+<p><b>Demo data notice:</b> your queue, library, playlists, uploads and enquiries are stored only in this browser (localStorage). Nothing is sent to a server. A production version would connect accounts, real audio hosting, RSS feeds and analytics.</p></div>
+<div><h3>Listen</h3><ul><li><a href="shows.html">All shows</a></li><li><a href="discover.html">Discover &amp; demo chart</a></li><li><a href="hosts.html">Hosts</a></li><li><a href="playlists.html">Queue, library &amp; playlists</a></li></ul></div>
+<div><h3>Creators</h3><ul><li><a href="dashboard.html">Creator dashboard</a></li><li><a href="upload.html">Upload an episode</a></li><li><a href="transcript.html">Transcript reader</a></li><li><a href="contact.html">Pitch a show</a></li></ul></div>
+<div><h3>Concept</h3><ul><li>Portfolio concept — not a real network</li><li>Demo audio: generated tone loops</li><li>Demo analytics are labelled sample data</li><li>Stock photography via Unsplash</li></ul></div>
+</div>
+<p style="border-top:1px solid #57463a;padding-top:1rem;margin-top:2rem">© WAVELENGTH concept. Built as a website-development portfolio piece. No real downloads, ratings or listener figures are claimed anywhere on this site.</p>
+</div></footer>
+<div class="player" role="region" aria-label="Demo audio player">
+<div class="player-inner">
+<img id="p-img" src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=200&q=80" alt="Now playing cover artwork">
+<div class="now"><b id="p-title">Loading…</b><span id="p-sub"></span></div>
+<span class="demo-audio">Demo audio</span>
+<button class="p-btn" id="p-prev" aria-label="Previous episode in queue">⏮</button>
+<button class="p-btn" id="p-back" aria-label="Back 15 seconds">−15</button>
+<button class="p-main" id="p-play" aria-label="Play demo audio">▶</button>
+<button class="p-btn" id="p-fwd" aria-label="Forward 15 seconds">+15</button>
+<button class="p-btn" id="p-next" aria-label="Next episode in queue">⏭</button>
+<div class="seek-wrap"><span id="p-cur">0:00</span>
+<input class="seek" type="range" id="p-seek" min="0" max="120" value="0" aria-label="Seek within demo audio">
+<span class="t-end" id="p-end">0:00</span></div>
+<label class="sr" for="p-vol" style="font-size:.8rem">Vol</label>
+<input class="vol" type="range" id="p-vol" min="0" max="1" step="0.05" value="0.6" aria-label="Volume">
+<select id="p-speed" aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>

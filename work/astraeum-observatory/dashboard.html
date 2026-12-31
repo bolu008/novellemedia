@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astronomer Dashboard — Astraeum (Concept)</title>
+<meta name="description" content="Create, edit and delete sky events that flow to the calendar; read back observation plans; reset demo data. All in browser localStorage.">
+<meta property="og:title" content="Astronomer Dashboard — Astraeum (Concept)">
+<meta property="og:description" content="Create, edit and delete sky events that flow to the calendar; read back observation plans; reset demo data. All in browser localStorage.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1600&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='6' fill='%23dcb46e'/%3E%3Cellipse cx='24' cy='24' rx='21' ry='9' fill='none' stroke='%237ee0e6' stroke-width='2' transform='rotate(-24 24 24)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="datastrip"><div class="wrap">
+  <span>✦ <b id="utc-clock">--:--:-- UTC</b></span>
+  <span class="moonwidget"><span class="moon-dot" id="moon-dot" aria-hidden="true"><i></i></span><span><b id="moon-name">Moon</b> · <span id="moon-illum">—</span> <span class="hide-s">(computed demo)</span></span></span>
+  <span class="hide-s">Concept observatory · demo data throughout</span>
+  <span class="sp"></span>
+  <a href="saved.html" style="color:var(--gold2)">★ My Observations</a>
+</div></div>
+<header class="site"><div class="wrap"><div class="bar">
+  <a class="logo" href="index.html" aria-label="Astraeum home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="#dcb46e"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="#7ee0e6" stroke-width="1.4" transform="rotate(-24 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="rgba(220,180,110,.65)" stroke-width="1.2" transform="rotate(38 24 24)"/><circle cx="41" cy="15" r="2.6" fill="#7ee0e6"/><circle cx="9" cy="34" r="2" fill="#f0d29a"/></svg><span><span class="word">ASTRAEUM</span><span class="sub" style="display:block">Observatory · Planetarium</span></span></a>
+  <nav class="main" aria-label="Main navigation"><a href="star-map.html">Star Map</a><a href="calendar.html">Sky Calendar</a><a href="planets.html">Planets</a><a href="planner.html">Planner</a><a href="journal.html">Journal</a><a href="dashboard.html" aria-current="page">Dashboard</a><a href="contact.html">Visit & Contact</a><a class="btn btn-gold btn-sm" href="planner.html">Plan a night ✦</a></nav>
+  <button class="burger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+</div>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"><a href="star-map.html">Star Map</a><a href="calendar.html">Sky Calendar</a><a href="planets.html">Planets</a><a href="planner.html">Planner</a><a href="journal.html">Journal</a><a href="dashboard.html" aria-current="page">Dashboard</a><a href="contact.html">Visit & Contact</a><a href="saved.html">★ My Observations</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="wrap">
+<p class="crumbs"><a href="index.html">Astraeum</a> / Astronomer Dashboard</p>
+<p class="eyebrow">CRUD demo · flows to the calendar</p>
+<h1 style="margin-top:1rem">Mission <em class="it">control</em></h1>
+<p class="lede">The staff side of the concept: add, edit and delete sky events and watch them appear on the calendar and homepage, read back visitor observation plans, and reset the demo data. Everything persists only in this browser.</p>
+</div></section>
+<section class="block" style="padding-top:1rem"><div class="wrap">
+  <div class="stat-row">
+    <div class="stat"><div class="n" id="stat-events">—</div><div class="l">Events in calendar</div></div>
+    <div class="stat"><div class="n" id="stat-upcoming">—</div><div class="l">Upcoming events</div></div>
+    <div class="stat"><div class="n" id="stat-plans">—</div><div class="l">Active observation plans</div></div>
+    <div class="stat"><div class="n" id="stat-saved">—</div><div class="l">Saved targets &amp; events</div></div>
+  </div>
+
+  <div class="panel">
+    <h3 id="ev-form-title">Add a sky event</h3>
+    <form id="event-form" novalidate>
+      <div class="form-grid">
+        <div class="field"><label for="ev-title">Event title</label><input type="text" id="ev-title" placeholder="e.g. Perseid Watch Night" required></div>
+        <div class="field"><label for="ev-type">Event type</label><select id="ev-type"></select></div>
+        <div class="field"><label for="ev-date">Date</label><input type="date" id="ev-date" required></div>
+        <div class="field"><label for="ev-time">Start time</label><input type="time" id="ev-time" value="20:00" required></div>
+        <div class="field"><label for="ev-venue">Venue</label><input type="text" id="ev-venue" placeholder="Main Dome / South Terrace / Dark Field" required></div>
+        <div class="field"><label for="ev-desc">Description</label><input type="text" id="ev-desc" placeholder="One line visitors will read"></div>
+      </div>
+      <p class="form-msg" id="ev-msg" role="alert"></p>
+      <p style="display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.6rem">
+        <button type="submit" class="btn btn-gold" id="ev-submit">Add event to calendar</button>
+        <button type="button" class="btn btn-ghost" id="ev-cancel-edit" style="display:none">Cancel editing</button>
+        <a class="btn btn-cyan" href="calendar.html">View calendar →</a>
+      </p>
+    </form>
+  </div>
+
+  <div class="panel">
+    <div class="sec-head" style="margin-bottom:1.2rem"><h3 style="margin:0">All events</h3>
+      <div class="search" style="min-width:220px"><label for="dash-search">Search events</label>
+      <input type="search" id="dash-search" placeholder="Search…" autocomplete="off"></div></div>
+    <div style="overflow-x:auto"><table aria-label="All sky events">
+      <thead><tr><th>Event</th><th>When</th><th>Type</th><th>Venue</th><th>Actions</th></tr></thead>
+      <tbody id="dash-events"></tbody></table></div>
+  </div>
+
+  <div class="panel">
+    <h3>Visitor observation plans (read-back)</h3>
+    <div style="overflow-x:auto"><table aria-label="Observation plans">
+      <thead><tr><th>Target</th><th>When</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody id="dash-plans"></tbody></table></div>
+  </div>
+
+  <div class="panel">
+    <h3>Demo data controls</h3>
+    <p class="small" style="margin-bottom:1.2rem">State lives in this browser's localStorage under <span class="mono">astraeum_*</span> keys. A production build would wire this dashboard to a real CMS, booking engine and email service.</p>
+    <p style="display:flex;gap:.9rem;flex-wrap:wrap">
+      <button type="button" class="btn btn-ghost" id="reset-demo">Reset demo data</button>
+      <button type="button" class="btn btn-ghost" id="clear-all" style="border-color:rgba(229,138,165,.55);color:var(--rose)">Clear everything</button>
+    </p>
+  </div>
+</div></section>
+</main>
+<div class="concept-banner">Portfolio concept by Novelle Media · Astraeum is a fictional observatory · All listings, prices &amp; data are labelled demo content</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="logo" href="index.html" aria-label="Astraeum home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" fill="#dcb46e"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="#7ee0e6" stroke-width="1.4" transform="rotate(-24 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="9" fill="none" stroke="rgba(220,180,110,.65)" stroke-width="1.2" transform="rotate(38 24 24)"/><circle cx="41" cy="15" r="2.6" fill="#7ee0e6"/><circle cx="9" cy="34" r="2" fill="#f0d29a"/></svg><span><span class="word">ASTRAEUM</span><span class="sub" style="display:block">Observatory · Planetarium</span></span></a>
+      <p class="small" style="margin-top:1.2rem;max-width:38ch">A concept platform for a space observatory and planetarium: interactive star map, sky-events calendar, observation planner and astronomer dashboard — built as a website-development portfolio piece.</p>
+      <p style="margin-top:1.1rem"><span class="demo-tag">Demo · data stays in your browser</span></p>
+    </div>
+    <nav aria-label="Explore"><h4>Explore</h4>
+      <a href="star-map.html">Interactive star map</a><a href="calendar.html">Sky events calendar</a>
+      <a href="planets.html">Planet explorer</a><a href="journal.html">Observatory journal</a></nav>
+    <nav aria-label="Plan"><h4>Plan</h4>
+      <a href="planner.html">Observation planner</a><a href="saved.html">My observations</a>
+      <a href="dashboard.html">Astronomer dashboard</a><a href="contact.html">Visit &amp; contact</a></nav>
+    <div><h4>Tonight</h4>
+      <p class="small">Moon: <span data-moon-name>—</span> · <span data-moon-illum>—</span> illuminated<br>
+      <span class="mono" style="color:var(--cyan)">Computed in your browser</span></p>
+      <p class="small" style="margin-top:1rem">Demo opening hours<br>Wed–Sun · 10:00–23:00<br>South Terrace &amp; Main Dome</p></div>
+  </div>
+  <div class="legal">
+    <span>© Astraeum — fictional concept. No real tickets, bookings or payments.</span>
+    <span>Imagery: Unsplash stock · Saved data: browser localStorage only</span>
+  </div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/ui.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){window.ASTRA_UI.initDashboard();});</script>
+</body>
+</html>

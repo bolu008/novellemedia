@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upload an episode — WAVELENGTH Podcast Network (portfolio concept)</title>
+<meta name="description" content="A three-step validated episode upload flow with live summary and reference number.">
+<meta property="og:title" content="Upload an episode — WAVELENGTH (portfolio concept)">
+<meta property="og:description" content="A three-step validated episode upload flow with live summary and reference number.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='12' width='5' height='14' fill='%23ff4b33'/%3E%3Crect x='13' y='4' width='5' height='24' fill='%236c3bff'/%3E%3Crect x='22' y='9' width='5' height='18' fill='%23ffc531'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body data-page="upload">
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">PORTFOLIO CONCEPT — WAVELENGTH is a fictional podcast network built to demonstrate website development. Shows, hosts and analytics are demo content; audio is a generated tone loop.</div>
+<header class="site" id="site-header"><div class="wrap nav">
+<a class="logo" href="index.html" aria-label="WAVELENGTH home"><span class="logo-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Wavelength</a>
+<span class="onair"><i></i>ON AIR · DEMO</span>
+<button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+<nav class="main" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shows.html">Shows</a><a href="discover.html">Discover</a><a href="hosts.html">Hosts</a><a href="playlists.html">My Queue</a><a href="dashboard.html" aria-current="page">Creator Studio</a><a href="contact.html">About & Contact</a></nav>
+<a class="btn small primary" href="upload.html">＋ Upload episode</a>
+</div></header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap"><span class="eyebrow">Creator studio</span>
+<h1>Upload an episode</h1>
+<p class="lede">Three steps, validated as you go, with a live summary. In this concept the episode is saved only in your browser — no audio file leaves your device.</p></div></section>
+<section class="section"><div class="wrap">
+<div id="upload-success" class="success" hidden></div>
+<form id="upload-form" novalidate>
+<div class="progress-steps" aria-label="Upload progress">
+<span id="pill-1" class="on">1 · Episode details</span><span id="pill-2">2 · Audio &amp; metadata</span><span id="pill-3">3 · Review &amp; publish</span></div>
+<div class="split" style="align-items:start">
+<div>
+<fieldset id="step-1" style="border:0;padding:0;margin:0"><legend><h2 style="font-size:2rem;margin-bottom:1.2rem">Episode details</h2></legend>
+<div class="field"><label for="u-title">Episode title *</label><input id="u-title" placeholder="e.g. The night the studio flooded">
+<p class="error" id="err-title" role="alert"></p></div>
+<div class="field"><label for="u-show">Show *</label><select id="u-show"><option value="">Choose a show…</option></select>
+<p class="error" id="err-showId" role="alert"></p></div>
+<div class="field"><label for="u-genre">Genre *</label><select id="u-genre"><option value="">Choose a genre…</option></select>
+<p class="error" id="err-genre" role="alert"></p></div>
+<div class="field"><label for="u-desc">Description * (30+ characters)</label>
+<textarea id="u-desc" rows="5" placeholder="What happens in this episode, who is in it, and why should someone press play?"></textarea>
+<p class="error" id="err-description" role="alert"></p></div>
+<button class="btn primary" type="button" id="to-2">Continue to audio &amp; metadata →</button></fieldset>
+
+<fieldset id="step-2" style="border:0;padding:0;margin:0" hidden><legend><h2 style="font-size:2rem;margin-bottom:1.2rem">Audio &amp; metadata</h2></legend>
+<div class="field"><label for="u-file">Audio file name (demo — nothing is uploaded)</label>
+<input id="u-file" placeholder="e.g. episode-43-final.mp3"></div>
+<div class="field"><label for="u-duration">Duration in minutes *</label>
+<input id="u-duration" type="number" min="1" max="600" placeholder="42">
+<p class="error" id="err-durationMin" role="alert"></p></div>
+<div class="field"><label for="u-language">Language *</label><select id="u-language">
+<option value="">Choose a language…</option><option>English</option><option>Spanish</option>
+<option>French</option><option>German</option><option>Portuguese</option><option>Other</option></select>
+<p class="error" id="err-language" role="alert"></p></div>
+<div class="field"><label for="u-date">Publish date</label><input id="u-date" type="date">
+<p class="error" id="err-publishDate" role="alert"></p></div>
+<div class="field"><label for="u-tags">Tags (comma separated)</label><input id="u-tags" placeholder="storytelling, studio, live"></div>
+<div style="display:flex;gap:.7rem;flex-wrap:wrap"><button class="btn" type="button" id="back-1">← Back</button>
+<button class="btn primary" type="button" id="to-3">Review episode →</button></div></fieldset>
+
+<fieldset id="step-3" style="border:0;padding:0;margin:0" hidden><legend><h2 style="font-size:2rem;margin-bottom:1.2rem">Review &amp; publish</h2></legend>
+<p>Check the live summary, then publish. You will get a reference number and the episode will appear in your creator dashboard, read back from this browser.</p>
+<p class="notice">Demo publishing: saved to localStorage only. A production build would upload audio to hosting, generate an RSS item and schedule release.</p>
+<div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem"><button class="btn" type="button" id="back-2">← Back</button>
+<button class="btn primary" type="submit">Publish episode (demo)</button></div></fieldset>
+</div>
+<aside class="summary-box" id="u-summary" aria-live="polite"></aside>
+</div></form>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Wavelength</a>
+<p>A fictional podcast network — a portfolio concept demonstrating a full listening, queueing, transcript and creator-studio platform.</p>
+<p><b>Demo data notice:</b> your queue, library, playlists, uploads and enquiries are stored only in this browser (localStorage). Nothing is sent to a server. A production version would connect accounts, real audio hosting, RSS feeds and analytics.</p></div>
+<div><h3>Listen</h3><ul><li><a href="shows.html">All shows</a></li><li><a href="discover.html">Discover &amp; demo chart</a></li><li><a href="hosts.html">Hosts</a></li><li><a href="playlists.html">Queue, library &amp; playlists</a></li></ul></div>
+<div><h3>Creators</h3><ul><li><a href="dashboard.html">Creator dashboard</a></li><li><a href="upload.html">Upload an episode</a></li><li><a href="transcript.html">Transcript reader</a></li><li><a href="contact.html">Pitch a show</a></li></ul></div>
+<div><h3>Concept</h3><ul><li>Portfolio concept — not a real network</li><li>Demo audio: generated tone loops</li><li>Demo analytics are labelled sample data</li><li>Stock photography via Unsplash</li></ul></div>
+</div>
+<p style="border-top:1px solid #57463a;padding-top:1rem;margin-top:2rem">© WAVELENGTH concept. Built as a website-development portfolio piece. No real downloads, ratings or listener figures are claimed anywhere on this site.</p>
+</div></footer>
+<div class="player" role="region" aria-label="Demo audio player">
+<div class="player-inner">
+<img id="p-img" src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=200&q=80" alt="Now playing cover artwork">
+<div class="now"><b id="p-title">Loading…</b><span id="p-sub"></span></div>
+<span class="demo-audio">Demo audio</span>
+<button class="p-btn" id="p-prev" aria-label="Previous episode in queue">⏮</button>
+<button class="p-btn" id="p-back" aria-label="Back 15 seconds">−15</button>
+<button class="p-main" id="p-play" aria-label="Play demo audio">▶</button>
+<button class="p-btn" id="p-fwd" aria-label="Forward 15 seconds">+15</button>
+<button class="p-btn" id="p-next" aria-label="Next episode in queue">⏭</button>
+<div class="seek-wrap"><span id="p-cur">0:00</span>
+<input class="seek" type="range" id="p-seek" min="0" max="120" value="0" aria-label="Seek within demo audio">
+<span class="t-end" id="p-end">0:00</span></div>
+<label class="sr" for="p-vol" style="font-size:.8rem">Vol</label>
+<input class="vol" type="range" id="p-vol" min="0" max="1" step="0.05" value="0.6" aria-label="Volume">
+<select id="p-speed" aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script><script src="assets/logic.js"></script><script src="assets/app.js"></script>
+</body></html>
