@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Dashboard | The Glass Orchard — Novelle Media Portfolio Concept</title>
+<meta name="description" content="Demo pre-orders dashboard for The Glass Orchard concept: lists pre-orders saved in localStorage, with delete and clear-all.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Demo Dashboard — The Glass Orchard (Novelle Media portfolio concept)">
+<meta property="og:description" content="Demo pre-orders dashboard for The Glass Orchard concept: lists pre-orders saved in localStorage, with delete and clear-all.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="concept-bar"><strong>Novelle Media portfolio concept</strong> — demo data saved in your browser (localStorage). No real book, author or checkout.</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="The Glass Orchard — home">
+      <span class="brand-title">The Glass Orchard</span>
+      <span class="brand-sub">A concept novel</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html#story">The Story</a>
+      <a href="index.html#chapters">Chapters</a>
+      <a href="index.html#editions">Editions</a>
+      <a href="faq.html">FAQ</a>
+      <a href="dashboard.html" aria-current="page">Demo Dashboard</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="index.html#preorder">Pre-order</a>
+  </div>
+</header>
+
+<main id="main">
+  <section aria-labelledby="dashboard-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">Demo dashboard</p>
+        <h1 id="dashboard-title" class="reveal" style="font-size:clamp(2.4rem,5.5vw,4rem)">Pre-orders saved<br>in this browser.</h1>
+        <p class="lede reveal d1">This dashboard reads the same localStorage key the pre-order form writes to (<code>glass_orchard_preorders</code>). It shows only what you saved on this device — a production dashboard would read from the store's order database instead.</p>
+      </div>
+
+      <div class="stat-grid reveal">
+        <div class="stat-card"><div class="stat-num" id="stat-orders">0</div><div class="stat-label">Demo pre-orders</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-copies">0</div><div class="stat-label">Copies reserved (demo)</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-value">$0.00</div><div class="stat-label">Demo value</div></div>
+      </div>
+
+      <div class="toolbar">
+        <p class="form-status" id="dashboard-status" aria-live="polite" style="margin:0"></p>
+        <div style="display:flex;gap:.9rem;flex-wrap:wrap">
+          <a class="btn btn-ghost btn-sm" href="index.html#preorder">Add a demo pre-order</a>
+          <button class="btn btn-primary btn-sm" type="button" id="clear-all" disabled>Clear all</button>
+        </div>
+      </div>
+
+      <div class="empty-state" id="dashboard-empty">
+        <span class="empty-mark" aria-hidden="true">❦</span>
+        <h2>No demo pre-orders yet</h2>
+        <p>When you save a pre-order on the landing page, it will appear here — stored only in this browser.</p>
+        <p><a class="btn btn-primary" href="index.html#preorder">Go to pre-order</a></p>
+        <noscript><p>JavaScript is needed to read demo pre-orders from localStorage.</p></noscript>
+      </div>
+
+      <div class="table-wrap" id="dashboard-table-wrap" hidden>
+        <table>
+          <caption class="small" style="text-align:left;padding:1rem 1.1rem 0">Demo pre-orders saved in this browser (localStorage)</caption>
+          <thead>
+            <tr><th scope="col">Reference</th><th scope="col">Reader</th><th scope="col">Edition</th><th scope="col">Qty</th><th scope="col">Demo total</th><th scope="col">Action</th></tr>
+          </thead>
+          <tbody id="orders-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="brand-title">The Glass Orchard</p>
+        <p style="max-width:22rem;margin:.6rem 0 0">A book-launch landing page concept designed and built by Novelle Media.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="index.html#story">The Story</a>
+        <a href="index.html#chapters">Chapters</a>
+        <a href="index.html#editions">Editions</a>
+        <a href="faq.html">FAQ</a>
+        <a href="dashboard.html">Demo Dashboard</a>
+      </nav>
+    </div>
+    <p class="footer-note">Novelle Media portfolio concept — demo data saved in your browser (localStorage). The book, author, editions and prices on this page are fictional and shown for demonstration only. Stock imagery via Unsplash.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

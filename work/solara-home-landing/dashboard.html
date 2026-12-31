@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Leads Dashboard | SOLARA HOME — Novelle Media Portfolio Concept</title>
+<meta name="description" content="View, export and delete SOLARA HOME demo quote leads saved in localStorage. Novelle Media portfolio concept.">
+<meta property="og:title" content="Demo Leads Dashboard — SOLARA HOME (Portfolio Concept)">
+<meta property="og:description" content="View, export and delete SOLARA HOME demo quote leads saved in localStorage. Novelle Media portfolio concept.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='38' fill='%23E85D04'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="demo-bar"><strong>Novelle Media portfolio concept</strong> — demo data saved in your browser (localStorage). Estimates are demo estimates only.</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="SOLARA HOME — home"><span class="logo-mark" aria-hidden="true">☀</span><span>SOLARA<small>HOME SOLAR</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#included">What's included</a>
+      <a href="faq.html">FAQ</a>
+      <a href="dashboard.html" aria-current="page">Demo dashboard</a>
+    </nav>
+    <a class="btn btn-small header-cta" href="index.html#quote">Get my quote</a>
+  </div>
+</header>
+<main id="main">
+
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">Demo leads dashboard</p>
+    <h1>Quote requests saved in this browser.</h1>
+    <p class="lede">This dashboard reads the same <code>solara_leads</code> localStorage key the quote form writes to. In production this would be a CRM — here, you can inspect, export and delete every demo lead.</p>
+  </div></section>
+  <section style="padding-top:1rem"><div class="wrap">
+    <div class="dash-toolbar">
+      <span class="dash-count" id="dash-count" aria-live="polite">Loading…</span>
+      <button class="btn btn-small btn-ghost" type="button" id="export-json">Export JSON</button>
+      <button class="btn btn-small btn-danger" type="button" id="clear-all">Clear all leads</button>
+      <a class="btn btn-small" href="index.html#quote">New demo quote</a>
+    </div>
+    <div class="lead-list" id="lead-list"></div>
+    <p class="demo-note" style="margin-top:1.6rem">Novelle Media portfolio concept — demo data saved in your browser (localStorage). Deleting here removes the data from this browser only.</p>
+  </div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">☀</span><span>SOLARA<small>HOME SOLAR</small></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html#calculator">Calculator</a><a href="index.html#how">How it works</a>
+        <a href="faq.html">FAQ</a><a href="dashboard.html">Demo dashboard</a><a href="index.html#quote">Get a quote</a>
+      </nav>
+    </div>
+    <p class="footer-demo">© <span id="year">2026</span> SOLARA HOME. <strong>Novelle Media portfolio concept — demo data saved in your browser (localStorage).</strong> All prices and savings are demo estimates. Imagery via Unsplash; verify licence before commercial use.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

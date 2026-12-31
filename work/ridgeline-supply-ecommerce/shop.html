@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop — RIDGELINE SUPPLY</title><meta name="description" content="Browse the RIDGELINE SUPPLY demo catalogue with search, filters and sorting.">
+<meta property="og:title" content="Shop — RIDGELINE SUPPLY"><meta property="og:description" content="Browse the RIDGELINE SUPPLY demo catalogue with search, filters and sorting.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Novelle Media portfolio concept — demo store, demo prices, data saved in your browser (localStorage), no real payment</div>
+<header><div class="bar"><a class="logo" href="index.html">RIDGELINE SUPPLY<em>.</em></a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="account.html">Account</a></nav>
+<button class="cart-btn" aria-label="Open cart">Cart <span class="cart-count">0</span></button></div></header>
+<main id="main">
+    <section class="wrap" style="padding-top:2.6rem"><p class="eyebrow">RIDGELINE SUPPLY</p><h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Shop</h1>
+    <p class="lede">Search, filter and sort the demo catalogue. Prices are demo prices.</p>
+    <div class="toolbar"><div class="field" style="flex:1;min-width:220px"><label for="search">Search products</label>
+    <input id="search" type="search" placeholder="Try a product, category or keyword"></div>
+    <div class="field"><label for="sort">Sort by</label><select id="sort">
+    <option value="featured">Featured</option><option value="low">Price: low to high</option>
+    <option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></div></div>
+    <p class="eyebrow" style="margin-top:1.2rem">Category</p><div class="chips">
+    <button class="chip" data-cat="All" aria-pressed="true">All</button>
+    <button class="chip" data-cat="Layers" aria-pressed="false">Layers</button><button class="chip" data-cat="Shelter" aria-pressed="false">Shelter</button><button class="chip" data-cat="Packs" aria-pressed="false">Packs</button><button class="chip" data-cat="Footwear" aria-pressed="false">Footwear</button></div>
+    <p class="eyebrow">Activity</p><div class="chips">
+    <button class="chip" data-tag="All" aria-pressed="true">All</button>
+    <button class="chip" data-tag="Hiking" aria-pressed="false">Hiking</button><button class="chip" data-tag="Climbing" aria-pressed="false">Climbing</button><button class="chip" data-tag="Camping" aria-pressed="false">Camping</button></div>
+    <p id="count" role="status" style="color:var(--muted)"></p>
+    <div class="grid" id="shop-grid" style="padding-bottom:3rem"></div></section></main>
+<footer><div class="wrap"><div class="cols">
+<div><strong style="font-family:var(--fh);font-size:1.2rem">RIDGELINE SUPPLY</strong><p>Outdoor gear, engineered for the route.</p>
+<p>Novelle Media portfolio concept — demo store, demo prices, data saved in your browser (localStorage), no real payment.</p></div>
+<div><p><strong>Shop</strong></p><p><a href="shop.html?cat=Layers">Layers</a></p><p><a href="shop.html?cat=Shelter">Shelter</a></p><p><a href="shop.html?cat=Packs">Packs</a></p><p><a href="shop.html?cat=Footwear">Footwear</a></p></div>
+<div><p><strong>Help</strong></p><p><a href="faq.html">FAQ &amp; shipping</a></p><p><a href="contact.html">Contact</a></p>
+<p><a href="account.html">Demo orders</a></p><p><a href="cart.html">Cart</a></p></div>
+</div><p style="margin-top:2rem">Portfolio concept by Novelle Media. Imagery: Unsplash (see README for licensing note). No real products, prices or payments.</p>
+</div></footer>
+<div class="drawer" aria-hidden="true" role="dialog" aria-label="Shopping cart"><div class="scrim"></div>
+<div class="panel"><div style="display:flex;justify-content:space-between;align-items:center">
+<h3>Your cart</h3><button class="chip" id="drawer-close">Close</button></div>
+<div id="drawer-items" style="display:grid;gap:.8rem"></div><div id="drawer-foot"></div>
+<p style="color:var(--muted);font-size:.85rem">Demo cart saved in your browser (localStorage). Promo hint: RIDGE10 for 10% off.</p>
+</div></div><div class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

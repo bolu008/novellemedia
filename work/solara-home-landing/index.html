@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLARA HOME — Residential Solar Quote | Novelle Media Portfolio Concept</title>
+<meta name="description" content="SOLARA HOME is a Novelle Media portfolio concept: a residential solar quote landing page with a savings calculator and multi-step quote form. Demo data saved in your browser.">
+<meta property="og:title" content="SOLARA HOME — Residential Solar Quote (Portfolio Concept)">
+<meta property="og:description" content="Animated sun-path hero, live savings calculator and a 3-step quote form. A Novelle Media portfolio concept — demo data saved in your browser (localStorage).">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='38' fill='%23E85D04'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="demo-bar"><strong>Novelle Media portfolio concept</strong> — demo data saved in your browser (localStorage). Estimates are demo estimates only.</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="SOLARA HOME — home">
+      <span class="logo-mark" aria-hidden="true">☀</span>
+      <span>SOLARA<small>HOME SOLAR</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#calculator">Calculator</a>
+      <a href="#how">How it works</a>
+      <a href="#included">What's included</a>
+      <a href="faq.html">FAQ</a>
+      <a href="dashboard.html">Demo dashboard</a>
+    </nav>
+    <a class="btn btn-small header-cta" href="#quote">Get my quote</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="hero">
+    <svg class="sun-arc" viewBox="0 0 1440 640" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path id="sunpath" d="M -40 560 C 320 120, 760 -60, 1120 180 C 1280 290, 1400 420, 1500 520"></path>
+      <circle class="sun-dot" r="16">
+        <animateMotion dur="18s" repeatCount="indefinite" path="M -40 560 C 320 120, 760 -60, 1120 180 C 1280 290, 1400 420, 1500 520"></animateMotion>
+      </circle>
+    </svg>
+    <div class="wrap hero-grid">
+      <div class="reveal in">
+        <p class="eyebrow">Residential solar, quoted clearly</p>
+        <h1>Your roof already gets the sun. <em>Put it to work.</em></h1>
+        <p class="lede">See a demo estimate of what rooftop solar could save your home in under a minute — then request a quote in three short steps. No obligation, no pressure.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#quote">Get my demo quote →</a>
+          <a class="btn btn-ghost" href="#calculator">Try the calculator</a>
+        </div>
+        <ul class="hero-points">
+          <li>Demo estimate in ~60 seconds</li>
+          <li>3-step form, no account</li>
+          <li>Saved only in your browser</li>
+        </ul>
+      </div>
+      <div class="hero-visual reveal in">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1400&q=80" alt="Rows of solar panels catching warm evening sunlight" width="1400" height="1190">
+        <div class="hero-card" aria-live="polite">
+          <div>
+            <div class="lbl">Demo saving</div>
+            <div class="big"><span id="hero-saving">£0</span><span style="font-size:.95rem;color:var(--muted)"> / month</span></div>
+          </div>
+          <p class="note">Updates live as you move the calculator sliders below. Demo estimate only.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CALCULATOR -->
+  <section class="band" id="calculator" aria-labelledby="calc-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Savings calculator</p>
+        <h2 id="calc-title">What could your roof save you?</h2>
+        <p>Move the sliders to match your home. The demo estimate updates instantly — a real quote would be confirmed after a roof survey.</p>
+      </div>
+      <div class="calc-grid">
+        <div class="calc-panel reveal">
+          <div class="slider-row">
+            <div class="slider-label">
+              <label for="bill-range">Monthly electricity bill</label>
+              <span class="slider-value" id="bill-value">£140 / month</span>
+            </div>
+            <input type="range" id="bill-range" min="40" max="400" step="5" value="140" aria-describedby="bill-hint">
+            <p class="slider-hint" id="bill-hint">Your average monthly electricity spend.</p>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">
+              <label for="panels-range">Roof size / panels</label>
+              <span class="slider-value" id="panels-value">12 panels</span>
+            </div>
+            <input type="range" id="panels-range" min="4" max="24" step="1" value="12" aria-describedby="panels-hint">
+            <p class="slider-hint" id="panels-hint">Each demo panel is rated 0.43 kWp. A survey confirms what fits.</p>
+          </div>
+          <div class="slider-row">
+            <div class="slider-label">
+              <label for="sun-range">Average sun hours</label>
+              <span class="slider-value" id="sun-value">4.2 hrs / day</span>
+            </div>
+            <input type="range" id="sun-range" min="2.5" max="6.5" step="0.1" value="4.2" aria-describedby="sun-hint">
+            <p class="slider-hint" id="sun-hint">Peak sun hours per day for your area and roof direction.</p>
+          </div>
+          <p class="demo-note">Demo model: 65% of generation used at home at 24p/kWh, 35% exported at 15p/kWh, 85% system efficiency. Illustrative only — not a guarantee of savings.</p>
+        </div>
+        <div class="result-panel reveal" aria-live="polite">
+          <div class="lbl">Demo estimate — you could save</div>
+          <div class="result-big"><span id="res-monthly">£0</span> <span>/ month</span></div>
+          <dl class="result-rows">
+            <div><dt>Demo saving per year</dt><dd id="res-annual">£0</dd></div>
+            <div><dt>Demo generation per year</dt><dd id="res-kwh">0 kWh</dd></div>
+            <div><dt>Demo install estimate</dt><dd id="res-install">£0</dd></div>
+            <div><dt>Demo payback period</dt><dd id="res-payback">—</dd></div>
+          </dl>
+          <a class="btn" href="#quote">Turn this into a quote →</a>
+          <p class="demo-note">All figures are demo estimates for this portfolio concept. Final pricing follows a survey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">From first estimate to switch-on</h2>
+        <p>Four clear stages, with the estimate first and the commitment last.</p>
+      </div>
+      <div class="steps reveal">
+        <div class="step"><span class="num">01</span><h3>Estimate</h3><p>Use the calculator above for a demo estimate based on your bill, roof size and sun hours.</p></div>
+        <div class="step"><span class="num">02</span><h3>Quote request</h3><p>Answer three short steps about your home so the quote can be tailored to your roof.</p></div>
+        <div class="step"><span class="num">03</span><h3>Roof survey</h3><p>In a live service, a survey would confirm panel layout, shading and a fixed price before any agreement.</p></div>
+        <div class="step"><span class="num">04</span><h3>Install &amp; switch on</h3><p>Panels, inverter and monitoring are fitted, tested and connected — then generation begins.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S INCLUDED -->
+  <section class="band" id="included" aria-labelledby="included-title">
+    <div class="wrap">
+      <div class="split reveal" style="margin-bottom:3rem">
+        <div>
+          <p class="eyebrow">What's included</p>
+          <h2 id="included-title">A complete rooftop system, explained plainly</h2>
+          <p style="color:var(--ink-2)">Everything a typical home installation needs, described without jargon. Final specification is confirmed at survey in a live service.</p>
+          <ul class="check-list">
+            <li><strong>Solar panels</strong> sized to your roof and usage.</li>
+            <li><strong>Inverter</strong> converting sunlight into home electricity.</li>
+            <li><strong>Monitoring</strong> so you can see generation day by day.</li>
+            <li><strong>Optional battery</strong> to store daytime energy for the evening.</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1200&q=80" alt="Solar panels fitted on a residential rooftop under a clear sky" loading="lazy" width="1200" height="900">
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=900&q=80" alt="Close view of blue solar panel cells reflecting the sky" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <h3>Panels &amp; mounting</h3>
+            <p>Roof-mounted panels with fixings chosen for your roof type.</p>
+            <ul><li>Layout planned around chimneys and shade</li><li>Cabling routed neatly to the inverter</li></ul>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80" alt="Solar panels glowing in low golden sunlight" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <h3>Battery option</h3>
+            <p>Store surplus daytime generation for evenings and peak-rate hours.</p>
+            <ul><li>Sized to your evening usage</li><li>Added at install or later</li></ul>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=900&q=80" alt="House roof with a neat array of solar panels" loading="lazy" width="900" height="563">
+          <div class="card-body">
+            <h3>Monitoring &amp; support</h3>
+            <p>See what your roof generates, uses and exports — in plain numbers.</p>
+            <ul><li>Daily generation view</li><li>Guidance after switch-on</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Request a quote</p>
+        <h2 id="quote-title">Three short steps. One clear quote.</h2>
+        <p>This demo form validates your answers and saves the lead in your browser only — nothing is sent anywhere. You can review saved leads on the <a href="dashboard.html">demo dashboard</a>.</p>
+      </div>
+      <div class="quote-grid">
+        <form class="form-panel reveal" id="quote-form" novalidate>
+          <div class="progress-wrap">
+            <div class="progress-meta"><span id="progress-meta">Step 1 of 3</span><span>Demo form</span></div>
+            <div class="progress" id="progress-bar" role="progressbar" aria-label="Quote form progress" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+
+          <fieldset data-step="1">
+            <legend>Your home</legend>
+            <p class="step-sub">Where the panels would go, and what you spend today.</p>
+            <div class="two-col">
+              <div class="field">
+                <label for="postcode">Postcode / area *</label>
+                <input type="text" id="postcode" name="postcode" autocomplete="postal-code" placeholder="e.g. SW1A 1AA or Leeds">
+                <p class="error">Please enter your postcode or area (at least 3 characters).</p>
+              </div>
+              <div class="field">
+                <label for="property-type">Property type *</label>
+                <select id="property-type" name="property-type">
+                  <option value="">Choose…</option>
+                  <option>Detached house</option><option>Semi-detached house</option>
+                  <option>Terraced house</option><option>Bungalow</option><option>Flat / apartment</option>
+                </select>
+                <p class="error">Please choose a property type.</p>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label" id="roof-label">Which way does your main roof face?</span>
+              <div class="radio-cards" role="radiogroup" aria-labelledby="roof-label">
+                <label><input type="radio" name="roof-direction" value="South"> South</label>
+                <label><input type="radio" name="roof-direction" value="South-east"> South-east</label>
+                <label><input type="radio" name="roof-direction" value="South-west"> South-west</label>
+                <label><input type="radio" name="roof-direction" value="East / West"> East / West</label>
+                <label><input type="radio" name="roof-direction" value="Not sure"> Not sure</label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="bill-range-select">Monthly electricity bill range *</label>
+              <select id="bill-range-select" name="bill-range">
+                <option value="">Choose…</option>
+                <option>Under £80</option><option>£80 – £140</option>
+                <option>£141 – £220</option><option>£221 – £320</option><option>Over £320</option>
+              </select>
+              <p class="error">Please choose your monthly bill range.</p>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="2">
+            <legend>Your system</legend>
+            <p class="step-sub">Preferences that shape the demo quote. Your calculator settings carry over automatically.</p>
+            <div class="field">
+              <span class="field-label" id="battery-label">Interested in a battery?</span>
+              <div class="radio-cards" role="radiogroup" aria-labelledby="battery-label">
+                <label><input type="radio" name="battery" value="Yes, include battery"> Yes, include it</label>
+                <label><input type="radio" name="battery" value="Panels only"> Panels only</label>
+                <label><input type="radio" name="battery" value="Not sure yet"> Not sure yet</label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="timeline">When would you like to install? *</label>
+              <select id="timeline" name="timeline">
+                <option value="">Choose…</option>
+                <option>As soon as possible</option><option>Within 3 months</option>
+                <option>Within 6 months</option><option>Just researching</option>
+              </select>
+              <p class="error">Please choose a timeline.</p>
+            </div>
+            <div class="field">
+              <label for="notes">Anything we should know? <span style="color:var(--muted);font-weight:500">(optional)</span></label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Shading, roof age, EV charging, plans to extend…"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="3">
+            <legend>Your details</legend>
+            <p class="step-sub">In this demo, these details are saved only in your browser (localStorage).</p>
+            <div class="field">
+              <label for="full-name">Full name *</label>
+              <input type="text" id="full-name" name="full-name" autocomplete="name" placeholder="Your name">
+              <p class="error">Please enter your name.</p>
+            </div>
+            <div class="two-col">
+              <div class="field">
+                <label for="email">Email address *</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com">
+                <p class="error">Please enter a valid email address.</p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone <span style="color:var(--muted);font-weight:500">(optional)</span></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="07…">
+              </div>
+            </div>
+            <div class="field">
+              <label class="consent" for="consent">
+                <input type="checkbox" id="consent" name="consent">
+                <span>I understand this is a Novelle Media portfolio concept and my demo lead is saved only in this browser. *</span>
+              </label>
+              <p class="error">Please tick the consent box to continue.</p>
+            </div>
+          </fieldset>
+
+          <div class="form-nav">
+            <button class="btn btn-ghost" type="button" id="btn-back">← Back</button>
+            <button class="btn" type="button" id="btn-next">Continue →</button>
+            <button class="btn" type="submit" id="btn-submit" style="display:none">Request my demo quote ✓</button>
+          </div>
+        </form>
+
+        <aside class="summary-panel reveal" aria-labelledby="summary-title">
+          <h3 id="summary-title">Your live summary</h3>
+          <div id="summary-body"><p class="summary-empty">Move the calculator sliders and answer the steps — your summary builds here.</p></div>
+          <p class="demo-note">Demo estimate only. A live version would send this lead to a CRM for a surveyed, fixed quote.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ TEASER -->
+  <section class="band" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Before you ask</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>Is this a real solar company?</summary>
+          <p>No. SOLARA HOME is a Novelle Media portfolio concept built to demonstrate landing-page design and development. Form submissions are saved only in your browser (localStorage) and no quote is sent anywhere.</p>
+        </details>
+        <details>
+          <summary>How accurate is the calculator?</summary>
+          <p>It is a demo estimate using the assumptions shown under the sliders. A real figure depends on roof angle, shading, tariffs and usage patterns, and would be confirmed by a survey.</p>
+        </details>
+        <details>
+          <summary>What happens after I submit the form?</summary>
+          <p>In this concept, you are taken to a confirmation page with a reference code, and the lead appears on the demo dashboard where you can delete or export it.</p>
+        </details>
+      </div>
+      <p class="reveal" style="margin-top:1.8rem"><a class="btn btn-ghost" href="faq.html">Read all FAQs →</a></p>
+    </div>
+  </section>
+
+  <section aria-label="Get started">
+    <div class="wrap">
+      <div class="final-cta reveal">
+        <h2>Your roof is already in the sun.</h2>
+        <p>Run the demo estimate, answer three short steps, and see exactly how a high-converting solar quote journey can feel.</p>
+        <a class="btn" href="#quote">Get my demo quote →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">☀</span><span>SOLARA<small>HOME SOLAR</small></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#calculator">Calculator</a><a href="#how">How it works</a>
+        <a href="faq.html">FAQ</a><a href="dashboard.html">Demo dashboard</a><a href="#quote">Get a quote</a>
+      </nav>
+    </div>
+    <p class="footer-demo">© <span id="year">2026</span> SOLARA HOME. <strong>Novelle Media portfolio concept — demo data saved in your browser (localStorage).</strong> All prices and savings are demo estimates. Imagery via Unsplash; verify licence before commercial use.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ | The Glass Orchard — Novelle Media Portfolio Concept</title>
+<meta name="description" content="Questions about The Glass Orchard concept: demo formats, delivery and returns concepts, localStorage data and what production would wire up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FAQ — The Glass Orchard (Novelle Media portfolio concept)">
+<meta property="og:description" content="Questions about The Glass Orchard concept: demo formats, delivery and returns concepts, localStorage data and what production would wire up.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="concept-bar"><strong>Novelle Media portfolio concept</strong> — demo data saved in your browser (localStorage). No real book, author or checkout.</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="The Glass Orchard — home">
+      <span class="brand-title">The Glass Orchard</span>
+      <span class="brand-sub">A concept novel</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html#story">The Story</a>
+      <a href="index.html#chapters">Chapters</a>
+      <a href="index.html#editions">Editions</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+      <a href="dashboard.html">Demo Dashboard</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="index.html#preorder">Pre-order</a>
+  </div>
+</header>
+
+<main id="main">
+  <section aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow reveal">Frequently asked questions</p>
+        <h1 id="faq-title" class="reveal" style="font-size:clamp(2.4rem,5.5vw,4rem)">Everything about<br>this concept, plainly.</h1>
+        <p class="lede reveal d1">Formats, delivery and returns below are described as concepts, because this is a portfolio demonstration — not a real store. Demo data is saved in your browser (localStorage).</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq reveal">
+          <summary>Is The Glass Orchard a real book?</summary>
+          <div class="faq-body"><p>No. The book, its fictional author E. M. Hartley, the editions and every price on this site are a concept created by Novelle Media to demonstrate a premium book-launch landing page. Nothing here is for sale.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>What formats does the concept show?</summary>
+          <div class="faq-body"><p>Three demo editions: Paperback ($18 demo), Hardback ($32 demo) and a Collector's Edition ($64 demo). Selecting an edition on the <a href="index.html#editions">landing page</a> updates the order summary live. A production launch would list the real formats, ISBNs and page counts supplied by the publisher.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>How does delivery work in this concept?</summary>
+          <div class="faq-body"><p>It doesn't — delivery figures ($3.95 demo, included for the Collector's Edition) are illustrative so the summary maths can be demonstrated. A production version would connect to a real store and fulfilment partner, calculate postage by region, and show an estimated dispatch window from the publisher.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>What is the returns concept?</summary>
+          <div class="faq-body"><p>As a concept, the page is designed to carry a clear returns promise beside the order summary — for example, a production store might offer returns of unread copies within a stated window. The exact policy would come from the publisher or retailer running the real launch; no returns are processed here.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>What happens to the details I enter?</summary>
+          <div class="faq-body"><p>They are validated in your browser and saved to localStorage under the key <code>glass_orchard_preorders</code>, then shown back to you on the confirmation page and the <a href="dashboard.html">demo dashboard</a>. Nothing is transmitted, emailed or stored on a server. Clearing your browser data, or using the dashboard's clear-all button, removes them.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>How would payment work in production?</summary>
+          <div class="faq-body"><p>The same form flow would hand off to a payment provider (for example a hosted checkout) so card details never touch the landing page. The confirmation page would then be driven by the store's order record rather than localStorage, and a real confirmation email would be sent.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>Can I change or cancel a demo pre-order?</summary>
+          <div class="faq-body"><p>Yes — open the <a href="dashboard.html">demo dashboard</a> to delete an individual saved pre-order or clear them all. Because the data lives only in this browser, there is nothing else to cancel.</p></div>
+        </details>
+        <details class="faq reveal">
+          <summary>Who built this page?</summary>
+          <div class="faq-body"><p>Novelle Media, as a portfolio concept for its website design and development service. The chapter page-turn, edition selector and validated form are all hand-built with HTML, CSS and vanilla JavaScript.</p></div>
+        </details>
+      </div>
+      <p style="margin-top:2.2rem;display:flex;gap:.9rem;flex-wrap:wrap">
+        <a class="btn btn-primary" href="index.html#preorder">Try the demo pre-order</a>
+        <a class="btn btn-ghost" href="dashboard.html">View demo dashboard</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="brand-title">The Glass Orchard</p>
+        <p style="max-width:22rem;margin:.6rem 0 0">A book-launch landing page concept designed and built by Novelle Media.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="index.html#story">The Story</a>
+        <a href="index.html#chapters">Chapters</a>
+        <a href="index.html#editions">Editions</a>
+        <a href="faq.html">FAQ</a>
+        <a href="dashboard.html">Demo Dashboard</a>
+      </nav>
+    </div>
+    <p class="footer-note">Novelle Media portfolio concept — demo data saved in your browser (localStorage). The book, author, editions and prices on this page are fictional and shown for demonstration only. Stock imagery via Unsplash.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

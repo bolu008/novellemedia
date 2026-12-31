@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Account & demo orders — PAWHAUS</title><meta name="description" content="Your PAWHAUS demo orders, read from localStorage.">
+<meta property="og:title" content="Account & demo orders — PAWHAUS"><meta property="og:description" content="Your PAWHAUS demo orders, read from localStorage.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1600&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-bar">Novelle Media portfolio concept — demo store, demo prices, data saved in your browser (localStorage), no real payment</div>
+<header><div class="bar"><a class="logo" href="index.html">PAWHAUS<em>.</em></a>
+<button class="burger" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
+<nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="account.html" aria-current="page">Account</a></nav>
+<button class="cart-btn" aria-label="Open cart">Cart <span class="cart-count">0</span></button></div></header>
+<main id="main">
+    <section class="wrap" style="padding:2.6rem 0 3rem"><p class="eyebrow">PAWHAUS</p>
+    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Account</h1>
+    <p class="lede">Demo orders saved in your browser (localStorage). Cancel or clear them here — nothing exists on a server.</p>
+    <div id="orders" style="margin-top:2rem"></div></section></main>
+<footer><div class="wrap"><div class="cols">
+<div><strong style="font-family:var(--fh);font-size:1.2rem">PAWHAUS</strong><p>Premium pet supplies.</p>
+<p>Novelle Media portfolio concept — demo store, demo prices, data saved in your browser (localStorage), no real payment.</p></div>
+<div><p><strong>Shop</strong></p><p><a href="shop.html?cat=Food">Food</a></p><p><a href="shop.html?cat=Play">Play</a></p><p><a href="shop.html?cat=Comfort">Comfort</a></p><p><a href="shop.html?cat=Care">Care</a></p></div>
+<div><p><strong>Help</strong></p><p><a href="faq.html">FAQ &amp; shipping</a></p><p><a href="contact.html">Contact</a></p>
+<p><a href="account.html">Demo orders</a></p><p><a href="cart.html">Cart</a></p></div>
+</div><p style="margin-top:2rem">Portfolio concept by Novelle Media. Imagery: Unsplash (see README for licensing note). No real products, prices or payments.</p>
+</div></footer>
+<div class="drawer" aria-hidden="true" role="dialog" aria-label="Shopping cart"><div class="scrim"></div>
+<div class="panel"><div style="display:flex;justify-content:space-between;align-items:center">
+<h3>Your cart</h3><button class="chip" id="drawer-close">Close</button></div>
+<div id="drawer-items" style="display:grid;gap:.8rem"></div><div id="drawer-foot"></div>
+<p style="color:var(--muted);font-size:.85rem">Demo cart saved in your browser (localStorage). Promo hint: PAW10 for 10% off.</p>
+</div></div><div class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

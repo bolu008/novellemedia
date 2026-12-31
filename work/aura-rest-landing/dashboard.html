@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo waitlist dashboard — AURA REST (Novelle Media portfolio concept)</title>
+<meta name="description" content="View, delete or clear AURA REST demo waitlist entries stored in this browser's localStorage.">
+<meta property="og:title" content="Demo waitlist dashboard — AURA REST">
+<meta property="og:description" content="View, delete or clear AURA REST demo waitlist entries stored in this browser's localStorage.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=1200&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='38' fill='%23a78bfa'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="concept-bar"><strong>Novelle Media portfolio concept</strong> — demo data saved in your browser (localStorage). AURA REST is a concept product, not a real shop or medical device.</div>
+<header class="site">
+  <div class="header-in">
+    <a class="logo" href="index.html" aria-label="AURA REST home"><span class="logo-mark" aria-hidden="true"></span><span>AURA REST<small>SLEEP, SOFTLY</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">Menu ☰</button>
+    <nav class="main" id="mainNav" aria-label="Main navigation">
+      <a href="index.html#how" >How it works</a>
+      <a href="index.html#cycles">Sleep cycles</a>
+      <a href="index.html#features">Features</a>
+      <a href="faq.html" >FAQ</a>
+      <a href="dashboard.html" aria-current="page">Demo dashboard</a>
+      <a class="btn small" href="index.html#waitlist">Join waitlist</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap">
+  <section>
+    <p class="eyebrow reveal in">Demo dashboard</p>
+    <h1 class="reveal in" style="font-size:clamp(2.2rem,5vw,3.6rem)">Your local waitlist, <span class="soft">at a glance.</span></h1>
+    <p class="lede reveal in">Every entry below lives only in this browser's localStorage (key <span class="ref">aura_rest_waitlist</span>). Positions are the order entries were saved on this device — there is no global queue behind this concept.</p>
+    <div class="stat-row" id="dashStats"></div>
+    <div class="toolbar">
+      <h2 style="font-size:1.4rem;margin:0">Entries in this browser</h2>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+        <a class="btn ghost small" href="index.html#waitlist">Add an entry</a>
+        <button class="btn danger small" type="button" id="clearAll">Clear all entries</button>
+      </div>
+    </div>
+    <div id="dashList" aria-live="polite"></div>
+    <noscript><div class="empty"><h2>JavaScript is off</h2><p>The dashboard reads localStorage, which needs JavaScript. Enable it and reload to see saved demo entries.</p></div></noscript>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span><span>AURA REST<small>SLEEP, SOFTLY</small></span></a>
+        <p class="small" style="max-width:26rem">A concept bedside sleep companion — guided light, gentle sound and a calmer way to end the day. Designed as a Novelle Media portfolio landing page; demo data is saved only in your browser (localStorage).</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="index.html#cycles">Sleep-cycle visualiser</a></li>
+        <li><a href="index.html#features">Concept features</a></li>
+        <li><a href="index.html#waitlist">Join the waitlist</a></li>
+      </ul></div>
+      <div><h3>Demo</h3><ul>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="dashboard.html">Waitlist dashboard</a></li>
+        <li><a href="thank-you.html">Confirmation page</a></li>
+      </ul></div>
+    </div>
+    <p class="small" style="border-top:1px solid var(--line);padding-top:1.4rem;margin-top:2rem">© <span data-year>2026</span> AURA REST — a Novelle Media portfolio concept. Not a medical device; nothing here is medical advice. No real orders, emails or queue exist behind this demo.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
